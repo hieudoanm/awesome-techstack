@@ -1,0 +1,225 @@
+name,id,description,city,country,category,subcategory,status,last_verified,url,github_url,linkedin_url,instagram_url,twitter_url,youtube_url,access,license,modality,platform
+React,react,Framework for web development,,,Web,Framework,unknown,,https://react.dev,,,,,,,,framework,web
+Vue,vue,Framework for web development,,,Web,Framework,unknown,,https://vuejs.org,,,,,,,,framework,web
+Angular,angular,Framework for web development,,,Web,Framework,unknown,,https://angular.dev,,,,,,,,framework,web
+Svelte,svelte,Framework for web development,,,Web,Framework,unknown,,https://svelte.dev,,,,,,,,framework,web
+Solid,solid,Framework for web development,,,Web,Framework,unknown,,https://solidjs.com,,,,,,,,framework,web
+Lit,lit,Framework for web development,,,Web,Framework,unknown,,https://lit.dev,,,,,,,,framework,web
+Qwik,qwik,Framework for web development,,,Web,Framework,unknown,,https://qwik.dev,,,,,,,,framework,web
+Alpine,alpine,Framework for web development,,,Web,Framework,unknown,,https://alpinejs.dev,,,,,,,,framework,web
+Preact,preact,Framework for web development,,,Web,Framework,unknown,,https://preactjs.com,,,,,,,,framework,web
+Ember,ember,Framework for web development,,,Web,Framework,unknown,,https://emberjs.com,,,,,,,,framework,web
+Tailwind CSS,tailwind-css,Styling library for web development,,,Web,Styling,unknown,,https://tailwindcss.com,,,,,,,,styling,web;mobile
+DaisyUI,daisyui,Styling library for web development,,,Web,Styling,unknown,,https://daisyui.com,,,,,,,,styling,web
+Material UI,material-ui,Styling library for web development,,,Web,Styling,unknown,,https://mui.com,,,,,,,,styling,web
+Shadcn/ui,shadcnui,Styling library for web development,,,Web,Styling,unknown,,https://ui.shadcn.com,,,,,,,,styling,web;mobile
+UnoCSS,unocss,Styling library for web development,,,Web,Styling,unknown,,https://unocss.dev,,,,,,,,styling,web;mobile
+Mantine,mantine,Styling library for web development,,,Web,Styling,unknown,,https://mantine.dev,,,,,,,,styling,web
+Radix UI,radix-ui,Styling library for web development,,,Web,Styling,unknown,,https://www.radix-ui.com,,,,,,,,styling,web
+Headless UI,headless-ui,Styling library for web development,,,Web,Styling,unknown,,https://headlessui.com,,,,,,,,styling,web
+Chakra UI,chakra-ui,Styling library for web development,,,Web,Styling,unknown,,https://www.chakra-ui.com,,,,,,,,styling,web
+Ant Design,ant-design,Styling library for web development,,,Web,Styling,unknown,,https://ant.design,,,,,,,,styling,web
+Express.js,expressjs,Backend platform for web development,,,Web,Backend,unknown,,https://expressjs.com,,,,,,,,backend,web
+Django,django,Backend platform for web development,,,Web,Backend,unknown,,https://www.djangoproject.com,,,,,,,,backend,web
+Spring Boot,spring-boot,Backend platform for web development,,,Web,Backend,unknown,,https://spring.io/projects/spring-boot,,,,,,,,backend,web
+Hono,hono,Backend platform for web development,,,Web,Backend,unknown,,https://hono.dev,,,,,,,,backend,web
+FastAPI,fastapi,Backend platform for web development,,,Web,Backend,unknown,,https://fastapi.tiangolo.com,,,,,,,,backend,web
+Nest.js,nestjs,Backend platform for web development,,,Web,Backend,unknown,,https://nestjs.com,,,,,,,,backend,web
+Axum,axum,Backend platform for web development,,,Web,Backend,unknown,,https://github.com/tokio-rs/axum,,,,,,,,backend,web
+Rails,rails,Backend platform for web development,,,Web,Backend,unknown,,https://rubyonrails.org,,,,,,,,backend,web
+Gin,gin,Backend platform for web development,,,Web,Backend,unknown,,https://gin-gonic.com,,,,,,,,backend,web
+Ktor,ktor,Backend platform for web development,,,Web,Backend,unknown,,https://ktor.io,,,,,,,,backend,web
+PostgreSQL,postgresql,Database for web development,,,Web,Database,unknown,,https://www.postgresql.org,,,,,,,,database,web
+SQLite,sqlite,Database for web development,,,Web,Database,unknown,,https://www.sqlite.org,,,,,,,,database,web
+MySQL,mysql,Database for web development,,,Web,Database,unknown,,https://www.mysql.com,,,,,,,,database,web
+Turso,turso,Database for web development,,,Web,Database,unknown,,https://turso.tech,,,,,,,,database,web
+MongoDB,mongodb,Database for web development,,,Web,Database,unknown,,https://www.mongodb.com,,,,,,,,database,web
+Prisma,prisma,Database for web development,,,Web,Database,unknown,,https://www.prisma.io,,,,,,,,database,web
+Redis,redis,Database for web development,,,Web,Database,unknown,,https://redis.io,,,,,,,,database,web
+Neon,neon,Database for web development,,,Web,Database,unknown,,https://neon.tech,,,,,,,,database,web
+PlanetScale,planetscale,Database for web development,,,Web,Database,unknown,,https://planetscale.com,,,,,,,,database,web
+Supabase,supabase,Database for web development,,,Web,Database,unknown,,https://supabase.com,,,,,,,,database;backend,web;mobile
+React Native,react-native,Framework for mobile development,,,Mobile,Framework,unknown,,https://reactnative.dev,,,,,,,,framework,mobile
+Flutter,flutter,Framework for mobile development,,,Mobile,Framework,unknown,,https://flutter.dev,,,,,,,,framework,mobile
+Kotlin Multiplatform,kotlin-multiplatform,Framework for mobile development,,,Mobile,Framework,unknown,,https://www.jetbrains.com/kotlin-multiplatform,,,,,,,,framework,mobile
+Expo,expo,Framework for mobile development,,,Mobile,Framework,unknown,,https://expo.dev,,,,,,,,framework,mobile
+Ionic,ionic,Framework for mobile development,,,Mobile,Framework,unknown,,https://ionicframework.com,,,,,,,,framework,mobile
+Capacitor,capacitor,Framework for mobile development,,,Mobile,Framework,unknown,,https://capacitorjs.com,,,,,,,,framework,mobile
+SwiftUI,swiftui,Framework for mobile development,,,Mobile,Framework,unknown,,https://developer.apple.com/xcode/swiftui,,,,,,,,framework,mobile
+Jetpack Compose,jetpack-compose,Framework for mobile development,,,Mobile,Framework,unknown,,https://developer.android.com/compose,,,,,,,,framework,mobile
+NativeScript,nativescript,Framework for mobile development,,,Mobile,Framework,unknown,,https://nativescript.org,,,,,,,,framework,mobile
+Xamarin,xamarin,Framework for mobile development,,,Mobile,Framework,unknown,,https://dotnet.microsoft.com/apps/xamarin,,,,,,,,framework,mobile
+NativeWind,nativewind,Styling library for mobile development,,,Mobile,Styling,unknown,,https://www.nativewind.dev,,,,,,,,styling,mobile
+Tamagui,tamagui,Styling library for mobile development,,,Mobile,Styling,unknown,,https://tamagui.dev,,,,,,,,styling,mobile
+Styled Components,styled-components,Styling library for mobile development,,,Mobile,Styling,unknown,,https://styled-components.com,,,,,,,,styling,mobile
+Emotion,emotion,Styling library for mobile development,,,Mobile,Styling,unknown,,https://emotion.sh,,,,,,,,styling,mobile
+Restyle,restyle,Styling library for mobile development,,,Mobile,Styling,unknown,,https://github.com/Shopify/restyle,,,,,,,,styling,mobile
+Gluestack,gluestack,Styling library for mobile development,,,Mobile,Styling,unknown,,https://gluestack.io,,,,,,,,styling,mobile
+StyleX,stylex,Styling library for mobile development,,,Mobile,Styling,unknown,,https://stylexjs.com,,,,,,,,styling,mobile
+App Store,app-store,Application store for mobile development,,,Mobile,Store,unknown,,https://www.apple.com/app-store,,,,,,,,store,mobile
+Google Play,google-play,Application store for mobile development,,,Mobile,Store,unknown,,https://play.google.com,,,,,,,,store,mobile
+Amazon Appstore,amazon-appstore,Application store for mobile development,,,Mobile,Store,unknown,,https://www.amazon.com/appstore,,,,,,,,store,mobile
+Huawei AppGallery,huawei-appgallery,Application store for mobile development,,,Mobile,Store,unknown,,https://appgallery.huawei.com,,,,,,,,store,mobile
+F-Droid,f-droid,Application store for mobile development,,,Mobile,Store,unknown,,https://f-droid.org,,,,,,,,store,mobile
+Samsung Galaxy Store,samsung-galaxy-store,Application store for mobile development,,,Mobile,Store,unknown,,https://galaxystore.samsung.com,,,,,,,,store,mobile
+APKPure,apkpure,Application store for mobile development,,,Mobile,Store,unknown,,https://apkpure.com,,,,,,,,store,mobile
+Aptoide,aptoide,Application store for mobile development,,,Mobile,Store,unknown,,https://www.aptoide.com,,,,,,,,store,mobile
+Tizen Store,tizen-store,Application store for mobile development,,,Mobile,Store,unknown,,https://developer.tizen.org,,,,,,,,store,mobile
+GetJar,getjar,Application store for mobile development,,,Mobile,Store,unknown,,https://www.getjar.com,,,,,,,,store,mobile
+Firebase,firebase,Backend platform for mobile development,,,Mobile,Backend,unknown,,https://firebase.google.com,,,,,,,,backend,mobile
+AWS Amplify,aws-amplify,Backend platform for mobile development,,,Mobile,Backend,unknown,,https://aws.amazon.com/amplify,,,,,,,,backend,mobile
+Appwrite,appwrite,Backend platform for mobile development,,,Mobile,Backend,unknown,,https://appwrite.io,,,,,,,,backend,mobile
+Parse,parse,Backend platform for mobile development,,,Mobile,Backend,unknown,,https://parseplatform.org,,,,,,,,backend,mobile
+PocketBase,pocketbase,Backend platform for mobile development,,,Mobile,Backend,unknown,,https://pocketbase.io,,,,,,,,backend,mobile
+Nhost,nhost,Backend platform for mobile development,,,Mobile,Backend,unknown,,https://nhost.io,,,,,,,,backend,mobile
+Kinvey,kinvey,Backend platform for mobile development,,,Mobile,Backend,unknown,,https://www.kinvey.com,,,,,,,,backend,mobile
+Backendless,backendless,Backend platform for mobile development,,,Mobile,Backend,unknown,,https://backendless.com,,,,,,,,backend,mobile
+Realm,realm,Backend platform for mobile development,,,Mobile,Backend,unknown,,https://realm.io,,,,,,,,backend,mobile
+Electron,electron,Framework for desktop development,,,Desktop,Framework,unknown,,https://www.electronjs.org,,,,,,,,framework,desktop
+Tauri,tauri,Framework for desktop development,,,Desktop,Framework,unknown,,https://v2.tauri.app,,,,,,,,framework,desktop
+Qt,qt,Framework for desktop development,,,Desktop,Framework,unknown,,https://www.qt.io,,,,,,,,framework,desktop
+.NET MAUI,net-maui,Framework for desktop development,,,Desktop,Framework,unknown,,https://learn.microsoft.com/dotnet/maui,,,,,,,,framework,desktop
+Flutter Desktop,flutter-desktop,Framework for desktop development,,,Desktop,Framework,unknown,,https://docs.flutter.dev/platform-integration/desktop,,,,,,,,framework,desktop
+Compose Multiplatform,compose-multiplatform,Framework for desktop development,,,Desktop,Framework,unknown,,https://www.jetbrains.com/lp/compose-multiplatform,,,,,,,,framework,desktop
+JavaFX,javafx,Framework for desktop development,,,Desktop,Framework,unknown,,https://openjfx.io,,,,,,,,framework,desktop
+SwiftUI macOS,swiftui-macos,Framework for desktop development,,,Desktop,Framework,unknown,,https://developer.apple.com/documentation/swiftui,,,,,,,,framework,desktop
+Uno Platform,uno-platform,Framework for desktop development,,,Desktop,Framework,unknown,,https://platform.uno,,,,,,,,framework,desktop
+Avalonia,avalonia,Framework for desktop development,,,Desktop,Framework,unknown,,https://www.avaloniaui.net,,,,,,,,framework,desktop
+CEF,cef,UI toolkit for desktop development,,,Desktop,UI Toolkit,unknown,,https://bitbucket.org/chromiumembedded/cef,,,,,,,,ui-toolkit,desktop
+WebView,webview,UI toolkit for desktop development,,,Desktop,UI Toolkit,unknown,,https://developer.android.com/reference/android/webkit/WebView,,,,,,,,ui-toolkit,desktop
+Qt Widgets,qt-widgets,UI toolkit for desktop development,,,Desktop,UI Toolkit,unknown,,https://doc.qt.io/qt-6/widgets-tutorial.html,,,,,,,,ui-toolkit,desktop
+WinUI,winui,UI toolkit for desktop development,,,Desktop,UI Toolkit,unknown,,https://learn.microsoft.com/windows/apps/winui,,,,,,,,ui-toolkit,desktop
+GTK,gtk,UI toolkit for desktop development,,,Desktop,UI Toolkit,unknown,,https://www.gtk.org,,,,,,,,ui-toolkit,desktop
+Sciter,sciter,UI toolkit for desktop development,,,Desktop,UI Toolkit,unknown,,https://sciter.com,,,,,,,,ui-toolkit,desktop
+FLTK,fltk,UI toolkit for desktop development,,,Desktop,UI Toolkit,unknown,,https://www.fltk.org,,,,,,,,ui-toolkit,desktop
+Dear ImGui,dear-imgui,UI toolkit for desktop development,,,Desktop,UI Toolkit,unknown,,https://github.com/ocornut/imgui,,,,,,,,ui-toolkit,desktop
+Nuklear,nuklear,UI toolkit for desktop development,,,Desktop,UI Toolkit,unknown,,https://github.com/Immediate-Mode-UI/Nuklear,,,,,,,,ui-toolkit,desktop
+wxWidgets,wxwidgets,UI toolkit for desktop development,,,Desktop,UI Toolkit,unknown,,https://www.wxwidgets.org,,,,,,,,ui-toolkit,desktop
+Electron Builder,electron-builder,Application packaging tool for desktop development,,,Desktop,Packaging,unknown,,https://www.electron.build,,,,,,,,packaging,desktop
+Tauri Bundler,tauri-bundler,Application packaging tool for desktop development,,,Desktop,Packaging,unknown,,https://v2.tauri.app/reference/bundler/,,,,,,,,packaging,desktop
+WiX,wix,Application packaging tool for desktop development,,,Desktop,Packaging,unknown,,https://wixtoolset.org,,,,,,,,packaging,desktop
+NSIS,nsis,Application packaging tool for desktop development,,,Desktop,Packaging,unknown,,https://nsis.sourceforge.io,,,,,,,,packaging,desktop
+Inno Setup,inno-setup,Application packaging tool for desktop development,,,Desktop,Packaging,unknown,,https://jrsoftware.org/isinfo.php,,,,,,,,packaging,desktop
+DMG Canvas,dmg-canvas,Application packaging tool for desktop development,,,Desktop,Packaging,unknown,,https://www.dmgcanvas.com,,,,,,,,packaging,desktop
+Flatpak,flatpak,Application packaging tool for desktop development,,,Desktop,Packaging,unknown,,https://flatpak.org,,,,,,,,packaging,desktop
+AppImage,appimage,Application packaging tool for desktop development,,,Desktop,Packaging,unknown,,https://appimage.org,,,,,,,,packaging,desktop
+Snap,snap,Application packaging tool for desktop development,,,Desktop,Packaging,unknown,,https://snapcraft.io,,,,,,,,packaging,desktop
+Homebrew,homebrew,Application packaging tool for desktop development,,,Desktop,Packaging,unknown,,https://brew.sh,,,,,,,,packaging,desktop
+GitHub Releases,github-releases,Application distribution platform for desktop development,,,Desktop,Distribution,unknown,,https://github.com/features/releases,,,,,,,,distribution,desktop
+Mac App Store,mac-app-store,Application distribution platform for desktop development,,,Desktop,Distribution,unknown,,https://developer.apple.com/macos/distribution/,,,,,,,,distribution,desktop
+Microsoft Store,microsoft-store,Application distribution platform for desktop development,,,Desktop,Distribution,unknown,,https://apps.microsoft.com,,,,,,,,distribution,desktop
+Chocolatey,chocolatey,Application distribution platform for desktop development,,,Desktop,Distribution,unknown,,https://chocolatey.org,,,,,,,,distribution,desktop
+Steam,steam,Application distribution platform for desktop development,,,Desktop,Distribution,unknown,,https://store.steampowered.com,,,,,,,,distribution,desktop
+itch.io,itchio,Application distribution platform for desktop development,,,Desktop,Distribution,unknown,,https://itch.io,,,,,,,,distribution,desktop
+Flathub,flathub,Application distribution platform for desktop development,,,Desktop,Distribution,unknown,,https://flathub.org,,,,,,,,distribution,desktop
+Snap Store,snap-store,Application distribution platform for desktop development,,,Desktop,Distribution,unknown,,https://snapcraft.io/store,,,,,,,,distribution,desktop
+Scoop,scoop,Application distribution platform for desktop development,,,Desktop,Distribution,unknown,,https://scoop.sh,,,,,,,,distribution,desktop
+winget,winget,Application distribution platform for desktop development,,,Desktop,Distribution,unknown,,https://learn.microsoft.com/windows/package-manager/winget,,,,,,,,distribution,desktop
+Unity,unity,Game engine for game development,,,Game,Engine,unknown,,https://unity.com,,,,,,,,engine,game
+Unreal Engine,unreal-engine,Game engine for game development,,,Game,Engine,unknown,,https://www.unrealengine.com,,,,,,,,engine,game
+Godot,godot,Game engine for game development,,,Game,Engine,unknown,,https://godotengine.org,,,,,,,,engine,game
+GameMaker,gamemaker,Game engine for game development,,,Game,Engine,unknown,,https://gamemaker.io,,,,,,,,engine,game
+Phaser,phaser,Game engine for game development,,,Game,Engine,unknown,,https://phaser.io,,,,,,,,engine,game
+PixiJS,pixijs,Game engine for game development,,,Game,Engine,unknown,,https://pixijs.com,,,,,,,,engine,game
+Construct,construct,Game engine for game development,,,Game,Engine,unknown,,https://www.construct.net,,,,,,,,engine,game
+Cocos Creator,cocos-creator,Game engine for game development,,,Game,Engine,unknown,,https://www.cocos.com,,,,,,,,engine,game
+Defold,defold,Game engine for game development,,,Game,Engine,unknown,,https://defold.com,,,,,,,,engine,game
+Bevy,bevy,Game engine for game development,,,Game,Engine,unknown,,https://bevyengine.org,,,,,,,,engine,game
+DirectX,directx,Rendering technology for game development,,,Game,Rendering,unknown,,https://learn.microsoft.com/windows/win32/directx,,,,,,,,rendering,game
+Vulkan,vulkan,Rendering technology for game development,,,Game,Rendering,unknown,,https://www.vulkan.org,,,,,,,,rendering,game
+OpenGL,opengl,Rendering technology for game development,,,Game,Rendering,unknown,,https://www.opengl.org,,,,,,,,rendering,game
+WebGL,webgl,Rendering technology for game development,,,Game,Rendering,unknown,,https://get.webgl.org,,,,,,,,rendering,game
+Metal,metal,Rendering technology for game development,,,Game,Rendering,unknown,,https://developer.apple.com/metal,,,,,,,,rendering,game
+Three.js,threejs,Rendering technology for game development,,,Game,Rendering,unknown,,https://threejs.org,,,,,,,,rendering,game
+Babylon.js,babylonjs,Rendering technology for game development,,,Game,Rendering,unknown,,https://www.babylonjs.com,,,,,,,,rendering,game
+WebGPU,webgpu,Rendering technology for game development,,,Game,Rendering,unknown,,https://www.w3.org/TR/webgpu,,,,,,,,rendering,game
+PlayCanvas,playcanvas,Rendering technology for game development,,,Game,Rendering,unknown,,https://playcanvas.com,,,,,,,,rendering,game
+Wgpu,wgpu,Rendering technology for game development,,,Game,Rendering,unknown,,https://wgpu.rs,,,,,,,,rendering,game
+PhysX,physx,Physics engine for game development,,,Game,Physics,unknown,,https://developer.nvidia.com/physx-sdk,,,,,,,,physics,game
+Havok,havok,Physics engine for game development,,,Game,Physics,unknown,,https://www.havok.com,,,,,,,,physics,game
+Rapier,rapier,Physics engine for game development,,,Game,Physics,unknown,,https://rapier.rs,,,,,,,,physics,game
+Box2D,box2d,Physics engine for game development,,,Game,Physics,unknown,,https://box2d.org,,,,,,,,physics,game
+Bullet,bullet,Physics engine for game development,,,Game,Physics,unknown,,https://pybullet.org,,,,,,,,physics,game
+Matter.js,matterjs,Physics engine for game development,,,Game,Physics,unknown,,https://brm.io/matter-js,,,,,,,,physics,game
+Ammo.js,ammojs,Physics engine for game development,,,Game,Physics,unknown,,https://github.com/kripken/ammo.js,,,,,,,,physics,game
+Chipmunk,chipmunk,Physics engine for game development,,,Game,Physics,unknown,,https://chipmunk-physics.net,,,,,,,,physics,game
+Cannon.js,cannonjs,Physics engine for game development,,,Game,Physics,unknown,,https://cannonjs.org,,,,,,,,physics,game
+Jolt,jolt,Physics engine for game development,,,Game,Physics,unknown,,https://joltphysics.org,,,,,,,,physics,game
+Blender,blender,Game-development tool for game development,,,Game,Tooling,unknown,,https://www.blender.org,,,,,,,,tooling,game
+Aseprite,aseprite,Game-development tool for game development,,,Game,Tooling,unknown,,https://www.aseprite.org,,,,,,,,tooling,game
+Tiled,tiled,Game-development tool for game development,,,Game,Tooling,unknown,,https://www.mapeditor.org,,,,,,,,tooling,game
+LDtk,ldtk,Game-development tool for game development,,,Game,Tooling,unknown,,https://ldtk.io,,,,,,,,tooling,game
+Spine,spine,Game-development tool for game development,,,Game,Tooling,unknown,,https://esotericsoftware.com,,,,,,,,tooling,game
+TexturePacker,texturepacker,Game-development tool for game development,,,Game,Tooling,unknown,,https://www.codeandweb.com/texturepacker,,,,,,,,tooling,game
+Audacity,audacity,Game-development tool for game development,,,Game,Tooling,unknown,,https://www.audacityteam.org,,,,,,,,tooling,game
+GIMP,gimp,Game-development tool for game development,,,Game,Tooling,unknown,,https://www.gimp.org,,,,,,,,tooling,game
+Krita,krita,Game-development tool for game development,,,Game,Tooling,unknown,,https://krita.org,,,,,,,,tooling,game
+Material Maker,material-maker,Game-development tool for game development,,,Game,Tooling,unknown,,https://www.materialmaker.org,,,,,,,,tooling,game
+Go,go,Programming language for CLI development,,,CLI,Language,unknown,,https://go.dev,,,,,,,,language;runtime,cli;data-science
+Rust,rust,Programming language for CLI development,,,CLI,Language,unknown,,https://www.rust-lang.org,,,,,,,,language;runtime,cli;data-science
+TypeScript,typescript,Programming language for CLI development,,,CLI,Language,unknown,,https://www.typescriptlang.org,,,,,,,,language,cli;data-science
+Python,python,Programming language for CLI development,,,CLI,Language,unknown,,https://www.python.org,,,,,,,,language;runtime,cli;data-science
+Ruby,ruby,Programming language for CLI development,,,CLI,Language,unknown,,https://www.ruby-lang.org,,,,,,,,language;runtime,cli
+Kotlin,kotlin,Programming language for CLI development,,,CLI,Language,unknown,,https://kotlinlang.org,,,,,,,,language,cli
+C,c,Programming language for CLI development,,,CLI,Language,unknown,,https://en.cppreference.com,,,,,,,,language;runtime,cli
+Haskell,haskell,Programming language for CLI development,,,CLI,Language,unknown,,https://www.haskell.org,,,,,,,,language,cli
+Java,java,Programming language for CLI development,,,CLI,Language,unknown,,https://www.java.com,,,,,,,,language,cli;data-science
+Nim,nim,Programming language for CLI development,,,CLI,Language,unknown,,https://nim-lang.org,,,,,,,,language;runtime,cli
+Cobra,cobra,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://cobra.dev,,,,,,,,parser,cli
+Clap,clap,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://docs.rs/clap,,,,,,,,parser,cli
+Commander,commander,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://github.com/tj/commander.js,,,,,,,,parser,cli
+Click,click,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://click.palletsprojects.com,,,,,,,,parser,cli
+optparse,optparse,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://ruby-doc.org/stdlib-3.0.0/libdoc/optparse/rdoc/OptionParser.html,,,,,,,,parser,cli
+Clikt,clikt,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://ajalt.github.io/clikt,,,,,,,,parser,cli
+getopt,getopt,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://www.gnu.org/software/libc/manual/html_node/Getopt.html,,,,,,,,parser,cli
+optparse-applicative,optparse-applicative,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://github.com/ublubu/optparse-applicative,,,,,,,,parser,cli
+picocli,picocli,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://picocli.info,,,,,,,,parser,cli
+cligen,cligen,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://github.com/c-blake/cligen,,,,,,,,parser,cli
+Node.js,nodejs,Runtime for CLI development,,,CLI,Runtime,unknown,,https://nodejs.org,,,,,,,,runtime,cli
+JVM,jvm,Runtime for CLI development,,,CLI,Runtime,unknown,,https://openjdk.org,,,,,,,,runtime,cli
+GHC,ghc,Runtime for CLI development,,,CLI,Runtime,unknown,,https://www.haskell.org/ghc,,,,,,,,runtime,cli
+Bubble Tea,bubble-tea,Terminal UI library for CLI development,,,CLI,TUI,unknown,,https://github.com/charmbracelet/bubbletea,,,,,,,,tui,cli
+Ratatui,ratatui,Terminal UI library for CLI development,,,CLI,TUI,unknown,,https://github.com/ratatui-org/ratatui,,,,,,,,tui,cli
+Ink,ink,Terminal UI library for CLI development,,,CLI,TUI,unknown,,https://github.com/vadimdemedes/ink,,,,,,,,tui,cli
+Textual,textual,Terminal UI library for CLI development,,,CLI,TUI,unknown,,https://github.com/Textualize/textual,,,,,,,,tui,cli
+TTY,tty,Terminal UI library for CLI development,,,CLI,TUI,unknown,,https://github.com/piotrmurach/tty,,,,,,,,tui,cli
+Mordant,mordant,Terminal UI library for CLI development,,,CLI,TUI,unknown,,https://github.com/ajalt/mordant,,,,,,,,tui,cli
+ncurses,ncurses,Terminal UI library for CLI development,,,CLI,TUI,unknown,,https://invisible-island.net/ncurses,,,,,,,,tui,cli
+Brick,brick,Terminal UI library for CLI development,,,CLI,TUI,unknown,,https://github.com/jtdaugherty/brick,,,,,,,,tui,cli
+Lanterna,lanterna,Terminal UI library for CLI development,,,CLI,TUI,unknown,,https://github.com/mabe02/lanterna,,,,,,,,tui,cli
+illwill,illwill,Terminal UI library for CLI development,,,CLI,TUI,unknown,,https://github.com/johnnovak/illwill,,,,,,,,tui,cli
+R,r,Programming language for data science development,,,Data Science,Language,unknown,,https://www.r-project.org,,,,,,,,language,data-science
+Julia,julia,Programming language for data science development,,,Data Science,Language,unknown,,https://julialang.org,,,,,,,,language,data-science
+Scala,scala,Programming language for data science development,,,Data Science,Language,unknown,,https://scala-lang.org,,,,,,,,language,data-science
+SQL,sql,Programming language for data science development,,,Data Science,Language,unknown,,https://www.w3schools.com/sql,,,,,,,,language,data-science
+MATLAB,matlab,Programming language for data science development,,,Data Science,Language,unknown,,https://www.mathworks.com,,,,,,,,language,data-science
+PyTorch,pytorch,Framework for data science development,,,Data Science,Framework,unknown,,https://pytorch.org,,,,,,,,framework,data-science
+TensorFlow,tensorflow,Framework for data science development,,,Data Science,Framework,unknown,,https://www.tensorflow.org,,,,,,,,framework,data-science
+JAX,jax,Framework for data science development,,,Data Science,Framework,unknown,,https://jax.readthedocs.io,,,,,,,,framework,data-science
+XGBoost,xgboost,Framework for data science development,,,Data Science,Framework,unknown,,https://xgboost.readthedocs.io,,,,,,,,framework,data-science
+LangChain,langchain,Framework for data science development,,,Data Science,Framework,unknown,,https://www.langchain.com,,,,,,,,framework,data-science
+Hugging Face,hugging-face,Framework for data science development,,,Data Science,Framework,unknown,,https://huggingface.co,,,,,,,,framework,data-science
+scikit-learn,scikit-learn,Framework for data science development,,,Data Science,Framework,unknown,,https://scikit-learn.org,,,,,,,,framework,data-science
+Keras,keras,Framework for data science development,,,Data Science,Framework,unknown,,https://keras.io,,,,,,,,framework,data-science
+LightGBM,lightgbm,Framework for data science development,,,Data Science,Framework,unknown,,https://lightgbm.readthedocs.io,,,,,,,,framework,data-science
+CatBoost,catboost,Framework for data science development,,,Data Science,Framework,unknown,,https://catboost.ai,,,,,,,,framework,data-science
+Matplotlib,matplotlib,Data visualization tool for data science development,,,Data Science,Visualization,unknown,,https://matplotlib.org,,,,,,,,viz,data-science
+Seaborn,seaborn,Data visualization tool for data science development,,,Data Science,Visualization,unknown,,https://seaborn.pydata.org,,,,,,,,viz,data-science
+Plotly,plotly,Data visualization tool for data science development,,,Data Science,Visualization,unknown,,https://plotly.com,,,,,,,,viz,data-science
+Bokeh,bokeh,Data visualization tool for data science development,,,Data Science,Visualization,unknown,,https://bokeh.org,,,,,,,,viz,data-science
+Vega-Lite,vega-lite,Data visualization tool for data science development,,,Data Science,Visualization,unknown,,https://vega.github.io/vega-lite,,,,,,,,viz,data-science
+D3.js,d3js,Data visualization tool for data science development,,,Data Science,Visualization,unknown,,https://d3js.org,,,,,,,,viz,data-science
+Grafana,grafana,Data visualization tool for data science development,,,Data Science,Visualization,unknown,,https://grafana.com,,,,,,,,viz,data-science
+Tableau,tableau,Data visualization tool for data science development,,,Data Science,Visualization,unknown,,https://www.tableau.com,,,,,,,,viz,data-science
+Altair,altair,Data visualization tool for data science development,,,Data Science,Visualization,unknown,,https://altair-viz.github.io,,,,,,,,viz,data-science
+Looker,looker,Data visualization tool for data science development,,,Data Science,Visualization,unknown,,https://cloud.google.com/looker,,,,,,,,viz,data-science
+Jupyter,jupyter,Notebook environment for data science development,,,Data Science,Notebook,unknown,,https://jupyter.org,,,,,,,,notebook,data-science
+RStudio,rstudio,Notebook environment for data science development,,,Data Science,Notebook,unknown,,https://posit.co,,,,,,,,notebook,data-science
+JupyterLab,jupyterlab,Notebook environment for data science development,,,Data Science,Notebook,unknown,,https://jupyterlab.readthedocs.io,,,,,,,,notebook,data-science
+Colab,colab,Notebook environment for data science development,,,Data Science,Notebook,unknown,,https://colab.research.google.com,,,,,,,,notebook,data-science
+Observable,observable,Notebook environment for data science development,,,Data Science,Notebook,unknown,,https://observablehq.com,,,,,,,,notebook,data-science
+Deepnote,deepnote,Notebook environment for data science development,,,Data Science,Notebook,unknown,,https://deepnote.com,,,,,,,,notebook,data-science
+Kaggle,kaggle,Notebook environment for data science development,,,Data Science,Notebook,unknown,,https://www.kaggle.com,,,,,,,,notebook,data-science
+VS Code,vs-code,Notebook environment for data science development,,,Data Science,Notebook,unknown,,https://code.visualstudio.com,,,,,,,,notebook,data-science
+Quarto,quarto,Notebook environment for data science development,,,Data Science,Notebook,unknown,,https://quarto.org,,,,,,,,notebook,data-science
+Hex,hex,Notebook environment for data science development,,,Data Science,Notebook,unknown,,https://hex.tech,,,,,,,,notebook,data-science

@@ -1,0 +1,45 @@
+{
+  "name": "@awesome-techstack/workspace",
+  "version": "0.0.1",
+  "private": true,
+  "description": "awesome-techstack — curated directory of tech stack resources",
+  "keywords": [
+    "awesome",
+    "tech stack",
+    "directory",
+    "resources"
+  ],
+  "license": "CC0-1.0",
+  "author": {
+    "name": "hieudoanm",
+    "email": "hieu.doan.professional@gmail.com",
+    "url": "https://hieudoanm.github.io"
+  },
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": "26.15.1"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "lint:awesome": "awesome-lint README.md",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "format": "turbo run format",
+    "prepare": "husky || true"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "awesome-lint": "2.3.0",
+    "husky": "9.1.7",
+    "lint-staged": "17.7.1",
+    "prettier": "3.10.3",
+    "prettier-plugin-tailwindcss": "0.8.1",
+    "turbo": "2.11.18"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx,mjs,cjs,json,jsonc,md,mdx,css,scss,html,yml,yaml}": "prettier --cache --write"
+  }
+}
