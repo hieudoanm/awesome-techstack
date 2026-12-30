@@ -8,11 +8,18 @@ import {
 
 const resources = resourcesJson as Resource[];
 
+export interface CollectionSource {
+  label: string;
+  url: string;
+}
+
 export interface Collection {
   slug: string;
   title: string;
+  series: string;
   description: string;
   resources: Resource[];
+  sources: CollectionSource[];
 }
 
 export const getResources = (): Resource[] => resources;
@@ -43,8 +50,10 @@ const collectionDefs = (
     collections: {
       slug: string;
       title: string;
+      series: string;
       description: string;
       ids: string[];
+      sources?: CollectionSource[];
     }[];
   }
 ).collections;
@@ -56,7 +65,9 @@ export const getCollections = (): Collection[] =>
   collectionDefs.map((def) => ({
     slug: def.slug,
     title: def.title,
+    series: def.series,
     description: def.description,
+    sources: def.sources ?? [],
     resources: def.ids.flatMap((id) => {
       const resource = byId.get(id);
       return resource ? [resource] : [];

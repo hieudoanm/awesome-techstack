@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { FC } from 'react';
-import { PiArrowLeft } from 'react-icons/pi';
+import { PiArrowLeft, PiArrowSquareOut } from 'react-icons/pi';
 import ResourceCard from '@/components/ResourceCard';
 import { getCollectionBySlug, getCollections } from '@/lib/resources';
 
@@ -50,6 +50,7 @@ const CollectionPage: FC<{ params: Promise<{ slug: string }> }> = async ({
       </nav>
 
       <header className="mb-10 max-w-2xl">
+        <p className="badge badge-outline mb-3">{collection.series}</p>
         <h1 className="text-base-content text-3xl font-bold tracking-tight">
           {collection.title}
         </h1>
@@ -62,6 +63,27 @@ const CollectionPage: FC<{ params: Promise<{ slug: string }> }> = async ({
             collections.json
           </code>
         </p>
+        {collection.sources.length > 0 && (
+          <div className="mt-5">
+            <h2 className="text-base-content/70 text-sm font-semibold">
+              Public sources
+            </h2>
+            <ul className="mt-2 space-y-1.5">
+              {collection.sources.map((source) => (
+                <li key={source.url}>
+                  <a
+                    href={source.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-primary inline-flex items-center gap-1 text-sm hover:underline">
+                    {source.label}
+                    <PiArrowSquareOut className="h-3.5 w-3.5" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </header>
 
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

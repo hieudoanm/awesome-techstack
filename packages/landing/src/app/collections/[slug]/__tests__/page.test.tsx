@@ -24,6 +24,8 @@ describe('collections/[slug] page', () => {
     const result = await (mod.default as (p: unknown) => unknown)(props);
     const html = renderToStaticMarkup(result as ReactElement);
     expect(html.length).toBeGreaterThan(0);
+    expect(html).toContain('Company Stacks');
+    expect(html).toContain('Public sources');
   });
   it('generates metadata', async () => {
     const mod = await import('../page');

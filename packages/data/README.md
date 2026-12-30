@@ -32,6 +32,11 @@ pnpm validate   # check schema, required fields, URL format, duplicates
 pnpm typecheck  # tsc --noEmit on scripts/
 ```
 
+`collections.json` groups resources into series. `Company Stacks` collections
+are representative public snapshots of popular company technology stacks and
+carry labelled public source links; `Reference Stacks` collections are coherent
+technology combinations. Both reference resources by stable `id`.
+
 `pnpm export:json` regenerates `packages/landing/src/data/resources.json`;
 `pnpm export:sqlite` writes `resources.db`; `pnpm export:readme` regenerates the
 root `README.md`. `pnpm build` runs the json+sqlite exports — turbo's `^build`

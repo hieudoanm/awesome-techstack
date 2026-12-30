@@ -3,7 +3,7 @@
   "$id": "https://hieudoanm.github.io/awesome-techstack/data/schema.json",
   "title": "Awesome Techstack Resource Dataset",
   "description": "Versioned data contract for the Awesome Techstack machine-readable resource exports. JSON exports use camelCase properties; CSV uses the snake_case columns declared in x-csv.columns.",
-  "x-version": "1.0.0",
+  "x-version": "1.1.0",
   "x-dataset": "awesome-techstack-resources",
   "x-stability": {
     "id": "Resource IDs are stable permanent identifiers and must never be renamed or reused for a different resource.",
@@ -58,7 +58,17 @@
       "runtime",
       "tui",
       "viz",
-      "notebook"
+      "notebook",
+      "cloud",
+      "infrastructure",
+      "compute",
+      "networking",
+      "messaging",
+      "data-processing",
+      "search",
+      "cache",
+      "api",
+      "data-warehouse"
     ]
   },
   "type": "array",
@@ -191,7 +201,17 @@
           "runtime",
           "tui",
           "viz",
-          "notebook"
+          "notebook",
+          "cloud",
+          "infrastructure",
+          "compute",
+          "networking",
+          "messaging",
+          "data-processing",
+          "search",
+          "cache",
+          "api",
+          "data-warehouse"
         ]
       },
       "platform": {

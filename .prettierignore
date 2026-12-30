@@ -3,8 +3,8 @@ vendor/
 pnpm-lock.yaml
 dist/
 coverage/
-**/.next/
-**/out/
+**/.next/**
+**/out/**
 gen/
 test-results/
 *.tsbuildinfo

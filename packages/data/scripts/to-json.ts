@@ -36,7 +36,7 @@ for (const file of [
 
 const llms = `# Awesome Techstack
 
-> A structured, machine-readable directory of technology stack resources — languages, frameworks, databases, application platforms and stacks with stable identifiers, taxonomy and evidence-based decision metadata. ${items.length} resources in ${listCategories(items).length} categories, maintained as open data.
+> A structured, machine-readable directory of technology stack resources — languages, frameworks, databases, cloud platforms and stack collections with stable identifiers, taxonomy and evidence-based decision metadata. ${items.length} resources in ${listCategories(items).length} categories, maintained as open data.
 
 - Repository: ${REPO}
 - Site: ${SITE}/
@@ -47,11 +47,12 @@ const llms = `# Awesome Techstack
 
 ## Dataset fields
 
-Resources include stable IDs, category/subcategory taxonomy, status and verification dates, authoritative URLs, social links, and decision metadata where evidenced: access cost, license, technology role and application platform. Empty metadata fields mean unknown or not applicable; do not infer missing values. Curated stack collections and project ideas are exported alongside the resource rows.
+Resources include stable IDs, category/subcategory taxonomy, status and verification dates, authoritative URLs, social links, and decision metadata where evidenced: access cost, license, technology role and application platform. Empty metadata fields mean unknown or not applicable; do not infer missing values. Curated collections are grouped into Company Stacks — publicly documented representative stacks from popular technology companies with source links — and Reference Stacks. Project ideas are exported alongside the resource rows.
 
 ## Directory
 
 - [Full directory with search and filters](${SITE}/)
+- [Collection series](${SITE}/collections)
 `;
 
 writeFileSync(LLMS_PATH, llms);

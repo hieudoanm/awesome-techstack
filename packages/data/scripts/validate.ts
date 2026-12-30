@@ -151,11 +151,18 @@ for (const item of items) {
 }
 
 // --- collections.json ---
+interface CollectionSource {
+  label: string;
+  url: string;
+}
+
 interface CollectionDef {
   slug: string;
   title: string;
+  series: string;
   description: string;
   ids: string[];
+  sources?: CollectionSource[];
 }
 const collections = (
   JSON.parse(readFileSync(COLLECTIONS_PATH, 'utf8')) as {
@@ -168,6 +175,29 @@ for (const collection of collections) {
   const cl = collection.slug || '(no slug)';
   if (collection.title === '' || collection.description === '') {
     errors.push(`collection ${cl}: missing title or description`);
+  }
+  if (!collection.series) {
+    errors.push(`collection ${cl}: missing series`);
+  }
+  if (collection.series === 'Company Stacks') {
+    const sources = collection.sources ?? [];
+    if (sources.length === 0) {
+      errors.push(`collection ${cl}: Company Stacks collection has no sources`);
+    }
+    const seenSourceUrls = new Set<string>();
+    for (const source of sources) {
+      if (source.label === '' || source.url === '') {
+        errors.push(`collection ${cl}: source missing label or url`);
+      } else if (!/^https?:\/\//.test(source.url)) {
+        errors.push(
+          `collection ${cl}: source url is not http(s): ${source.url}`
+        );
+      }
+      if (seenSourceUrls.has(source.url)) {
+        errors.push(`collection ${cl}: duplicate source url ${source.url}`);
+      }
+      seenSourceUrls.add(source.url);
+    }
   }
   if (seenCollectionSlugs.has(collection.slug)) {
     errors.push(`collection ${cl}: duplicate slug`);

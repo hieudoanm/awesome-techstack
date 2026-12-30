@@ -6,8 +6,9 @@
 - Data package: schema, parser, validator, JSON/SQLite/README exporters
 - Landing: searchable directory, resource detail pages, collection routes,
   static export
-- 224 deduplicated technology resources and 60 coherent stack collections
-  derived from the VibeSlotCode dataset
+- 255 technology resources and 72 stack collections, expanded from the original
+  VibeSlotCode seed dataset with infrastructure resources and sourced Company
+  Stacks
 - README generation passing awesome-lint double-link rules
 
 ## Next

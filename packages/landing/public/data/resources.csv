@@ -223,3 +223,34 @@ Kaggle,kaggle,Notebook environment for data science development,,,Data Science,N
 VS Code,vs-code,Notebook environment for data science development,,,Data Science,Notebook,unknown,,https://code.visualstudio.com,,,,,,,,notebook,data-science
 Quarto,quarto,Notebook environment for data science development,,,Data Science,Notebook,unknown,,https://quarto.org,,,,,,,,notebook,data-science
 Hex,hex,Notebook environment for data science development,,,Data Science,Notebook,unknown,,https://hex.tech,,,,,,,,notebook,data-science
+PHP,php,Programming language for web development,,,Web,Language,unknown,,https://www.php.net,,,,,,,,language,web
+Hack,hack,Programming language for web development,,,Web,Language,unknown,,https://hacklang.org,,,,,,,,language,web
+HHVM,hhvm,Runtime for web development,,,Web,Runtime,unknown,,https://hhvm.com,,,,,,,,runtime,web
+GraphQL,graphql,API query language for web development,,,Web,API,unknown,,https://graphql.org,,,,,,,,api,web
+gRPC,grpc,RPC framework for web development,,,Web,API,unknown,,https://grpc.io,,,,,,,,api,web
+Protocol Buffers,protocol-buffers,Interface definition and serialization format for web development,,,Web,API,unknown,,https://protobuf.dev,,,,,,,,api,web
+Apache Thrift,apache-thrift,RPC framework for web development,,,Web,API,unknown,,https://thrift.apache.org,,,,,,,,api,web
+Swift,swift,Programming language for mobile development,,,Mobile,Language,unknown,,https://www.swift.org,,,,,,,,language,mobile
+Amazon Web Services,aws,Cloud computing platform for application infrastructure,,,Infrastructure,Cloud,unknown,,https://aws.amazon.com,,,,,,,,cloud,cloud
+Google Cloud,google-cloud,Cloud computing platform for application infrastructure,,,Infrastructure,Cloud,unknown,,https://cloud.google.com,,,,,,,,cloud,cloud
+Microsoft Azure,microsoft-azure,Cloud computing platform for application infrastructure,,,Infrastructure,Cloud,unknown,,https://azure.microsoft.com,,,,,,,,cloud,cloud
+AWS Lambda,aws-lambda,Serverless compute service for application infrastructure,,,Infrastructure,Compute,unknown,,https://aws.amazon.com/lambda,,,,,,,,compute,cloud
+Docker,docker,Container platform for application infrastructure,,,Infrastructure,Container,unknown,,https://www.docker.com,,,,,,,,infrastructure,cloud
+Kubernetes,kubernetes,Container orchestration platform for application infrastructure,,,Infrastructure,Orchestration,unknown,,https://kubernetes.io,,,,,,,,infrastructure,cloud
+Terraform,terraform,Infrastructure-as-code tool for application infrastructure,,,Infrastructure,Infrastructure as Code,unknown,,https://www.terraform.io,,,,,,,,infrastructure,cloud
+NGINX,nginx,Web server and reverse proxy for application infrastructure,,,Infrastructure,Networking,unknown,,https://nginx.org,,,,,,,,networking,web
+Envoy,envoy,Edge and service proxy for application infrastructure,,,Infrastructure,Networking,unknown,,https://www.envoyproxy.io,,,,,,,,networking,cloud
+Apache Kafka,apache-kafka,Distributed event-streaming platform for application infrastructure,,,Infrastructure,Messaging,unknown,,https://kafka.apache.org,,,,,,,,messaging,cloud
+Apache Cassandra,apache-cassandra,Distributed NoSQL database for application infrastructure,,,Infrastructure,Database,unknown,,https://cassandra.apache.org,,,,,,,,database,cloud
+Elasticsearch,elasticsearch,Distributed search and analytics engine for application infrastructure,,,Infrastructure,Search,unknown,,https://www.elastic.co/elasticsearch,,,,,,,,search,cloud
+Memcached,memcached,Distributed memory caching system for application infrastructure,,,Infrastructure,Cache,unknown,,https://memcached.org,,,,,,,,cache,cloud
+RocksDB,rocksdb,Embeddable key-value storage engine for application infrastructure,,,Infrastructure,Database,unknown,,https://rocksdb.org,,,,,,,,database,cloud
+Vitess,vitess,Database clustering system for horizontal MySQL scaling,,,Infrastructure,Database,unknown,,https://vitess.io,,,,,,,,database,cloud
+Amazon DynamoDB,amazon-dynamodb,Managed key-value and document database for application infrastructure,,,Infrastructure,Database,unknown,,https://aws.amazon.com/dynamodb,,,,,,,,database,cloud
+Amazon Aurora,amazon-aurora,Managed relational database service for application infrastructure,,,Infrastructure,Database,unknown,,https://aws.amazon.com/rds/aurora,,,,,,,,database,cloud
+Amazon Redshift,amazon-redshift,Managed cloud data warehouse for analytics infrastructure,,,Infrastructure,Data Warehouse,unknown,,https://aws.amazon.com/redshift,,,,,,,,data-warehouse,cloud
+Apache Spark,apache-spark,Distributed data-processing engine for analytics infrastructure,,,Infrastructure,Data Processing,unknown,,https://spark.apache.org,,,,,,,,data-processing,cloud
+Apache Hadoop,apache-hadoop,Distributed data storage and processing platform for analytics infrastructure,,,Infrastructure,Data Processing,unknown,,https://hadoop.apache.org,,,,,,,,data-processing,cloud
+Apache Samza,apache-samza,Distributed stream-processing framework for analytics infrastructure,,,Infrastructure,Stream Processing,unknown,,https://samza.apache.org,,,,,,,,data-processing,cloud
+Apache Beam,apache-beam,Unified batch and stream data-processing model for analytics infrastructure,,,Infrastructure,Data Processing,unknown,,https://beam.apache.org,,,,,,,,data-processing,cloud
+Bazel,bazel,Build and test system for software development infrastructure,,,Infrastructure,Build,unknown,,https://bazel.build,,,,,,,,tooling,

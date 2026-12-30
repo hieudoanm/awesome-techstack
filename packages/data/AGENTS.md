@@ -42,5 +42,7 @@ pnpm format          # prettier --write
 - Quote fields containing commas or quotes per RFC 4180.
 - `category` is a free-form grouping label — reuse existing values so the
   landing's filter chips stay tidy.
+- Collections require a `series`. `Company Stacks` entries are representative,
+  non-exhaustive public snapshots and must include labelled public `sources`.
 - `scripts/*.ts` run natively on Node 26 (type stripping) — erasable syntax
   only, no enums or parameter properties.

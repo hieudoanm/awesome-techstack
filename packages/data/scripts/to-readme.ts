@@ -35,11 +35,16 @@ const collections = (
     collections: {
       slug: string;
       title: string;
+      series: string;
       description: string;
       ids: string[];
     }[];
   }
 ).collections;
+
+const companyStackCount = collections.filter(
+  (collection) => collection.series === 'Company Stacks'
+).length;
 
 const tagText = (value: string): string => value.split(';').join('/');
 
@@ -185,9 +190,9 @@ ${contents}
 
 ## Overview
 
-Awesome Techstack is a curated, community-maintained directory of technology stack resources: frameworks, languages, runtimes, databases, backend platforms, application distribution channels, game engines, CLI tools and data-science environments. It is built for developers comparing technologies and assembling coherent project stacks.
+Awesome Techstack is a curated, community-maintained directory of technology stack resources: frameworks, languages, runtimes, databases, cloud and application platforms, backend services, developer tools, game engines, CLI tools and data-science environments. It is built for developers comparing technologies, assembling coherent project stacks and studying how large technology companies build production systems.
 
-The catalogue is maintained as structured data — one row per resource in \`packages/data/resources.csv\` — and rendered both here and on the searchable website. Entries carry technology-role and application-platform tags derived from the original VibeSlotCode dataset; curated collections preserve the index-aligned coherent stack combinations. The same canonical data powers CSV, JSON and SQLite exports, making the project reusable as a dataset rather than only readable as a list.
+The catalogue is maintained as structured data — one row per resource in \`packages/data/resources.csv\` — and rendered both here and on the searchable website. Entries carry technology-role and application-platform tags where available. [Collections](${SITE}/collections) are grouped into series: **Company Stacks** (${companyStackCount} publicly documented representative stacks from popular technology companies, with source links) and **Reference Stacks** (coherent technology combinations derived from the original VibeSlotCode dataset). The same canonical data powers CSV, JSON and SQLite exports, making the project reusable as a dataset rather than only readable as a list.
 
 ## At a glance
 
@@ -206,7 +211,7 @@ ${sections}
 
 ## Contributing
 
-Help grow the technology stack directory. Contributions of useful frameworks, languages, runtimes, databases, application platforms and developer tools are welcome — use the resource-specific issue forms to submit a resource, correct metadata or report a stale entry, or add it directly in a pull request.
+Help grow the technology stack directory. Contributions of useful frameworks, languages, runtimes, databases, cloud platforms, developer tools and publicly documented company-stack corrections are welcome — use the resource-specific issue forms to submit a resource, correct metadata or report a stale entry, or add it directly in a pull request.
 
 - Entries live in \`packages/data/resources.csv\` — one row per resource, see [CONTRIBUTING.md](CONTRIBUTING.md) for the format.
 - Curated collections live in \`packages/data/collections.json\`.

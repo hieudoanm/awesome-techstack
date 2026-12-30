@@ -4,6 +4,7 @@ import Link from 'next/link';
 import {
   PiArrowRight,
   PiChartLine,
+  PiCloud,
   PiDesktop,
   PiDeviceMobile,
   PiGameController,
@@ -32,16 +33,17 @@ const CATEGORY_ICONS: Record<string, FC<{ className?: string }>> = {
   Game: PiGameController,
   CLI: PiTerminal,
   'Data Science': PiChartLine,
+  Infrastructure: PiCloud,
 };
 
 const FEATURED_NAMES = [
   'React',
   'Tailwind CSS',
   'PostgreSQL',
-  'Rust',
-  'Python',
-  'Tauri',
-  'Unity',
+  'Kubernetes',
+  'Apache Kafka',
+  'GraphQL',
+  'Docker',
   'PyTorch',
 ];
 
@@ -83,8 +85,8 @@ const Home: FC = () => {
         </h1>
         <p className="text-base-content/60 mx-auto mt-4 max-w-2xl text-lg">
           A machine-readable database of languages, frameworks, databases,
-          runtimes, application platforms and coherent stacks — searchable,
-          filterable and reusable as open data.
+          runtimes, cloud infrastructure and coherent stacks — including
+          publicly documented company stacks — reusable as open data.
         </p>
         <div className="mt-8">
           <Reveal mode="animate" duration={0.55} y={24}>

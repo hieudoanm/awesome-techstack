@@ -22,9 +22,12 @@ One row per resource in `resources.csv`:
 
 ## Collection
 
-Named grouping in `collections.json` referencing resource ids. Collections are
-rendered at `/collections` and `/collections/[slug]` and also exported as open
-data for downstream consumers.
+Named grouping in `collections.json` referencing resource ids. Every collection
+has a `series`; current series are `Company Stacks` and `Reference Stacks`.
+Company Stacks entries are representative, non-exhaustive public snapshots and
+must carry labelled `sources` linking to public engineering evidence.
+Collections are rendered at `/collections` and `/collections/[slug]` and also
+exported as open data for downstream consumers.
 
 ## Invariants
 

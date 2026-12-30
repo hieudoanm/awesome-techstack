@@ -1,14 +1,16 @@
 # 00 — Overview
 
 Awesome Techstack is a curated, machine-readable directory of technology stack
-resources — languages, frameworks, databases, application platforms and coherent
-stacks — maintained as structured open data.
+resources — languages, frameworks, databases, cloud infrastructure, application
+platforms and coherent stacks — maintained as structured open data.
 
 ## Scope
 
 - Technologies: languages, frameworks, libraries, databases, runtimes, developer
-  tools and application platforms
-- Stacks: well-known coherent combinations (LAMP, T3, …) as first-class entries
+  tools, cloud services and application platforms
+- Stacks: coherent reference combinations plus a Company Stacks series of
+  representative, publicly documented stacks used by popular technology
+  companies
 - Decision metadata: access cost, license, technology role (modality) and
   application platform, where supported by authoritative sources
 

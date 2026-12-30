@@ -9,7 +9,8 @@
 - Static website at `/`: hero, category grid, featured resources, full directory
   with text search and category/type/role/platform filters
 - Static detail routes for every resource (`/resources/[slug]`) and curated
-  stack collection (`/collections` + `/collections/[slug]`)
+  stack collection (`/collections` + `/collections/[slug]`), with collections
+  grouped into Company Stacks and Reference Stacks series
 - Public open-data mirrors under `public/data/`
 - GitHub enrichment dry-run (`enrich:github`) and URL health report
   (`check:health`)

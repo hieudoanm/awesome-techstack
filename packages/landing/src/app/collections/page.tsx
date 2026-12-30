@@ -6,7 +6,7 @@ import type { FC } from 'react';
 export const metadata: Metadata = {
   title: 'Collections',
   description:
-    'Curated coherent technology stacks from the Awesome Techstack dataset — web, mobile, desktop, game, CLI and data-science combinations.',
+    'Curated technology stack collections — publicly documented company stacks alongside coherent web, mobile, desktop, game, CLI and data-science reference combinations.',
   alternates: { canonical: '/collections' },
 };
 
@@ -17,7 +17,8 @@ const CollectionsPage: FC = () => (
         Collections
       </h1>
       <p className="text-base-content/60 mt-3 max-w-xl text-lg">
-        Curated groupings of resources across categories — maintained in{' '}
+        Curated groupings of resources across categories, grouped by series —
+        maintained in{' '}
         <code className="bg-base-200 rounded px-1.5 py-0.5 text-xs">
           packages/data/collections.json
         </code>

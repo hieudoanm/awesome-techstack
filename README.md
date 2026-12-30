@@ -1,6 +1,6 @@
 # Awesome Techstack [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![resources](https://img.shields.io/badge/resources-224-2dd4bf) ![categories](https://img.shields.io/badge/categories-6-7c6cf0) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-techstack)](https://github.com/hieudoanm/awesome-techstack/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-techstack?style=flat)](https://github.com/hieudoanm/awesome-techstack)
+![resources](https://img.shields.io/badge/resources-255-2dd4bf) ![categories](https://img.shields.io/badge/categories-7-7c6cf0) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-techstack)](https://github.com/hieudoanm/awesome-techstack/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-techstack?style=flat)](https://github.com/hieudoanm/awesome-techstack)
 
 ![Awesome Techstack — a structured technology stack directory](assets/branding/svg/og.svg)
 
@@ -19,6 +19,7 @@ Discover frameworks, languages, runtimes, databases, application platforms and d
 - [Data Science](#data-science)
 - [Desktop](#desktop)
 - [Game](#game)
+- [Infrastructure](#infrastructure)
 - [Mobile](#mobile)
 - [Web](#web)
 - [Inclusion criteria](#inclusion-criteria)
@@ -26,26 +27,27 @@ Discover frameworks, languages, runtimes, databases, application platforms and d
 
 ## Overview
 
-Awesome Techstack is a curated, community-maintained directory of technology stack resources: frameworks, languages, runtimes, databases, backend platforms, application distribution channels, game engines, CLI tools and data-science environments. It is built for developers comparing technologies and assembling coherent project stacks.
+Awesome Techstack is a curated, community-maintained directory of technology stack resources: frameworks, languages, runtimes, databases, cloud and application platforms, backend services, developer tools, game engines, CLI tools and data-science environments. It is built for developers comparing technologies, assembling coherent project stacks and studying how large technology companies build production systems.
 
-The catalogue is maintained as structured data — one row per resource in `packages/data/resources.csv` — and rendered both here and on the searchable website. Entries carry technology-role and application-platform tags derived from the original VibeSlotCode dataset; curated collections preserve the index-aligned coherent stack combinations. The same canonical data powers CSV, JSON and SQLite exports, making the project reusable as a dataset rather than only readable as a list.
+The catalogue is maintained as structured data — one row per resource in `packages/data/resources.csv` — and rendered both here and on the searchable website. Entries carry technology-role and application-platform tags where available. [Collections](https://hieudoanm.github.io/awesome-techstack/collections) are grouped into series: **Company Stacks** (12 publicly documented representative stacks from popular technology companies, with source links) and **Reference Stacks** (coherent technology combinations derived from the original VibeSlotCode dataset). The same canonical data powers CSV, JSON and SQLite exports, making the project reusable as a dataset rather than only readable as a list.
 
 ## At a glance
 
 |                   |                  |                 |               |
 | ----------------- | ---------------- | --------------- | ------------- |
-| **224** resources | **6** categories | **6** platforms | **60** stacks |
+| **255** resources | **7** categories | **7** platforms | **72** stacks |
 
 ## Explore categories
 
-| Category     | Resources |
-| ------------ | --------: |
-| CLI          |        33 |
-| Data Science |        35 |
-| Desktop      |        40 |
-| Game         |        40 |
-| Mobile       |        36 |
-| Web          |        40 |
+| Category       | Resources |
+| -------------- | --------: |
+| CLI            |        33 |
+| Data Science   |        35 |
+| Desktop        |        40 |
+| Game           |        40 |
+| Infrastructure |        23 |
+| Mobile         |        37 |
+| Web            |        47 |
 
 ## Resource directory
 
@@ -255,6 +257,73 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 - [Krita](https://krita.org) - Game-development tool for game development. · (platform:game · role:tooling).
 - [Material Maker](https://www.materialmaker.org) - Game-development tool for game development. · (platform:game · role:tooling).
 
+## Infrastructure
+
+### Cloud
+
+- [Amazon Web Services](https://aws.amazon.com) - Cloud computing platform for application infrastructure. · (platform:cloud · role:cloud).
+- [Google Cloud](https://cloud.google.com) - Cloud computing platform for application infrastructure. · (platform:cloud · role:cloud).
+- [Microsoft Azure](https://azure.microsoft.com) - Cloud computing platform for application infrastructure. · (platform:cloud · role:cloud).
+
+### Compute
+
+- [AWS Lambda](https://aws.amazon.com/lambda) - Serverless compute service for application infrastructure. · (platform:cloud · role:compute).
+
+### Container
+
+- [Docker](https://www.docker.com) - Container platform for application infrastructure. · (platform:cloud · role:infrastructure).
+
+### Orchestration
+
+- [Kubernetes](https://kubernetes.io) - Container orchestration platform for application infrastructure. · (platform:cloud · role:infrastructure).
+
+### Infrastructure as Code
+
+- [Terraform](https://www.terraform.io) - Infrastructure-as-code tool for application infrastructure. · (platform:cloud · role:infrastructure).
+
+### Networking
+
+- [NGINX](https://nginx.org) - Web server and reverse proxy for application infrastructure. · (platform:web · role:networking).
+- [Envoy](https://www.envoyproxy.io) - Edge and service proxy for application infrastructure. · (platform:cloud · role:networking).
+
+### Messaging
+
+- [Apache Kafka](https://kafka.apache.org) - Distributed event-streaming platform for application infrastructure. · (platform:cloud · role:messaging).
+
+### Database
+
+- [Apache Cassandra](https://cassandra.apache.org) - Distributed NoSQL database for application infrastructure. · (platform:cloud · role:database).
+- [RocksDB](https://rocksdb.org) - Embeddable key-value storage engine for application infrastructure. · (platform:cloud · role:database).
+- [Vitess](https://vitess.io) - Database clustering system for horizontal MySQL scaling. · (platform:cloud · role:database).
+- [Amazon DynamoDB](https://aws.amazon.com/dynamodb) - Managed key-value and document database for application infrastructure. · (platform:cloud · role:database).
+- [Amazon Aurora](https://aws.amazon.com/rds/aurora) - Managed relational database service for application infrastructure. · (platform:cloud · role:database).
+
+### Search
+
+- [Elasticsearch](https://www.elastic.co/elasticsearch) - Distributed search and analytics engine for application infrastructure. · (platform:cloud · role:search).
+
+### Cache
+
+- [Memcached](https://memcached.org) - Distributed memory caching system for application infrastructure. · (platform:cloud · role:cache).
+
+### Data Warehouse
+
+- [Amazon Redshift](https://aws.amazon.com/redshift) - Managed cloud data warehouse for analytics infrastructure. · (platform:cloud · role:data-warehouse).
+
+### Data Processing
+
+- [Apache Spark](https://spark.apache.org) - Distributed data-processing engine for analytics infrastructure. · (platform:cloud · role:data-processing).
+- [Apache Hadoop](https://hadoop.apache.org) - Distributed data storage and processing platform for analytics infrastructure. · (platform:cloud · role:data-processing).
+- [Apache Beam](https://beam.apache.org) - Unified batch and stream data-processing model for analytics infrastructure. · (platform:cloud · role:data-processing).
+
+### Stream Processing
+
+- [Apache Samza](https://samza.apache.org) - Distributed stream-processing framework for analytics infrastructure. · (platform:cloud · role:data-processing).
+
+### Build
+
+- [Bazel](https://bazel.build) - Build and test system for software development infrastructure. · (role:tooling).
+
 ## Mobile
 
 ### Framework
@@ -304,6 +373,10 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 - [Kinvey](https://www.kinvey.com) - Backend platform for mobile development. · (platform:mobile · role:backend).
 - [Backendless](https://backendless.com) - Backend platform for mobile development. · (platform:mobile · role:backend).
 - [Realm](https://realm.io) - Backend platform for mobile development. · (platform:mobile · role:backend).
+
+### Language
+
+- [Swift](https://www.swift.org) - Programming language for mobile development. · (platform:mobile · role:language).
 
 ## Web
 
@@ -359,11 +432,27 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 - [PlanetScale](https://planetscale.com) - Database for web development. · (platform:web · role:database).
 - [Supabase](https://supabase.com) - Database for web development. · (platform:web/mobile · role:database/backend).
 
+### Language
+
+- [PHP](https://www.php.net) - Programming language for web development. · (platform:web · role:language).
+- [Hack](https://hacklang.org) - Programming language for web development. · (platform:web · role:language).
+
+### Runtime
+
+- [HHVM](https://hhvm.com) - Runtime for web development. · (platform:web · role:runtime).
+
+### API
+
+- [GraphQL](https://graphql.org) - API query language for web development. · (platform:web · role:api).
+- [gRPC](https://grpc.io) - RPC framework for web development. · (platform:web · role:api).
+- [Protocol Buffers](https://protobuf.dev) - Interface definition and serialization format for web development. · (platform:web · role:api).
+- [Apache Thrift](https://thrift.apache.org) - RPC framework for web development. · (platform:web · role:api).
+
 ---
 
 ## Contributing
 
-Help grow the technology stack directory. Contributions of useful frameworks, languages, runtimes, databases, application platforms and developer tools are welcome — use the resource-specific issue forms to submit a resource, correct metadata or report a stale entry, or add it directly in a pull request.
+Help grow the technology stack directory. Contributions of useful frameworks, languages, runtimes, databases, cloud platforms, developer tools and publicly documented company-stack corrections are welcome — use the resource-specific issue forms to submit a resource, correct metadata or report a stale entry, or add it directly in a pull request.
 
 - Entries live in `packages/data/resources.csv` — one row per resource, see [CONTRIBUTING.md](CONTRIBUTING.md) for the format.
 - Curated collections live in `packages/data/collections.json`.

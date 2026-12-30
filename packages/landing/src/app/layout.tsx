@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     template: '%s — Awesome Techstack',
   },
   description:
-    'A structured, machine-readable directory of technology stack resources — frameworks, languages, runtimes, databases, platforms and developer tools — searchable by category, role and platform.',
+    'A structured, machine-readable directory of technology stack resources — frameworks, languages, runtimes, databases, cloud infrastructure and developer tools — plus publicly documented company stack collections.',
   icons: {
     icon: [
       { url: `${BASE}/favicon.ico`, sizes: 'any' },
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Awesome Techstack — structured technology stack directory',
     description:
-      'Frameworks, languages, runtimes, databases, platforms and developer tools across the technology stack landscape — structured, searchable and machine-readable.',
+      'Frameworks, languages, runtimes, databases, cloud infrastructure and developer tools across the technology stack landscape — structured, searchable and machine-readable.',
     images: ['/og.png'],
   },
 };
@@ -60,7 +60,7 @@ const JSON_LD = {
       name: 'Awesome Techstack',
       url: `${SITE_URL}/`,
       description:
-        'A structured, machine-readable directory of frameworks, languages, runtimes, databases, platforms and developer tools.',
+        'A structured, machine-readable directory of frameworks, languages, runtimes, databases, cloud infrastructure and developer tools.',
     },
     {
       '@type': 'Dataset',
