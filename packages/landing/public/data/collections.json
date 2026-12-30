@@ -1023,6 +1023,324 @@
       ]
     },
     {
+      "slug": "jpmorgan-chase",
+      "title": "JPMorgan Chase",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of JPMorgan Chase’s technology stack: Java and Python microservices with Go and Scala, Kafka streaming on Kubernetes (EKS), Terraform-managed AWS infrastructure with Azure in a multi-cloud estate. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "python",
+        "go",
+        "scala",
+        "apache-kafka",
+        "terraform",
+        "docker",
+        "kubernetes",
+        "aws",
+        "microsoft-azure"
+      ],
+      "sources": [
+        {
+          "label": "JPMorgan Chase careers — lead engineer, public cloud (AWS EKS)",
+          "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210772684"
+        },
+        {
+          "label": "JPMorgan Chase careers — software engineer III (Python, Java, Terraform)",
+          "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813709"
+        },
+        {
+          "label": "JPMorgan Chase careers — lead developer, AI platform (AWS MSK, EKS)",
+          "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790612"
+        }
+      ]
+    },
+    {
+      "slug": "bank-of-america",
+      "title": "Bank of America",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Bank of America’s technology stack: Java and Spring microservices with Python and Node.js, Kafka and RabbitMQ messaging, Kubernetes and OpenShift container platforms, and AWS cloud modernizing the CashPro digital banking platform. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "spring-boot",
+        "python",
+        "nodejs",
+        "apache-kafka",
+        "docker",
+        "kubernetes",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Bank of America careers — senior architect, CashPro (AWS, microservices)",
+          "url": "https://careers.bankofamerica.com/en-us/job-detail/26014835/technical-architect-multiple-locations"
+        },
+        {
+          "label": "Bank of America careers — senior engineer, payments modernization (Java, Kafka)",
+          "url": "https://careers.bankofamerica.com/en-us/job-detail/26004291/senior-engineer-payments-modernization-multiple-locations-esomprank-k8uuvpyxzp-9"
+        },
+        {
+          "label": "Bank of America careers — software engineer III, GenAI platform (Python, Kubernetes)",
+          "url": "https://careers.bankofamerica.com/en-us/job-detail/26039545/software-engineer-iii-gbs-ind-chennai-india-esomprank-ipk4be3dw7-18"
+        }
+      ]
+    },
+    {
+      "slug": "citi",
+      "title": "Citi",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Citi’s technology stack: Java and Spring Boot microservices at 99.999% availability for real-time payments, Kafka event streaming with Flink, Angular and React frontends, and cloud-native deployment on OpenShift, Kubernetes and Docker with Prometheus and Grafana observability. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "angular",
+        "react",
+        "java",
+        "spring-boot",
+        "apache-kafka",
+        "docker",
+        "kubernetes",
+        "prometheus",
+        "grafana"
+      ],
+      "sources": [
+        {
+          "label": "Citi careers — Java microservices development lead (Kafka, Spring Cloud)",
+          "url": "https://jobs.citi.com/job/jersey-city/java-microservices-development-lead/287/105015034528"
+        },
+        {
+          "label": "Citi careers — full stack Java engineer (Angular, React, cloud-native)",
+          "url": "https://jobs.citi.com/job/jersey-city/full-stack-java-engineer-assistant-vice-president/287/104179670576"
+        },
+        {
+          "label": "Citi careers — Java lead engineer (Flink, OpenShift, Kubernetes)",
+          "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Java-Lead-Engineer---Vice-President_261017961"
+        }
+      ]
+    },
+    {
+      "slug": "wells-fargo",
+      "title": "Wells Fargo",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Wells Fargo’s technology stack: Java and Spring Boot microservices with Python data services, Kafka and Solace messaging, SQL Server and MongoDB persistence, across a multi-cloud estate spanning Azure, Google Cloud and AWS. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "spring-boot",
+        "python",
+        "mongodb",
+        "apache-kafka",
+        "docker",
+        "kubernetes",
+        "microsoft-azure",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Wells Fargo careers — lead Java engineer (Kafka, multi-cloud)",
+          "url": "https://wf.wd1.myworkdayjobs.com/wellsfargojobs/job/lead-java-software-engineer_r-593366"
+        },
+        {
+          "label": "Wells Fargo careers — principal engineer (Spring Boot, MongoDB)",
+          "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Principal-Engineer-Java---Spring-Boot---Microservices---Capital-Markets-Technology_R-592468"
+        },
+        {
+          "label": "Wells Fargo careers — senior engineer, capital markets cloud modernization",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-592739/senior-software-engineer-capital-markets-technology-java-microservices-cloud-modernization/"
+        }
+      ]
+    },
+    {
+      "slug": "rabobank",
+      "title": "Rabobank",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Rabobank’s technology stack: a large Java estate where all new code is written in Kotlin with Spring Boot, Kafka event streaming, and a Kubernetes estate spanning roughly 150 AKS clusters, 40 EKS clusters and on-premises OpenShift, secured with Cilium zero-trust networking. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "kotlin",
+        "spring-boot",
+        "apache-kafka",
+        "docker",
+        "kubernetes",
+        "microsoft-azure",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Rabobank — moving from Java to Kotlin",
+          "url": "https://rabobank.jobs/en/techblog/moving-from-java-to-kotlin-rabobank/"
+        },
+        {
+          "label": "CNCF — Rabobank zero-trust networking with Cilium",
+          "url": "https://www.cncf.io/case-studies/rabobank/"
+        },
+        {
+          "label": "Rabobank careers — software engineer tech stack",
+          "url": "https://rabobank.jobs/en/expertise/it/software-engineer/"
+        }
+      ]
+    },
+    {
+      "slug": "abn-amro",
+      "title": "ABN AMRO",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of ABN AMRO’s technology stack: polyglot applications led by Java and Spring Boot on Azure Kubernetes Service within a deliberately hybrid, multi-cloud estate spanning Azure, AWS and private cloud, built by the Stratus container platform team. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "spring-boot",
+        "docker",
+        "kubernetes",
+        "microsoft-azure",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Microsoft — ABN AMRO’s cloud-smart journey with AKS",
+          "url": "https://www.microsoft.com/en/customers/story/19151-abn-amro-bank-nv-azure-kubernetes-service"
+        },
+        {
+          "label": "HashiCorp — DevSecOps in ABN AMRO’s multi-cloud environment",
+          "url": "https://www.hashicorp.com/en/resources/how-abn-amro-implementing-devsecops-multi-cloud-environment"
+        },
+        {
+          "label": "ABN AMRO Developer — multi-cloud modernization journey",
+          "url": "https://medium.com/abn-amro-developer/abn-amro-technology-leaders-share-multi-cloud-modernization-journey-aeed32f343f"
+        }
+      ]
+    },
+    {
+      "slug": "rbc",
+      "title": "RBC",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Royal Bank of Canada’s technology stack: Angular frontends with Java and Spring Boot services plus Node.js and Python, Kafka and Redis integration layers, containerized on Kubernetes and OpenShift across Azure, AWS and Google Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "angular",
+        "java",
+        "spring-boot",
+        "nodejs",
+        "python",
+        "apache-kafka",
+        "redis",
+        "docker",
+        "kubernetes",
+        "microsoft-azure",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "RBC careers — senior full stack developer (Angular, Spring Boot, Kubernetes)",
+          "url": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000194686EXTERNALENCA/Senior-Full-Stack-Developer-AI-Developer-Productivity"
+        },
+        {
+          "label": "RBC careers — lead full stack engineer (.NET to Azure, Kafka)",
+          "url": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000191970EXTERNALENCA/Lead-Full-Stack-Engineer"
+        }
+      ]
+    },
+    {
+      "slug": "td-bank",
+      "title": "TD Bank",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of TD Bank’s technology stack: Java and Spring Boot microservices with Python and Angular, Kafka event streaming, and containerized deployment on Azure AKS within a multi-cloud strategy. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "angular",
+        "java",
+        "spring-boot",
+        "python",
+        "apache-kafka",
+        "docker",
+        "kubernetes",
+        "microsoft-azure"
+      ],
+      "sources": [
+        {
+          "label": "TD careers — global transaction banking engineer (Spring Boot, Kafka, Azure)",
+          "url": "https://wd3.myworkdaysite.com/recruiting/td/TD_Bank_Careers/job/Global-Transaction-Banking--GTB---Engineer-I_R_1500942"
+        },
+        {
+          "label": "TD careers — senior IT developer (AKS, Kafka event streaming)",
+          "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Senior-IT-Developer_R_1509004"
+        },
+        {
+          "label": "TD careers — software engineer II, full stack (Java, Angular)",
+          "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Software-Engineer-II--Full-Stack-_R_1520711"
+        }
+      ]
+    },
+    {
+      "slug": "dbs",
+      "title": "DBS",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of DBS Bank’s technology stack: Java and Spring Boot microservices with PostgreSQL-family databases on Kubernetes across AWS, Azure and GCP, with Prometheus observability — shaped by the GANDALF transformation program that committed the bank to open source, public cloud and automation. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "spring-boot",
+        "postgresql",
+        "docker",
+        "kubernetes",
+        "prometheus",
+        "aws",
+        "microsoft-azure",
+        "google-cloud"
+      ],
+      "sources": [
+        {
+          "label": "ETCIO — DBS’ GANDALF digital transformation",
+          "url": "https://cio.economictimes.indiatimes.com/news/strategy-and-management/reinventing-banking-a-look-at-dbs-banks-digital-transformation-journey/77754858"
+        },
+        {
+          "label": "DBS careers — platform and AI infrastructure engineer",
+          "url": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/AVP--Platform---AI-Infrastructure-Engineer--Group-Infrastructure---Cloud--Group-Technology_WD90104"
+        },
+        {
+          "label": "DBS — CIO statement 2024 (microservices, cloud)",
+          "url": "https://www.dbs.com/annualreports/2024/cio-statement.html"
+        }
+      ]
+    },
+    {
+      "slug": "ocbc",
+      "title": "OCBC",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of OCBC’s technology stack: Java and Spring Boot microservices with Apache Camel integration, Kafka and IBM MQ messaging, WSO2 API platforms, and cloud-native deployment on OpenShift and Kubernetes across AWS. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "spring-boot",
+        "kotlin",
+        "apache-kafka",
+        "docker",
+        "kubernetes",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "OCBC careers — software engineer, group engineering",
+          "url": "https://ocbc.wd102.myworkdayjobs.com/en-US/External/job/Software-Engineer---Group-Engineering_JR00011947"
+        },
+        {
+          "label": "OCBC careers — open systems tech lead (Spring Boot, WSO2, AWS)",
+          "url": "https://ocbc.wd102.myworkdayjobs.com/en-US/External/job/Open-Systems-Tech-Lead_JR00012351"
+        },
+        {
+          "label": "OCBC careers — full stack engineer (Java, Kotlin, Kubernetes)",
+          "url": "https://ocbc.wd102.myworkdayjobs.com/en-US/External/job/Full-Stack-Engineer_JR00008224"
+        }
+      ]
+    },
+    {
+      "slug": "uob",
+      "title": "UOB",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of UOB’s technology stack: containerized applications on Kubernetes and OpenShift platforms spanning AWS, Azure, Google Cloud and on-premises environments, with framework teams building cloud-native data and integration platforms. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["docker", "kubernetes", "aws", "microsoft-azure", "google-cloud"],
+      "sources": [
+        {
+          "label": "UOB careers — container platform engineering lead",
+          "url": "https://uobgroup.wd3.myworkdayjobs.com/en-US/UOBExternal/job/First-VP--Container-Platform-Engineering-Lead--Group-Infrastructure---Platform-Services_JR100731"
+        },
+        {
+          "label": "UOB careers — VP technical lead, cloud technologies",
+          "url": "https://sg.linkedin.com/jobs/view/vp-technical-lead-cloud-technologies-group-technology-ops-at-uob-4048965567"
+        }
+      ]
+    },
+    {
       "slug": "react-tailwind-css-expressjs-postgresql",
       "title": "React + Tailwind CSS + Express.js + PostgreSQL",
       "description": "A coherent web technology stack combining React, Tailwind CSS, Express.js and PostgreSQL.",

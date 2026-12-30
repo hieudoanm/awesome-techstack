@@ -29,13 +29,13 @@ Discover frameworks, languages, runtimes, databases, application platforms and d
 
 Awesome Techstack is a curated, community-maintained directory of technology stack resources: frameworks, languages, runtimes, databases, cloud and application platforms, backend services, developer tools, game engines, CLI tools and data-science environments. It is built for developers comparing technologies, assembling coherent project stacks and studying how large technology companies build production systems.
 
-The catalogue is maintained as structured data — one row per resource in `packages/data/resources.csv` — and rendered both here and on the searchable website. Entries carry technology-role and application-platform tags where available. [Collections](https://hieudoanm.github.io/awesome-techstack/collections) are grouped into series: **Company Stacks** (31 publicly documented representative stacks from popular technology companies, with source links) and **Reference Stacks** (coherent technology combinations derived from the original VibeSlotCode dataset). The same canonical data powers CSV, JSON and SQLite exports, making the project reusable as a dataset rather than only readable as a list.
+The catalogue is maintained as structured data — one row per resource in `packages/data/resources.csv` — and rendered both here and on the searchable website. Entries carry technology-role and application-platform tags where available. [Collections](https://hieudoanm.github.io/awesome-techstack/collections) are grouped into series: **Company Stacks** (42 publicly documented representative stacks from popular technology companies, with source links) and **Reference Stacks** (coherent technology combinations derived from the original VibeSlotCode dataset). The same canonical data powers CSV, JSON and SQLite exports, making the project reusable as a dataset rather than only readable as a list.
 
 ## At a glance
 
-|                   |                  |                 |               |
-| ----------------- | ---------------- | --------------- | ------------- |
-| **265** resources | **7** categories | **7** platforms | **91** stacks |
+|                   |                  |                 |                |
+| ----------------- | ---------------- | --------------- | -------------- |
+| **265** resources | **7** categories | **7** platforms | **102** stacks |
 
 ## Explore categories
 
