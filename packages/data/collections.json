@@ -935,6 +935,94 @@
       ]
     },
     {
+      "slug": "deutsche-bank",
+      "title": "Deutsche Bank",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Deutsche Bank’s technology stack: Java and Spring Boot microservices with Python, Terraform-managed Google Cloud platforms (GKE, Cloud Run, Pub/Sub, Spanner, BigQuery) behind Landing Zone automation, plus the Autobahn FX trading platform on Google Distributed Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "spring-boot",
+        "python",
+        "terraform",
+        "docker",
+        "kubernetes",
+        "google-cloud",
+        "bigquery"
+      ],
+      "sources": [
+        {
+          "label": "Google Cloud — Deutsche Bank’s Autobahn FX on Distributed Cloud",
+          "url": "https://cloud.google.com/blog/topics/hybrid-cloud/deutsche-bank-uses-google-distributed-cloud"
+        },
+        {
+          "label": "Google Cloud — DevOps Awards 2022 winner Deutsche Bank",
+          "url": "https://cloud.google.com/blog/products/devops-sre/devops-awards-2022-winner-deutsche-bank"
+        },
+        {
+          "label": "Deutsche Bank careers — Java lead engineer (Spring Boot on GCP)",
+          "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Java-Lead-Engineer--f-m-x-_R0456058"
+        }
+      ]
+    },
+    {
+      "slug": "commerzbank",
+      "title": "Commerzbank",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Commerzbank’s technology stack: Java and Spring Boot microservices with Kotlin, React and Angular frontends, Swift mobile apps, Kafka and OpenShift/Kubernetes across Azure and Google Cloud, alongside a mainframe backbone the bank publicly describes as a future-oriented platform. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "react",
+        "angular",
+        "java",
+        "spring-boot",
+        "kotlin",
+        "swift",
+        "postgresql",
+        "apache-kafka",
+        "kubernetes",
+        "microsoft-azure",
+        "google-cloud"
+      ],
+      "sources": [
+        {
+          "label": "Commerzbank — our tech stack",
+          "url": "https://commerzbank.bg/technology-and-innovation/"
+        },
+        {
+          "label": "Commerzbank — IT careers: mainframe backbone, Kafka and API platforms",
+          "url": "https://www.commerzbank.de/group/careers/job-opportunities/it.html"
+        },
+        {
+          "label": "Commerzbank careers — senior cloud infrastructure engineer",
+          "url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=59179&language=2"
+        },
+        {
+          "label": "Commerzbank careers — senior Java developer, digital channels",
+          "url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62583"
+        }
+      ]
+    },
+    {
+      "slug": "ing",
+      "title": "ING",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of ING’s technology stack — including ING Deutschland, one of Germany’s largest retail banks: a heavily Java-centred estate with fast-growing Kotlin adoption (including the Benelux payment gateway), Spring Boot services, and more than 2,000 microservices behind a custom service mesh across a hybrid cloud on Kubernetes. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["java", "kotlin", "spring-boot", "kubernetes"],
+      "sources": [
+        {
+          "label": "ING — Kotlin adoption inside ING, 5 years later",
+          "url": "https://medium.com/ing-blog/kotlin-adoption-inside-ing-5-years-later-df6421b14dc4"
+        },
+        {
+          "label": "ING — evolving ING’s service mesh",
+          "url": "https://medium.com/ing-blog/evolving-ings-service-mesh-d00babf6b4c0"
+        },
+        {
+          "label": "Der Bank Blog — ING Deutschland core banking transformation",
+          "url": "https://www.der-bank-blog.de/die-evolution-kernbankensystems-ing/strategie/37717587/"
+        }
+      ]
+    },
+    {
       "slug": "react-tailwind-css-expressjs-postgresql",
       "title": "React + Tailwind CSS + Express.js + PostgreSQL",
       "description": "A coherent web technology stack combining React, Tailwind CSS, Express.js and PostgreSQL.",
