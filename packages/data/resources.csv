@@ -241,9 +241,13 @@ Terraform,terraform,Infrastructure-as-code tool for application infrastructure,,
 NGINX,nginx,Web server and reverse proxy for application infrastructure,,,Infrastructure,Networking,unknown,,https://nginx.org,,,,,,,,networking,web
 Envoy,envoy,Edge and service proxy for application infrastructure,,,Infrastructure,Networking,unknown,,https://www.envoyproxy.io,,,,,,,,networking,cloud
 Apache Kafka,apache-kafka,Distributed event-streaming platform for application infrastructure,,,Infrastructure,Messaging,unknown,,https://kafka.apache.org,,,,,,,,messaging,cloud
+Amazon SQS,amazon-sqs,Managed message queue service for application infrastructure,,,Infrastructure,Messaging,unknown,,https://aws.amazon.com/sqs,,,,,,,,messaging,cloud
+Amazon Kinesis,amazon-kinesis,Managed data streaming service for application infrastructure,,,Infrastructure,Messaging,unknown,,https://aws.amazon.com/kinesis,,,,,,,,messaging,cloud
+NSQ,nsq,Distributed messaging platform for application infrastructure,,,Infrastructure,Messaging,unknown,,https://nsq.io,,,,,,,,messaging,cloud
 Apache Cassandra,apache-cassandra,Distributed NoSQL database for application infrastructure,,,Infrastructure,Database,unknown,,https://cassandra.apache.org,,,,,,,,database,cloud
 Elasticsearch,elasticsearch,Distributed search and analytics engine for application infrastructure,,,Infrastructure,Search,unknown,,https://www.elastic.co/elasticsearch,,,,,,,,search,cloud
 Memcached,memcached,Distributed memory caching system for application infrastructure,,,Infrastructure,Cache,unknown,,https://memcached.org,,,,,,,,cache,cloud
+Prometheus,prometheus,Monitoring and alerting system for application infrastructure,,,Infrastructure,Observability,unknown,,https://prometheus.io,,,,,,,,observability,cloud
 RocksDB,rocksdb,Embeddable key-value storage engine for application infrastructure,,,Infrastructure,Database,unknown,,https://rocksdb.org,,,,,,,,database,cloud
 Vitess,vitess,Database clustering system for horizontal MySQL scaling,,,Infrastructure,Database,unknown,,https://vitess.io,,,,,,,,database,cloud
 Amazon DynamoDB,amazon-dynamodb,Managed key-value and document database for application infrastructure,,,Infrastructure,Database,unknown,,https://aws.amazon.com/dynamodb,,,,,,,,database,cloud

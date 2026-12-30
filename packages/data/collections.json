@@ -393,6 +393,129 @@
       ]
     },
     {
+      "slug": "monzo",
+      "title": "Monzo",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Monzo\u2019s technology stack across native mobile apps, web tools, Go microservices, storage, messaging, service networking, cloud infrastructure and observability. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "swift",
+        "kotlin",
+        "react",
+        "go",
+        "apache-cassandra",
+        "apache-kafka",
+        "nsq",
+        "envoy",
+        "docker",
+        "kubernetes",
+        "aws",
+        "google-cloud",
+        "prometheus"
+      ],
+      "sources": [
+        {
+          "label": "Monzo \u2014 Building a Modern Bank Backend",
+          "url": "https://monzo.com/blog/2016/09/19/building-a-modern-bank-backend"
+        },
+        {
+          "label": "Monzo \u2014 backend software engineer stack",
+          "url": "https://job-boards.greenhouse.io/monzo/jobs/8392754"
+        },
+        {
+          "label": "Monzo \u2014 Android engineer role",
+          "url": "https://job-boards.greenhouse.io/monzo/jobs/7343996"
+        },
+        {
+          "label": "Monzo \u2014 monitoring with Prometheus",
+          "url": "https://monzo.com/blog/2018/07/27/how-we-monitor-monzo"
+        },
+        {
+          "label": "Monzo \u2014 on-call, Kafka and NSQ",
+          "url": "https://monzo.com/blog/2018/09/20/on-call"
+        }
+      ]
+    },
+    {
+      "slug": "revolut",
+      "title": "Revolut",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Revolut\u2019s technology stack across native mobile apps, web clients, Java backend services, relational storage, caching, containers, cloud infrastructure and observability. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "swift",
+        "kotlin",
+        "react",
+        "typescript",
+        "java",
+        "postgresql",
+        "redis",
+        "docker",
+        "kubernetes",
+        "google-cloud",
+        "prometheus",
+        "grafana"
+      ],
+      "sources": [
+        {
+          "label": "Revolut \u2014 Java interview stack",
+          "url": "https://www.revolut.com/blog/post/how-to-ace-your-java-interview-at-revolut/"
+        },
+        {
+          "label": "Revolut \u2014 core platform engineer stack",
+          "url": "https://www.revolut.com/careers/position/software-engineer-java-core-platform-cbaeedab-30bf-465d-b0b5-9f83af7bad1c/"
+        },
+        {
+          "label": "Revolut \u2014 frontend engineer role",
+          "url": "https://www.revolut.com/careers/position/software-engineer-frontend-7b7398f5-93c5-4060-b76b-e83e68e8e64c/"
+        },
+        {
+          "label": "Revolut \u2014 Android engineer role",
+          "url": "https://www.revolut.com/careers/position/graduate-programme-2027-software-engineer-android-dc268c11-5ef2-4398-8fe7-6e89dc8aebee/"
+        },
+        {
+          "label": "Revolut \u2014 iOS engineer role",
+          "url": "https://www.revolut.com/careers/position/graduate-programme-2027-software-engineer-ios-726455bb-b707-4798-831d-253f7c8773de/"
+        }
+      ]
+    },
+    {
+      "slug": "n26",
+      "title": "N26",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of N26\u2019s technology stack across native mobile apps, polyglot microservices, relational storage, event streaming, container orchestration and AWS cloud infrastructure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "swift",
+        "kotlin",
+        "java",
+        "python",
+        "typescript",
+        "spring-boot",
+        "postgresql",
+        "apache-kafka",
+        "amazon-sqs",
+        "amazon-kinesis",
+        "kubernetes",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "N26 \u2014 Tech at N26: the bank in the cloud",
+          "url": "https://n26.com/en-eu/blog/tech-at-n26-the-bank-in-the-cloud"
+        },
+        {
+          "label": "N26 \u2014 Kubernetes and site reliability",
+          "url": "https://n26.com/en-eu/blog/kubernetes-and-site-reliability-at-n26-an-engineering-success-story"
+        },
+        {
+          "label": "Inside N26 \u2014 technology stack and architecture tour",
+          "url": "https://medium.com/insiden26/engineering-at-n26-a-tour-of-our-tech-stack-and-architecture-9e58ce96f889"
+        },
+        {
+          "label": "QCon \u2014 Scaling N26 Technology Through Hypergrowth",
+          "url": "https://archive.qconlondon.com/london2020/presentation/scaling-n26-technology-through-hypergrowth"
+        }
+      ]
+    },
+    {
       "slug": "react-tailwind-css-expressjs-postgresql",
       "title": "React + Tailwind CSS + Express.js + PostgreSQL",
       "description": "A coherent web technology stack combining React, Tailwind CSS, Express.js and PostgreSQL.",
