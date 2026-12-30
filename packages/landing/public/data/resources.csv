@@ -166,6 +166,7 @@ Haskell,haskell,Programming language for CLI development,,,CLI,Language,unknown,
 Java,java,Programming language for CLI development,,,CLI,Language,unknown,,https://www.java.com,,,,,,,,language,cli;data-science
 Nim,nim,Programming language for CLI development,,,CLI,Language,unknown,,https://nim-lang.org,,,,,,,,language;runtime,cli
 Clojure,clojure,Programming language for CLI development,,,CLI,Language,unknown,,https://clojure.org,,,,,,,,language;runtime,cli
+Erlang,erlang,Programming language for CLI development,,,CLI,Language,unknown,,https://www.erlang.org,,,,,,,,language;runtime,cli
 Cobra,cobra,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://cobra.dev,,,,,,,,parser,cli
 Clap,clap,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://docs.rs/clap,,,,,,,,parser,cli
 Commander,commander,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://github.com/tj/commander.js,,,,,,,,parser,cli
@@ -257,6 +258,7 @@ Amazon Aurora,amazon-aurora,Managed relational database service for application 
 Datomic,datomic,Immutable transactional database for application infrastructure,,,Infrastructure,Database,unknown,,https://www.datomic.com,,,,,,,,database,cloud
 Amazon Redshift,amazon-redshift,Managed cloud data warehouse for analytics infrastructure,,,Infrastructure,Data Warehouse,unknown,,https://aws.amazon.com/redshift,,,,,,,,data-warehouse,cloud
 Snowflake,snowflake,Cloud data warehouse for analytics infrastructure,,,Infrastructure,Data Warehouse,unknown,,https://www.snowflake.com,,,,,,,,data-warehouse,cloud
+BigQuery,bigquery,Serverless cloud data warehouse for analytics infrastructure,,,Infrastructure,Data Warehouse,unknown,,https://cloud.google.com/bigquery,,,,,,,,data-warehouse,cloud
 Apache Spark,apache-spark,Distributed data-processing engine for analytics infrastructure,,,Infrastructure,Data Processing,unknown,,https://spark.apache.org,,,,,,,,data-processing,cloud
 Apache Hadoop,apache-hadoop,Distributed data storage and processing platform for analytics infrastructure,,,Infrastructure,Data Processing,unknown,,https://hadoop.apache.org,,,,,,,,data-processing,cloud
 Apache Samza,apache-samza,Distributed stream-processing framework for analytics infrastructure,,,Infrastructure,Stream Processing,unknown,,https://samza.apache.org,,,,,,,,data-processing,cloud

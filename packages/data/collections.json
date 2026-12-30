@@ -654,6 +654,158 @@
       ]
     },
     {
+      "slug": "klarna",
+      "title": "Klarna",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Klarna’s technology stack: fault-tolerant Erlang core payment systems originally built on Mnesia and migrated to PostgreSQL, Kafka streaming, Scala services, and AWS cloud infrastructure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["erlang", "scala", "postgresql", "apache-kafka", "aws"],
+      "sources": [
+        {
+          "label": "Klarna — open source Erlang projects",
+          "url": "https://klarna.github.io/"
+        },
+        {
+          "label": "Erlang Solutions — Klarna payment system case study",
+          "url": "https://www.erlang-solutions.com/case-studies/klarna/"
+        },
+        {
+          "label": "Klarna Engineering — guardians of consistency (Mnesia to Postgres)",
+          "url": "https://medium.com/@onno.vos.dev/guardians-of-consistency-caf10252313e"
+        }
+      ]
+    },
+    {
+      "slug": "barclays",
+      "title": "Barclays",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Barclays’ technology stack: Java and Spring Boot microservices alongside Python and TypeScript, Kafka streaming on Kubernetes across AWS and Azure with OpenShift, reflecting an all-in public cloud strategy. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "spring-boot",
+        "python",
+        "typescript",
+        "apache-kafka",
+        "docker",
+        "kubernetes",
+        "aws",
+        "microsoft-azure"
+      ],
+      "sources": [
+        {
+          "label": "Factor House — how Barclays uses Apache Kafka in production",
+          "url": "https://factorhouse.io/articles/barclays-kafka-architecture/"
+        },
+        {
+          "label": "Barclays careers — cross framework software engineer",
+          "url": "https://search.jobs.barclays/job/whippany/cross-framework-software-engineer/13015/105224511776"
+        },
+        {
+          "label": "Computer Weekly — Barclays’ all-in move to AWS",
+          "url": "https://www.computerweekly.com/news/252443653/Barclays-banks-on-DevOps-to-support-all-in-move-to-AWS-public-cloud"
+        }
+      ]
+    },
+    {
+      "slug": "hsbc",
+      "title": "HSBC",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of HSBC’s technology stack: Java and Spring Boot microservices with Python analytics services and React frontends, deployed on GCP and Kubernetes, with cloud-native risk platforms built on Apache Beam, Dataflow and BigQuery. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "spring-boot",
+        "python",
+        "react",
+        "grpc",
+        "redis",
+        "apache-beam",
+        "docker",
+        "kubernetes",
+        "google-cloud",
+        "bigquery"
+      ],
+      "sources": [
+        {
+          "label": "HSBC careers — Java microservices consultant specialist",
+          "url": "https://apply.careers.hsbc.com/job/Pune-Java%2CMicroservicesConsultant-Specialist-MH-411006/1380559357/"
+        },
+        {
+          "label": "HSBC careers — fullstack Python developer",
+          "url": "https://apply.careers.hsbc.com/job/Bangalore-Fullstack-developer-Python-KA-560103/1378694857/"
+        },
+        {
+          "label": "Google Cloud — HSBC NOLA risk engine on Dataflow and Beam",
+          "url": "https://cloud.google.com/customers/hsbc-nola"
+        },
+        {
+          "label": "Google Cloud — HSBC data warehouse migration to BigQuery",
+          "url": "https://cloud.google.com/blog/products/data-analytics/adopting-cloud-with-new-inventions-along-the-way-charges-up-hsbc"
+        }
+      ]
+    },
+    {
+      "slug": "lloyds-banking-group",
+      "title": "Lloyds Banking Group",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Lloyds Banking Group’s technology stack: Kafka event streaming from core banking into Cassandra systems of engagement, with hybrid cloud platforms across Google Cloud and Azure running Kubernetes. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "apache-kafka",
+        "apache-cassandra",
+        "docker",
+        "kubernetes",
+        "google-cloud",
+        "microsoft-azure"
+      ],
+      "sources": [
+        {
+          "label": "Lloyds Banking Group — hybrid cloud streaming and modernising payments",
+          "url": "https://www.slideshare.net/slideshow/hybrid-cloud-streaming-and-modernising-payments-at-lloyds-banking-group/267076284"
+        },
+        {
+          "label": "Lloyds Banking Group careers — cloud engineering",
+          "url": "https://www.lloydsbankinggroup.com/careers/our-teams/tech-and-transformation/cloud.html"
+        },
+        {
+          "label": "The Stack — Lloyds’ cloud-first transformation",
+          "url": "https://www.thestack.technology/lloyds-chase-transformation/"
+        }
+      ]
+    },
+    {
+      "slug": "natwest-group",
+      "title": "NatWest Group",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of NatWest Group’s technology stack: React and Angular frontends, Java and Spring Boot services with Python, Kafka and Hadoop data platforms with PostgreSQL and Snowflake, running on AWS and Google Cloud with Kubernetes. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "react",
+        "angular",
+        "java",
+        "spring-boot",
+        "python",
+        "postgresql",
+        "apache-kafka",
+        "apache-hadoop",
+        "snowflake",
+        "docker",
+        "kubernetes",
+        "aws",
+        "google-cloud"
+      ],
+      "sources": [
+        {
+          "label": "NatWest Group careers — our tech stack",
+          "url": "https://jobs.natwestgroup.com/pages/technology-digital-data"
+        },
+        {
+          "label": "NatWest Group careers — software engineer (Java, Spring Boot, Docker)",
+          "url": "https://jobs.natwestgroup.com/jobs/18474497-software-engineer"
+        },
+        {
+          "label": "NatWest Group careers — Kubernetes platform engineering",
+          "url": "https://jobs.natwestgroup.com/jobs/18507875-software-engineer-kubernetes-platform-engineering-and-deployment-automation-vp"
+        }
+      ]
+    },
+    {
       "slug": "react-tailwind-css-expressjs-postgresql",
       "title": "React + Tailwind CSS + Express.js + PostgreSQL",
       "description": "A coherent web technology stack combining React, Tailwind CSS, Express.js and PostgreSQL.",

@@ -1,6 +1,6 @@
 # Awesome Techstack [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![resources](https://img.shields.io/badge/resources-263-2dd4bf) ![categories](https://img.shields.io/badge/categories-7-7c6cf0) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-techstack)](https://github.com/hieudoanm/awesome-techstack/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-techstack?style=flat)](https://github.com/hieudoanm/awesome-techstack)
+![resources](https://img.shields.io/badge/resources-265-2dd4bf) ![categories](https://img.shields.io/badge/categories-7-7c6cf0) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-techstack)](https://github.com/hieudoanm/awesome-techstack/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-techstack?style=flat)](https://github.com/hieudoanm/awesome-techstack)
 
 ![Awesome Techstack — a structured technology stack directory](assets/branding/svg/og.svg)
 
@@ -29,23 +29,23 @@ Discover frameworks, languages, runtimes, databases, application platforms and d
 
 Awesome Techstack is a curated, community-maintained directory of technology stack resources: frameworks, languages, runtimes, databases, cloud and application platforms, backend services, developer tools, game engines, CLI tools and data-science environments. It is built for developers comparing technologies, assembling coherent project stacks and studying how large technology companies build production systems.
 
-The catalogue is maintained as structured data — one row per resource in `packages/data/resources.csv` — and rendered both here and on the searchable website. Entries carry technology-role and application-platform tags where available. [Collections](https://hieudoanm.github.io/awesome-techstack/collections) are grouped into series: **Company Stacks** (19 publicly documented representative stacks from popular technology companies, with source links) and **Reference Stacks** (coherent technology combinations derived from the original VibeSlotCode dataset). The same canonical data powers CSV, JSON and SQLite exports, making the project reusable as a dataset rather than only readable as a list.
+The catalogue is maintained as structured data — one row per resource in `packages/data/resources.csv` — and rendered both here and on the searchable website. Entries carry technology-role and application-platform tags where available. [Collections](https://hieudoanm.github.io/awesome-techstack/collections) are grouped into series: **Company Stacks** (24 publicly documented representative stacks from popular technology companies, with source links) and **Reference Stacks** (coherent technology combinations derived from the original VibeSlotCode dataset). The same canonical data powers CSV, JSON and SQLite exports, making the project reusable as a dataset rather than only readable as a list.
 
 ## At a glance
 
 |                   |                  |                 |               |
 | ----------------- | ---------------- | --------------- | ------------- |
-| **263** resources | **7** categories | **7** platforms | **79** stacks |
+| **265** resources | **7** categories | **7** platforms | **84** stacks |
 
 ## Explore categories
 
 | Category       | Resources |
 | -------------- | --------: |
-| CLI            |        34 |
+| CLI            |        35 |
 | Data Science   |        35 |
 | Desktop        |        40 |
 | Game           |        40 |
-| Infrastructure |        29 |
+| Infrastructure |        30 |
 | Mobile         |        38 |
 | Web            |        47 |
 
@@ -68,6 +68,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 - [Java](https://www.java.com) - Programming language for CLI development. · (platform:cli/data-science · role:language).
 - [Nim](https://nim-lang.org) - Programming language for CLI development. · (platform:cli · role:language/runtime).
 - [Clojure](https://clojure.org) - Programming language for CLI development. · (platform:cli · role:language/runtime).
+- [Erlang](https://www.erlang.org) - Programming language for CLI development. · (platform:cli · role:language/runtime).
 
 ### Parser
 
@@ -319,6 +320,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 
 - [Amazon Redshift](https://aws.amazon.com/redshift) - Managed cloud data warehouse for analytics infrastructure. · (platform:cloud · role:data-warehouse).
 - [Snowflake](https://www.snowflake.com) - Cloud data warehouse for analytics infrastructure. · (platform:cloud · role:data-warehouse).
+- [BigQuery](https://cloud.google.com/bigquery) - Serverless cloud data warehouse for analytics infrastructure. · (platform:cloud · role:data-warehouse).
 
 ### Data Processing
 
