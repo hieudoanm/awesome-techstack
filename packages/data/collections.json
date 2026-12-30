@@ -1341,6 +1341,88 @@
       ]
     },
     {
+      "slug": "bank-of-ireland",
+      "title": "Bank of Ireland",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Bank of Ireland’s technology stack: Java, Go and Python engineering on cloud landing zones spanning AWS and Azure, automated with Terraform and CloudFormation infrastructure as code by a DevOps centre of excellence. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["java", "go", "python", "terraform", "aws", "microsoft-azure"],
+      "sources": [
+        {
+          "label": "Bank of Ireland careers — senior cloud platform engineer (AWS, Azure, Terraform)",
+          "url": "https://www.irishjobs.ie/job/senior-cloud-platform-engineer/bank-of-ireland-group-job107707082"
+        },
+        {
+          "label": "Bank of Ireland careers — DevOps engineer (IaC, Java, Go, Python)",
+          "url": "https://www.getirishjobs.com/jobs/view/devops-engineer-29"
+        },
+        {
+          "label": "Bank of Ireland careers — technology, security and engineering",
+          "url": "https://careers.bankofireland.com/go/Technology%2C-Security-&-Engineering/9685355/"
+        }
+      ]
+    },
+    {
+      "slug": "aib",
+      "title": "AIB",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of AIB’s technology stack: Java and Spring Boot microservice frameworks shared across the bank, REST APIs with event-driven messaging, and containerisation with Docker on OpenShift and Kubernetes as part of its cloud migration. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["java", "spring-boot", "docker", "kubernetes"],
+      "sources": [
+        {
+          "label": "AIB careers — senior engineer, enterprise enablement and cloud",
+          "url": "https://www.getirishjobs.com/jobs/view/senior-engineer-4"
+        },
+        {
+          "label": "AIB careers — senior Java engineer, core banking",
+          "url": "https://www.getirishjobs.com/jobs/view/senior-java-engineer-2"
+        }
+      ]
+    },
+    {
+      "slug": "maybank",
+      "title": "Maybank",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Maybank’s technology stack: Java and Spring Boot microservices with React frontends, SQL databases including PostgreSQL, and containerised delivery on Kubernetes and OpenShift across Azure, AWS and Google Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "react",
+        "java",
+        "spring-boot",
+        "python",
+        "postgresql",
+        "docker",
+        "kubernetes",
+        "microsoft-azure",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Maybank careers — senior platform engineer, global banking",
+          "url": "https://www.foundit.my/job/senior-platform-engineer-i-delivery-ops-global-banking-group-technology-digital-maybank-malaysia-70015715"
+        },
+        {
+          "label": "Alion — Maybank tech stack from job postings",
+          "url": "https://alion.io/company/maybank/technologies"
+        }
+      ]
+    },
+    {
+      "slug": "cimb",
+      "title": "CIMB",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of CIMB’s technology stack: Java and Spring Boot backend services for core banking and digital channels, REST APIs on SQL databases, and containerised deployment on Kubernetes through enterprise CI/CD pipelines. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["java", "spring-boot", "docker", "kubernetes"],
+      "sources": [
+        {
+          "label": "CIMB careers — senior software engineer, AI solutions",
+          "url": "https://www.foundit.my/job/senior-software-engineer-ai-solutions-cimb-group-malaysia-70129867"
+        },
+        {
+          "label": "CIMB careers — backend developer, next gen Clicks",
+          "url": "https://grabjobs.co/malaysia/job/full-time/others/assistant-manager-gttbs-gcdb-application-delivery-next-gen-clicks-my-back-end-developer-2-162516215"
+        }
+      ]
+    },
+    {
       "slug": "react-tailwind-css-expressjs-postgresql",
       "title": "React + Tailwind CSS + Express.js + PostgreSQL",
       "description": "A coherent web technology stack combining React, Tailwind CSS, Express.js and PostgreSQL.",
