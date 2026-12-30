@@ -50,6 +50,7 @@ describe('CollectionsGrid', () => {
   it('groups collections by series', () => {
     render(<CollectionsGrid collections={COLLECTIONS} />);
     expect(screen.getByText('Company Stacks')).toBeTruthy();
+    expect(document.getElementById('series-company-stacks')).toBeTruthy();
     expect(screen.getByText('Reference Stacks')).toBeTruthy();
     expect(screen.getByText('Netflix')).toBeTruthy();
     expect(screen.getByText('Reference Stack')).toBeTruthy();

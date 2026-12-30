@@ -20,6 +20,9 @@ const matches = (collection: Collection, q: string): boolean =>
     ...collection.resources.flatMap((r) => [r.name, r.description]),
   ].some((field) => field.toLowerCase().includes(q));
 
+const seriesAnchor = (series: string): string =>
+  `series-${series.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
+
 const groupBySeries = (collections: Collection[]): [string, Collection[]][] => {
   const groups = new Map<string, Collection[]>();
   for (const collection of collections) {
@@ -71,10 +74,10 @@ const CollectionsGrid: FC<CollectionsGridProps> = ({ collections }) => {
       ) : (
         <div className="space-y-10">
           {grouped.map(([series, seriesCollections]) => (
-            <section key={series} aria-labelledby={`series-${series}`}>
+            <section key={series} aria-labelledby={seriesAnchor(series)}>
               <div className="mb-4 flex items-baseline justify-between">
                 <h2
-                  id={`series-${series}`}
+                  id={seriesAnchor(series)}
                   className="text-base-content text-xl font-bold tracking-tight">
                   {series}
                 </h2>
