@@ -806,6 +806,135 @@
       ]
     },
     {
+      "slug": "commonwealth-bank",
+      "title": "Commonwealth Bank",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Commonwealth Bank’s technology stack: Java and Spring Boot microservices with Node.js, TypeScript and Python, event-driven Kafka integrations, and cloud-native deployment on AWS with Kubernetes under a strategic preferred-cloud collaboration. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "spring-boot",
+        "typescript",
+        "nodejs",
+        "python",
+        "apache-kafka",
+        "docker",
+        "kubernetes",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "CommBank — strategic AWS collaboration",
+          "url": "https://www.commbank.com.au/articles/newsroom/2025/02/amazon-web-services-collaboration.html"
+        },
+        {
+          "label": "CommBank careers — staff engineer, payments (Java, TypeScript, Kafka)",
+          "url": "https://builtin.com/job/staff-software-engineer-payments-technology/12006739"
+        },
+        {
+          "label": "CommBank careers — staff engineer (Java microservices on AWS EKS)",
+          "url": "https://builtin.com/job/staff-software-engineer-java-aws/11803067"
+        }
+      ]
+    },
+    {
+      "slug": "westpac",
+      "title": "Westpac",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Westpac’s technology stack: React and TypeScript frontends with Java, Kotlin and Spring Boot microservices, PostgreSQL-family data stores, and a hybrid multi-cloud environment centred on Microsoft Azure (AKS, Synapse, Cosmos DB) alongside AWS under the Unite simplification program. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "react",
+        "typescript",
+        "java",
+        "kotlin",
+        "spring-boot",
+        "postgresql",
+        "kubernetes",
+        "microsoft-azure",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Microsoft — Westpac five-year Azure partnership",
+          "url": "https://news.microsoft.com/en-au/features/westpac-signs-five-year-strategic-partnership-with-microsoft-to-transform-into-future-ready-bank/"
+        },
+        {
+          "label": "iTnews — Adapt, Westpac’s Azure enterprise data platform",
+          "url": "https://www.itnews.com.au/news/meet-adapt-westpacs-azure-based-enterprise-data-platform-628927"
+        },
+        {
+          "label": "Westpac careers — engineer (Java, Kotlin, Spring Boot, React)",
+          "url": "https://www.hubmub.com/jobs/998759/engineer"
+        },
+        {
+          "label": "Westpac careers — senior engineer (React, Spring Boot microservices)",
+          "url": "https://au.linkedin.com/jobs/view/senior-engineer-at-westpac-group-4142776559"
+        }
+      ]
+    },
+    {
+      "slug": "anz",
+      "title": "ANZ",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of ANZ’s technology stack: Go and Java microservices with Temporal workflows on Kubernetes, Terraform-managed Google Cloud infrastructure with Pub/Sub, BigQuery analytics, and Apigee API management for payments. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "go",
+        "java",
+        "terraform",
+        "kubernetes",
+        "google-cloud",
+        "bigquery"
+      ],
+      "sources": [
+        {
+          "label": "ANZ Engineering — from .NET to Go at ANZ",
+          "url": "https://anzengineeringway.substack.com/p/keeping-my-career-ahead-of-the-curve"
+        },
+        {
+          "label": "Google Cloud — ANZ DevOps award: BigQuery and Cloud Run",
+          "url": "https://cloud.google.com/blog/products/devops-sre/devops-awards-2022-winner-anz"
+        },
+        {
+          "label": "Google Cloud — ANZ smart analytics on BigQuery and GKE",
+          "url": "https://cloud.google.com/blog/topics/customers/anz-accelerates-its-digital-transformation-with-google-cloud-smart-analytics"
+        },
+        {
+          "label": "Google Cloud — ANZ implements Apigee for payments APIs",
+          "url": "https://cloud.google.com/blog/topics/financial-services/anz-bank-to-implement-google-cloud-apigee-for-api-management"
+        }
+      ]
+    },
+    {
+      "slug": "national-australia-bank",
+      "title": "National Australia Bank",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of National Australia Bank’s technology stack: Java and Spring Boot microservices with Python, containers on Kubernetes and ECS with AWS Lambda serverless, across a three-provider multi-cloud spanning AWS, Microsoft Azure and Google Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "spring-boot",
+        "python",
+        "aws-lambda",
+        "docker",
+        "kubernetes",
+        "aws",
+        "microsoft-azure",
+        "google-cloud"
+      ],
+      "sources": [
+        {
+          "label": "NAB — expands cloud-first, multi-cloud strategy",
+          "url": "https://www.nab.com.au/news/technology-ai/nab-expands-cloud-first-approach-to-boost-customer-innovation"
+        },
+        {
+          "label": "NAB careers — Java engineer (Spring Boot, AWS, Kubernetes)",
+          "url": "https://nab.eightfold.ai/careers/job/563980770522026"
+        },
+        {
+          "label": "NAB careers — senior Java engineer, C&IB",
+          "url": "https://nab.eightfold.ai/careers/job/563980770897505?domain=nab.com.au"
+        }
+      ]
+    },
+    {
       "slug": "react-tailwind-css-expressjs-postgresql",
       "title": "React + Tailwind CSS + Express.js + PostgreSQL",
       "description": "A coherent web technology stack combining React, Tailwind CSS, Express.js and PostgreSQL.",
