@@ -165,6 +165,7 @@ C,c,Programming language for CLI development,,,CLI,Language,unknown,,https://en.
 Haskell,haskell,Programming language for CLI development,,,CLI,Language,unknown,,https://www.haskell.org,,,,,,,,language,cli
 Java,java,Programming language for CLI development,,,CLI,Language,unknown,,https://www.java.com,,,,,,,,language,cli;data-science
 Nim,nim,Programming language for CLI development,,,CLI,Language,unknown,,https://nim-lang.org,,,,,,,,language;runtime,cli
+Clojure,clojure,Programming language for CLI development,,,CLI,Language,unknown,,https://clojure.org,,,,,,,,language;runtime,cli
 Cobra,cobra,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://cobra.dev,,,,,,,,parser,cli
 Clap,clap,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://docs.rs/clap,,,,,,,,parser,cli
 Commander,commander,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://github.com/tj/commander.js,,,,,,,,parser,cli
@@ -231,6 +232,7 @@ gRPC,grpc,RPC framework for web development,,,Web,API,unknown,,https://grpc.io,,
 Protocol Buffers,protocol-buffers,Interface definition and serialization format for web development,,,Web,API,unknown,,https://protobuf.dev,,,,,,,,api,web
 Apache Thrift,apache-thrift,RPC framework for web development,,,Web,API,unknown,,https://thrift.apache.org,,,,,,,,api,web
 Swift,swift,Programming language for mobile development,,,Mobile,Language,unknown,,https://www.swift.org,,,,,,,,language,mobile
+Dart,dart,Programming language for mobile development,,,Mobile,Language,unknown,,https://dart.dev,,,,,,,,language,mobile
 Amazon Web Services,aws,Cloud computing platform for application infrastructure,,,Infrastructure,Cloud,unknown,,https://aws.amazon.com,,,,,,,,cloud,cloud
 Google Cloud,google-cloud,Cloud computing platform for application infrastructure,,,Infrastructure,Cloud,unknown,,https://cloud.google.com,,,,,,,,cloud,cloud
 Microsoft Azure,microsoft-azure,Cloud computing platform for application infrastructure,,,Infrastructure,Cloud,unknown,,https://azure.microsoft.com,,,,,,,,cloud,cloud
@@ -252,7 +254,9 @@ RocksDB,rocksdb,Embeddable key-value storage engine for application infrastructu
 Vitess,vitess,Database clustering system for horizontal MySQL scaling,,,Infrastructure,Database,unknown,,https://vitess.io,,,,,,,,database,cloud
 Amazon DynamoDB,amazon-dynamodb,Managed key-value and document database for application infrastructure,,,Infrastructure,Database,unknown,,https://aws.amazon.com/dynamodb,,,,,,,,database,cloud
 Amazon Aurora,amazon-aurora,Managed relational database service for application infrastructure,,,Infrastructure,Database,unknown,,https://aws.amazon.com/rds/aurora,,,,,,,,database,cloud
+Datomic,datomic,Immutable transactional database for application infrastructure,,,Infrastructure,Database,unknown,,https://www.datomic.com,,,,,,,,database,cloud
 Amazon Redshift,amazon-redshift,Managed cloud data warehouse for analytics infrastructure,,,Infrastructure,Data Warehouse,unknown,,https://aws.amazon.com/redshift,,,,,,,,data-warehouse,cloud
+Snowflake,snowflake,Cloud data warehouse for analytics infrastructure,,,Infrastructure,Data Warehouse,unknown,,https://www.snowflake.com,,,,,,,,data-warehouse,cloud
 Apache Spark,apache-spark,Distributed data-processing engine for analytics infrastructure,,,Infrastructure,Data Processing,unknown,,https://spark.apache.org,,,,,,,,data-processing,cloud
 Apache Hadoop,apache-hadoop,Distributed data storage and processing platform for analytics infrastructure,,,Infrastructure,Data Processing,unknown,,https://hadoop.apache.org,,,,,,,,data-processing,cloud
 Apache Samza,apache-samza,Distributed stream-processing framework for analytics infrastructure,,,Infrastructure,Stream Processing,unknown,,https://samza.apache.org,,,,,,,,data-processing,cloud

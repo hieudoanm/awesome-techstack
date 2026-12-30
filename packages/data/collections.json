@@ -4,7 +4,7 @@
       "slug": "netflix",
       "title": "Netflix",
       "series": "Company Stacks",
-      "description": "A representative public snapshot of Netflix\u2019s technology stack across native apps, web, backend services, data infrastructure and cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "description": "A representative public snapshot of Netflix’s technology stack across native apps, web, backend services, data infrastructure and cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "swift",
         "kotlin",
@@ -21,15 +21,15 @@
       ],
       "sources": [
         {
-          "label": "Netflix TechBlog \u2014 GraphQL for Spring Boot",
+          "label": "Netflix TechBlog — GraphQL for Spring Boot",
           "url": "https://netflixtechblog.com/open-sourcing-the-netflix-domain-graph-service-framework-graphql-for-spring-boot-92b9dcecda18"
         },
         {
-          "label": "Netflix TechBlog \u2014 key-value data abstraction",
+          "label": "Netflix TechBlog — key-value data abstraction",
           "url": "https://netflixtechblog.com/introducing-netflixs-key-value-data-abstraction-layer-1ea8a0a11b30"
         },
         {
-          "label": "ByteByteGo \u2014 Netflix tech stack research",
+          "label": "ByteByteGo — Netflix tech stack research",
           "url": "https://blog.bytebytego.com/p/ep76-netflixs-tech-stack"
         }
       ]
@@ -38,7 +38,7 @@
       "slug": "uber",
       "title": "Uber",
       "series": "Company Stacks",
-      "description": "A representative public snapshot of Uber\u2019s technology stack across edge services, backend languages, storage, streaming and infrastructure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "description": "A representative public snapshot of Uber’s technology stack across edge services, backend languages, storage, streaming and infrastructure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "nodejs",
         "go",
@@ -54,15 +54,15 @@
       ],
       "sources": [
         {
-          "label": "Uber Engineering \u2014 tech stack foundation",
+          "label": "Uber Engineering — tech stack foundation",
           "url": "https://www.uber.com/us/en/blog/tech-stack-part-one-foundation/"
         },
         {
-          "label": "Uber Engineering \u2014 edge and beyond",
+          "label": "Uber Engineering — edge and beyond",
           "url": "https://www.uber.com/us/en/blog/uber-tech-stack-part-two/"
         },
         {
-          "label": "Uber \u2014 real-time data infrastructure paper",
+          "label": "Uber — real-time data infrastructure paper",
           "url": "https://arxiv.org/pdf/2104.00087"
         }
       ]
@@ -71,7 +71,7 @@
       "slug": "airbnb",
       "title": "Airbnb",
       "series": "Company Stacks",
-      "description": "A representative public snapshot of Airbnb\u2019s technology stack across web rendering, application services, data infrastructure, containers and cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "description": "A representative public snapshot of Airbnb’s technology stack across web rendering, application services, data infrastructure, containers and cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "react",
         "typescript",
@@ -87,19 +87,19 @@
       ],
       "sources": [
         {
-          "label": "Airbnb Engineering \u2014 React upgrades",
+          "label": "Airbnb Engineering — React upgrades",
           "url": "https://medium.com/airbnb-engineering/how-airbnb-smoothly-upgrades-react-b1d772a565fd"
         },
         {
-          "label": "Airbnb Engineering \u2014 Kubernetes scaling",
+          "label": "Airbnb Engineering — Kubernetes scaling",
           "url": "https://medium.com/airbnb-engineering/dynamic-kubernetes-cluster-scaling-at-airbnb-d79ae3afa132"
         },
         {
-          "label": "Airbnb Engineering \u2014 Node.js server rendering",
+          "label": "Airbnb Engineering — Node.js server rendering",
           "url": "https://medium.com/airbnb-engineering/operationalizing-node-js-for-server-side-rendering-c5ba718acfc9"
         },
         {
-          "label": "InfoQ \u2014 monolith to services migration",
+          "label": "InfoQ — monolith to services migration",
           "url": "https://www.infoq.com/news/2019/02/airbnb-monolith-migration-soa/"
         }
       ]
@@ -108,7 +108,7 @@
       "slug": "meta",
       "title": "Meta",
       "series": "Company Stacks",
-      "description": "A representative public snapshot of Meta\u2019s technology stack across product UI, application runtimes, storage and machine learning. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "description": "A representative public snapshot of Meta’s technology stack across product UI, application runtimes, storage and machine learning. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "react",
         "graphql",
@@ -123,11 +123,11 @@
       ],
       "sources": [
         {
-          "label": "Communications of the ACM \u2014 Meta hyperscale infrastructure",
+          "label": "Communications of the ACM — Meta hyperscale infrastructure",
           "url": "https://dl.acm.org/doi/full/10.1145/3701296"
         },
         {
-          "label": "Facebook stack analysis \u2014 Engineering at Meta sources",
+          "label": "Facebook stack analysis — Engineering at Meta sources",
           "url": "https://timothechau.vet/en/posts/technique/facebook-stack/"
         }
       ]
@@ -136,7 +136,7 @@
       "slug": "google",
       "title": "Google",
       "series": "Company Stacks",
-      "description": "A representative public snapshot of Google\u2019s technology stack across languages, application frameworks, service infrastructure, machine learning and build systems. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "description": "A representative public snapshot of Google’s technology stack across languages, application frameworks, service infrastructure, machine learning and build systems. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "angular",
         "typescript",
@@ -151,19 +151,19 @@
       ],
       "sources": [
         {
-          "label": "Google Open Source \u2014 Go",
+          "label": "Google Open Source — Go",
           "url": "https://opensource.google/projects/go"
         },
         {
-          "label": "Google Open Source \u2014 gRPC",
+          "label": "Google Open Source — gRPC",
           "url": "https://opensource.google/projects/grpc"
         },
         {
-          "label": "Google Open Source \u2014 TensorFlow",
+          "label": "Google Open Source — TensorFlow",
           "url": "https://opensource.google/projects/tensorflow"
         },
         {
-          "label": "Google StartupOS \u2014 open-source stack examples",
+          "label": "Google StartupOS — open-source stack examples",
           "url": "https://github.com/google/startup-os"
         }
       ]
@@ -172,7 +172,7 @@
       "slug": "amazon",
       "title": "Amazon",
       "series": "Company Stacks",
-      "description": "A representative public snapshot of Amazon\u2019s technology stack across service implementation, serverless compute and purpose-built AWS data services. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "description": "A representative public snapshot of Amazon’s technology stack across service implementation, serverless compute and purpose-built AWS data services. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "java",
         "aws",
@@ -183,11 +183,11 @@
       ],
       "sources": [
         {
-          "label": "AWS \u2014 consumer business database migration",
+          "label": "AWS — consumer business database migration",
           "url": "https://aws.amazon.com/blogs/aws/migration-complete-amazons-consumer-business-just-turned-off-its-final-oracle-database/"
         },
         {
-          "label": "AWS \u2014 production serverless application architecture",
+          "label": "AWS — production serverless application architecture",
           "url": "https://aws.amazon.com/blogs/opensource/real-world-serverless-application/"
         }
       ]
@@ -196,7 +196,7 @@
       "slug": "spotify",
       "title": "Spotify",
       "series": "Company Stacks",
-      "description": "A representative public snapshot of Spotify\u2019s technology stack across web clients, backend services, storage, streaming, containers and Google Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "description": "A representative public snapshot of Spotify’s technology stack across web clients, backend services, storage, streaming, containers and Google Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "react",
         "typescript",
@@ -213,15 +213,15 @@
       ],
       "sources": [
         {
-          "label": "Spotify Engineering \u2014 backend infrastructure",
+          "label": "Spotify Engineering — backend infrastructure",
           "url": "https://engineering.atspotify.com/2013/03/backend-infrastructure-at-spotify"
         },
         {
-          "label": "Spotify Engineering \u2014 declarative infrastructure",
+          "label": "Spotify Engineering — declarative infrastructure",
           "url": "https://engineering.atspotify.com/2023/5/fleet-management-at-spotify-part-2-the-path-to-declarative-infrastructure"
         },
         {
-          "label": "CNCF \u2014 Spotify Kubernetes case study",
+          "label": "CNCF — Spotify Kubernetes case study",
           "url": "https://www.cncf.io/case-studies/spotify/"
         }
       ]
@@ -230,7 +230,7 @@
       "slug": "stripe",
       "title": "Stripe",
       "series": "Company Stacks",
-      "description": "A representative public snapshot of Stripe\u2019s technology stack across application languages, dashboard clients, document storage, caching, streaming, containers and cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "description": "A representative public snapshot of Stripe’s technology stack across application languages, dashboard clients, document storage, caching, streaming, containers and cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "ruby",
         "scala",
@@ -247,11 +247,11 @@
       ],
       "sources": [
         {
-          "label": "Stripe \u2014 operating Kubernetes reliably",
+          "label": "Stripe — operating Kubernetes reliably",
           "url": "https://stripe.com/blog/operating-kubernetes"
         },
         {
-          "label": "Stripe \u2014 machine-learning infrastructure on Kubernetes",
+          "label": "Stripe — machine-learning infrastructure on Kubernetes",
           "url": "https://stripe.com/blog/railyard-training-models"
         },
         {
@@ -264,7 +264,7 @@
       "slug": "shopify",
       "title": "Shopify",
       "series": "Company Stacks",
-      "description": "A representative public snapshot of Shopify\u2019s technology stack across Rails applications, React clients, data stores, streaming, containers and Google Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "description": "A representative public snapshot of Shopify’s technology stack across Rails applications, React clients, data stores, streaming, containers and Google Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "rails",
         "ruby",
@@ -281,15 +281,15 @@
       ],
       "sources": [
         {
-          "label": "Shopify Engineering \u2014 inside the tech stack",
+          "label": "Shopify Engineering — inside the tech stack",
           "url": "https://shopify.engineering/e-commerce-at-scale-inside-shopifys-tech-stack"
         },
         {
-          "label": "Shopify Engineering \u2014 Google infrastructure collaboration",
+          "label": "Shopify Engineering — Google infrastructure collaboration",
           "url": "https://shopify.engineering/shopify-infrastructure-collaboration-with-google"
         },
         {
-          "label": "InfoQ \u2014 Shopify architecture for flash sales",
+          "label": "InfoQ — Shopify architecture for flash sales",
           "url": "https://www.infoq.com/presentations/shopify-architecture-flash-sale/"
         }
       ]
@@ -298,7 +298,7 @@
       "slug": "github",
       "title": "GitHub",
       "series": "Company Stacks",
-      "description": "A representative public snapshot of GitHub\u2019s technology stack across the Rails monolith, React clients, backend services, data stores, search, containers and Azure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "description": "A representative public snapshot of GitHub’s technology stack across the Rails monolith, React clients, backend services, data stores, search, containers and Azure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "rails",
         "ruby",
@@ -314,15 +314,15 @@
       ],
       "sources": [
         {
-          "label": "GitHub \u2014 building with Ruby and Rails",
+          "label": "GitHub — building with Ruby and Rails",
           "url": "https://blog.github.com/engineering/architecture-optimization/building-github-with-ruby-and-rails/"
         },
         {
-          "label": "GitHub \u2014 deployment reliability",
+          "label": "GitHub — deployment reliability",
           "url": "https://blog.github.com/developer-skills/github/deployment-reliability-at-github/"
         },
         {
-          "label": "GitHub \u2014 infrastructure engineering archive",
+          "label": "GitHub — infrastructure engineering archive",
           "url": "https://blog.github.com/engineering/infrastructure/page/2/"
         }
       ]
@@ -331,7 +331,7 @@
       "slug": "linkedin",
       "title": "LinkedIn",
       "series": "Company Stacks",
-      "description": "A representative public snapshot of LinkedIn\u2019s technology stack across web clients, online services, streaming, batch data processing and Azure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "description": "A representative public snapshot of LinkedIn’s technology stack across web clients, online services, streaming, batch data processing and Azure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "ember",
         "java",
@@ -345,15 +345,15 @@
       ],
       "sources": [
         {
-          "label": "LinkedIn Engineering \u2014 next-generation infrastructure",
+          "label": "LinkedIn Engineering — next-generation infrastructure",
           "url": "https://www.linkedin.com/blog/engineering/infrastructure/building-next-infra"
         },
         {
-          "label": "LinkedIn Engineering \u2014 Kafka infrastructure",
+          "label": "LinkedIn Engineering — Kafka infrastructure",
           "url": "https://engineering.linkedin.com/teams/data/data-infrastructure/streams/kafka"
         },
         {
-          "label": "LinkedIn Engineering \u2014 real-time streaming processing",
+          "label": "LinkedIn Engineering — real-time streaming processing",
           "url": "https://www.linkedin.com/blog/engineering/data-streaming-processing/revolutionizing-real-time-streaming-processing--4-trillion-event"
         }
       ]
@@ -362,7 +362,7 @@
       "slug": "slack",
       "title": "Slack",
       "series": "Company Stacks",
-      "description": "A representative public snapshot of Slack\u2019s technology stack across desktop clients, web application runtimes, real-time services, data storage and service networking. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "description": "A representative public snapshot of Slack’s technology stack across desktop clients, web application runtimes, real-time services, data storage and service networking. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "react",
         "hack",
@@ -375,19 +375,19 @@
       ],
       "sources": [
         {
-          "label": "Slack Engineering \u2014 big technical changes",
+          "label": "Slack Engineering — big technical changes",
           "url": "https://slack.engineering/how-big-technical-changes-happen-at-slack/"
         },
         {
-          "label": "Slack Engineering \u2014 real-time messaging",
+          "label": "Slack Engineering — real-time messaging",
           "url": "https://slack.engineering/real-time-messaging/"
         },
         {
-          "label": "Slack Engineering \u2014 Hacklang",
+          "label": "Slack Engineering — Hacklang",
           "url": "https://slack.engineering/hacklang-at-slack-a-better-php/"
         },
         {
-          "label": "Slack Engineering \u2014 scaling datastores with Vitess",
+          "label": "Slack Engineering — scaling datastores with Vitess",
           "url": "https://slack.engineering/scaling-datastores-at-slack-with-vitess/"
         }
       ]
@@ -396,7 +396,7 @@
       "slug": "monzo",
       "title": "Monzo",
       "series": "Company Stacks",
-      "description": "A representative public snapshot of Monzo\u2019s technology stack across native mobile apps, web tools, Go microservices, storage, messaging, service networking, cloud infrastructure and observability. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "description": "A representative public snapshot of Monzo’s technology stack across native mobile apps, web tools, Go microservices, storage, messaging, service networking, cloud infrastructure and observability. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "swift",
         "kotlin",
@@ -414,23 +414,23 @@
       ],
       "sources": [
         {
-          "label": "Monzo \u2014 Building a Modern Bank Backend",
+          "label": "Monzo — Building a Modern Bank Backend",
           "url": "https://monzo.com/blog/2016/09/19/building-a-modern-bank-backend"
         },
         {
-          "label": "Monzo \u2014 backend software engineer stack",
+          "label": "Monzo — backend software engineer stack",
           "url": "https://job-boards.greenhouse.io/monzo/jobs/8392754"
         },
         {
-          "label": "Monzo \u2014 Android engineer role",
+          "label": "Monzo — Android engineer role",
           "url": "https://job-boards.greenhouse.io/monzo/jobs/7343996"
         },
         {
-          "label": "Monzo \u2014 monitoring with Prometheus",
+          "label": "Monzo — monitoring with Prometheus",
           "url": "https://monzo.com/blog/2018/07/27/how-we-monitor-monzo"
         },
         {
-          "label": "Monzo \u2014 on-call, Kafka and NSQ",
+          "label": "Monzo — on-call, Kafka and NSQ",
           "url": "https://monzo.com/blog/2018/09/20/on-call"
         }
       ]
@@ -439,7 +439,7 @@
       "slug": "revolut",
       "title": "Revolut",
       "series": "Company Stacks",
-      "description": "A representative public snapshot of Revolut\u2019s technology stack across native mobile apps, web clients, Java backend services, relational storage, caching, containers, cloud infrastructure and observability. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "description": "A representative public snapshot of Revolut’s technology stack across native mobile apps, web clients, Java backend services, relational storage, caching, containers, cloud infrastructure and observability. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "swift",
         "kotlin",
@@ -456,23 +456,23 @@
       ],
       "sources": [
         {
-          "label": "Revolut \u2014 Java interview stack",
+          "label": "Revolut — Java interview stack",
           "url": "https://www.revolut.com/blog/post/how-to-ace-your-java-interview-at-revolut/"
         },
         {
-          "label": "Revolut \u2014 core platform engineer stack",
+          "label": "Revolut — core platform engineer stack",
           "url": "https://www.revolut.com/careers/position/software-engineer-java-core-platform-cbaeedab-30bf-465d-b0b5-9f83af7bad1c/"
         },
         {
-          "label": "Revolut \u2014 frontend engineer role",
+          "label": "Revolut — frontend engineer role",
           "url": "https://www.revolut.com/careers/position/software-engineer-frontend-7b7398f5-93c5-4060-b76b-e83e68e8e64c/"
         },
         {
-          "label": "Revolut \u2014 Android engineer role",
+          "label": "Revolut — Android engineer role",
           "url": "https://www.revolut.com/careers/position/graduate-programme-2027-software-engineer-android-dc268c11-5ef2-4398-8fe7-6e89dc8aebee/"
         },
         {
-          "label": "Revolut \u2014 iOS engineer role",
+          "label": "Revolut — iOS engineer role",
           "url": "https://www.revolut.com/careers/position/graduate-programme-2027-software-engineer-ios-726455bb-b707-4798-831d-253f7c8773de/"
         }
       ]
@@ -481,7 +481,7 @@
       "slug": "n26",
       "title": "N26",
       "series": "Company Stacks",
-      "description": "A representative public snapshot of N26\u2019s technology stack across native mobile apps, polyglot microservices, relational storage, event streaming, container orchestration and AWS cloud infrastructure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "description": "A representative public snapshot of N26’s technology stack across native mobile apps, polyglot microservices, relational storage, event streaming, container orchestration and AWS cloud infrastructure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "swift",
         "kotlin",
@@ -498,20 +498,158 @@
       ],
       "sources": [
         {
-          "label": "N26 \u2014 Tech at N26: the bank in the cloud",
+          "label": "N26 — Tech at N26: the bank in the cloud",
           "url": "https://n26.com/en-eu/blog/tech-at-n26-the-bank-in-the-cloud"
         },
         {
-          "label": "N26 \u2014 Kubernetes and site reliability",
+          "label": "N26 — Kubernetes and site reliability",
           "url": "https://n26.com/en-eu/blog/kubernetes-and-site-reliability-at-n26-an-engineering-success-story"
         },
         {
-          "label": "Inside N26 \u2014 technology stack and architecture tour",
+          "label": "Inside N26 — technology stack and architecture tour",
           "url": "https://medium.com/insiden26/engineering-at-n26-a-tour-of-our-tech-stack-and-architecture-9e58ce96f889"
         },
         {
-          "label": "QCon \u2014 Scaling N26 Technology Through Hypergrowth",
+          "label": "QCon — Scaling N26 Technology Through Hypergrowth",
           "url": "https://archive.qconlondon.com/london2020/presentation/scaling-n26-technology-through-hypergrowth"
+        }
+      ]
+    },
+    {
+      "slug": "nubank",
+      "title": "Nubank",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Nubank’s deliberately canonical technology stack: Clojure microservices with Datomic and DynamoDB storage, Kafka messaging, Scala data pipelines, a Flutter mobile app, and Kubernetes on AWS with Prometheus observability. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "clojure",
+        "scala",
+        "dart",
+        "flutter",
+        "apache-kafka",
+        "datomic",
+        "amazon-dynamodb",
+        "kubernetes",
+        "aws",
+        "prometheus"
+      ],
+      "sources": [
+        {
+          "label": "Building Nubank — working with Clojure at Nubank",
+          "url": "https://building.nubank.com/working-with-clojure-at-nubank/"
+        },
+        {
+          "label": "Building Nubank — the value of canonicity",
+          "url": "https://building.nubank.com/the-value-of-canonicity/"
+        },
+        {
+          "label": "Building Nubank — engineering operational excellence",
+          "url": "https://building.nubank.com/engineering-operational-excellence-case-continuous-improvement/"
+        },
+        {
+          "label": "Building Nubank — event sourcing with Datomic on AWS",
+          "url": "https://building.nubank.com/the-evergreen-cache/"
+        }
+      ]
+    },
+    {
+      "slug": "starling-bank",
+      "title": "Starling Bank",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Starling Bank’s technology stack: Java self-contained services backed by PostgreSQL, REST and Protocol Buffers communication, running in Docker on Kubernetes across AWS with Terraform infrastructure as code. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "postgresql",
+        "protocol-buffers",
+        "docker",
+        "kubernetes",
+        "terraform",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "InfoQ — building a reliable cloud-based bank in Java",
+          "url": "https://www.infoq.com/presentations/starling-bank/"
+        },
+        {
+          "label": "InfoQ — how Starling built their own card processor",
+          "url": "https://www.infoq.com/presentations/card-processor-microservices/"
+        },
+        {
+          "label": "InfoQ — rampant pragmatism with Kubernetes at Starling",
+          "url": "https://www.infoq.com/presentations/k8-rampant-pragmatism/"
+        },
+        {
+          "label": "Container Solutions — Starling: how to build a bank in a year",
+          "url": "https://blog.container-solutions.com/starling-how-to-build-a-bank-in-a-year"
+        },
+        {
+          "label": "Starling Bank — engineering blog",
+          "url": "https://technology.starlingbank.com/"
+        }
+      ]
+    },
+    {
+      "slug": "chime",
+      "title": "Chime",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of Chime’s technology stack: Ruby on Rails microservices behind a GraphQL API gateway, MySQL on Amazon Aurora with DynamoDB, Spark data processing feeding Snowflake, running on Kubernetes (EKS) across AWS. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "ruby",
+        "rails",
+        "mysql",
+        "amazon-aurora",
+        "amazon-dynamodb",
+        "graphql",
+        "apache-spark",
+        "snowflake",
+        "kubernetes",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Chime — Rails services, GraphQL gateway and DynamoDB",
+          "url": "https://careers.chime.com/en/life-at-chime/engineering-at-chime/increasing-application-performance-and-deep-diving-into-open-source-code/"
+        },
+        {
+          "label": "Chime — large file processing with Spark, MySQL and Snowflake",
+          "url": "https://careers.chime.com/en/life-at-chime/engineering-at-chime/redesigning-large-file-processing-at-chime/"
+        },
+        {
+          "label": "Chime — how we preview Kubernetes changes",
+          "url": "https://careers.chime.com/life-at-chime/how-we-preview-kubernetes-changes-at-chime/"
+        },
+        {
+          "label": "AWS — Chime case study (Aurora and EKS)",
+          "url": "https://aws.amazon.com/solutions/case-studies/chime/"
+        },
+        {
+          "label": "AWS — the great migration: Chime’s move to AWS",
+          "url": "https://aws.amazon.com/blogs/industries/the-great-migration-chimes-move-to-aws/"
+        }
+      ]
+    },
+    {
+      "slug": "bunq",
+      "title": "bunq",
+      "series": "Company Stacks",
+      "description": "A representative public snapshot of bunq’s technology stack: a custom PHP backend framework with MySQL, native Swift and Kotlin mobile apps, Python machine-learning services, and infrastructure anchored in AWS. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["swift", "kotlin", "php", "mysql", "python", "aws"],
+      "sources": [
+        {
+          "label": "bunq — why we use Phava, our PHP framework",
+          "url": "https://medium.com/bunq-developers-corner/what-are-the-benefits-of-phava-and-why-do-we-use-it-for-bunq-cd392d852b57"
+        },
+        {
+          "label": "bunq careers — iOS developer (Swift, SwiftUI)",
+          "url": "https://careers.bunq.com/positions/ios-developer-4"
+        },
+        {
+          "label": "bunq careers — Android developer (Kotlin)",
+          "url": "https://careers.bunq.com/o/android-developer-3-4?lang=en"
+        },
+        {
+          "label": "The Stack — bunq’s PHP core, Python agents and AWS",
+          "url": "https://www.thestack.technology/bunq-multi-agent-ai-production-use-case/"
         }
       ]
     },
