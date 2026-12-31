@@ -4,6 +4,7 @@
       "slug": "netflix",
       "title": "Netflix",
       "series": "Company Stacks",
+      "group": "Technology Companies",
       "description": "A representative public snapshot of Netflix’s technology stack across native apps, web, backend services, data infrastructure and cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "swift",
@@ -38,6 +39,7 @@
       "slug": "uber",
       "title": "Uber",
       "series": "Company Stacks",
+      "group": "Technology Companies",
       "description": "A representative public snapshot of Uber’s technology stack across edge services, backend languages, storage, streaming and infrastructure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "nodejs",
@@ -71,6 +73,7 @@
       "slug": "airbnb",
       "title": "Airbnb",
       "series": "Company Stacks",
+      "group": "Technology Companies",
       "description": "A representative public snapshot of Airbnb’s technology stack across web rendering, application services, data infrastructure, containers and cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "react",
@@ -108,6 +111,7 @@
       "slug": "meta",
       "title": "Meta",
       "series": "Company Stacks",
+      "group": "Technology Companies",
       "description": "A representative public snapshot of Meta’s technology stack across product UI, application runtimes, storage and machine learning. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "react",
@@ -136,6 +140,7 @@
       "slug": "google",
       "title": "Google",
       "series": "Company Stacks",
+      "group": "Technology Companies",
       "description": "A representative public snapshot of Google’s technology stack across languages, application frameworks, service infrastructure, machine learning and build systems. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "angular",
@@ -172,6 +177,7 @@
       "slug": "amazon",
       "title": "Amazon",
       "series": "Company Stacks",
+      "group": "Technology Companies",
       "description": "A representative public snapshot of Amazon’s technology stack across service implementation, serverless compute and purpose-built AWS data services. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "java",
@@ -196,6 +202,7 @@
       "slug": "spotify",
       "title": "Spotify",
       "series": "Company Stacks",
+      "group": "Technology Companies",
       "description": "A representative public snapshot of Spotify’s technology stack across web clients, backend services, storage, streaming, containers and Google Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "react",
@@ -230,6 +237,7 @@
       "slug": "stripe",
       "title": "Stripe",
       "series": "Company Stacks",
+      "group": "Technology Companies",
       "description": "A representative public snapshot of Stripe’s technology stack across application languages, dashboard clients, document storage, caching, streaming, containers and cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "ruby",
@@ -264,6 +272,7 @@
       "slug": "shopify",
       "title": "Shopify",
       "series": "Company Stacks",
+      "group": "Technology Companies",
       "description": "A representative public snapshot of Shopify’s technology stack across Rails applications, React clients, data stores, streaming, containers and Google Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "rails",
@@ -298,6 +307,7 @@
       "slug": "github",
       "title": "GitHub",
       "series": "Company Stacks",
+      "group": "Technology Companies",
       "description": "A representative public snapshot of GitHub’s technology stack across the Rails monolith, React clients, backend services, data stores, search, containers and Azure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "rails",
@@ -331,6 +341,7 @@
       "slug": "linkedin",
       "title": "LinkedIn",
       "series": "Company Stacks",
+      "group": "Technology Companies",
       "description": "A representative public snapshot of LinkedIn’s technology stack across web clients, online services, streaming, batch data processing and Azure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "ember",
@@ -362,6 +373,7 @@
       "slug": "slack",
       "title": "Slack",
       "series": "Company Stacks",
+      "group": "Technology Companies",
       "description": "A representative public snapshot of Slack’s technology stack across desktop clients, web application runtimes, real-time services, data storage and service networking. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "react",
@@ -396,6 +408,7 @@
       "slug": "monzo",
       "title": "Monzo",
       "series": "Company Stacks",
+      "group": "Neobanks",
       "description": "A representative public snapshot of Monzo’s technology stack across native mobile apps, web tools, Go microservices, storage, messaging, service networking, cloud infrastructure and observability. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "swift",
@@ -439,6 +452,7 @@
       "slug": "revolut",
       "title": "Revolut",
       "series": "Company Stacks",
+      "group": "Neobanks",
       "description": "A representative public snapshot of Revolut’s technology stack across native mobile apps, web clients, Java backend services, relational storage, caching, containers, cloud infrastructure and observability. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "swift",
@@ -481,6 +495,7 @@
       "slug": "n26",
       "title": "N26",
       "series": "Company Stacks",
+      "group": "Neobanks",
       "description": "A representative public snapshot of N26’s technology stack across native mobile apps, polyglot microservices, relational storage, event streaming, container orchestration and AWS cloud infrastructure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "swift",
@@ -519,6 +534,7 @@
       "slug": "nubank",
       "title": "Nubank",
       "series": "Company Stacks",
+      "group": "Neobanks",
       "description": "A representative public snapshot of Nubank’s deliberately canonical technology stack: Clojure microservices with Datomic and DynamoDB storage, Kafka messaging, Scala data pipelines, a Flutter mobile app, and Kubernetes on AWS with Prometheus observability. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "clojure",
@@ -555,6 +571,7 @@
       "slug": "starling-bank",
       "title": "Starling Bank",
       "series": "Company Stacks",
+      "group": "Neobanks",
       "description": "A representative public snapshot of Starling Bank’s technology stack: Java self-contained services backed by PostgreSQL, REST and Protocol Buffers communication, running in Docker on Kubernetes across AWS with Terraform infrastructure as code. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "java",
@@ -592,6 +609,7 @@
       "slug": "chime",
       "title": "Chime",
       "series": "Company Stacks",
+      "group": "Neobanks",
       "description": "A representative public snapshot of Chime’s technology stack: Ruby on Rails microservices behind a GraphQL API gateway, MySQL on Amazon Aurora with DynamoDB, Spark data processing feeding Snowflake, running on Kubernetes (EKS) across AWS. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "ruby",
@@ -632,6 +650,7 @@
       "slug": "bunq",
       "title": "bunq",
       "series": "Company Stacks",
+      "group": "Neobanks",
       "description": "A representative public snapshot of bunq’s technology stack: a custom PHP backend framework with MySQL, native Swift and Kotlin mobile apps, Python machine-learning services, and infrastructure anchored in AWS. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": ["swift", "kotlin", "php", "mysql", "python", "aws"],
       "sources": [
@@ -657,6 +676,7 @@
       "slug": "klarna",
       "title": "Klarna",
       "series": "Company Stacks",
+      "group": "Neobanks",
       "description": "A representative public snapshot of Klarna’s technology stack: fault-tolerant Erlang core payment systems originally built on Mnesia and migrated to PostgreSQL, Kafka streaming, Scala services, and AWS cloud infrastructure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": ["erlang", "scala", "postgresql", "apache-kafka", "aws"],
       "sources": [
@@ -678,6 +698,7 @@
       "slug": "barclays",
       "title": "Barclays",
       "series": "Company Stacks",
+      "group": "Banks — United Kingdom",
       "description": "A representative public snapshot of Barclays’ technology stack: Java and Spring Boot microservices alongside Python and TypeScript, Kafka streaming on Kubernetes across AWS and Azure with OpenShift, reflecting an all-in public cloud strategy. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "java",
@@ -709,6 +730,7 @@
       "slug": "hsbc",
       "title": "HSBC",
       "series": "Company Stacks",
+      "group": "Banks — United Kingdom",
       "description": "A representative public snapshot of HSBC’s technology stack: Java and Spring Boot microservices with Python analytics services and React frontends, deployed on GCP and Kubernetes, with cloud-native risk platforms built on Apache Beam, Dataflow and BigQuery. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "java",
@@ -746,6 +768,7 @@
       "slug": "lloyds-banking-group",
       "title": "Lloyds Banking Group",
       "series": "Company Stacks",
+      "group": "Banks — United Kingdom",
       "description": "A representative public snapshot of Lloyds Banking Group’s technology stack: Kafka event streaming from core banking into Cassandra systems of engagement, with hybrid cloud platforms across Google Cloud and Azure running Kubernetes. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "apache-kafka",
@@ -774,6 +797,7 @@
       "slug": "natwest-group",
       "title": "NatWest Group",
       "series": "Company Stacks",
+      "group": "Banks — United Kingdom",
       "description": "A representative public snapshot of NatWest Group’s technology stack: React and Angular frontends, Java and Spring Boot services with Python, Kafka and Hadoop data platforms with PostgreSQL and Snowflake, running on AWS and Google Cloud with Kubernetes. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "react",
@@ -809,6 +833,7 @@
       "slug": "commonwealth-bank",
       "title": "Commonwealth Bank",
       "series": "Company Stacks",
+      "group": "Banks — Australia",
       "description": "A representative public snapshot of Commonwealth Bank’s technology stack: Java and Spring Boot microservices with Node.js, TypeScript and Python, event-driven Kafka integrations, and cloud-native deployment on AWS with Kubernetes under a strategic preferred-cloud collaboration. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "java",
@@ -840,6 +865,7 @@
       "slug": "westpac",
       "title": "Westpac",
       "series": "Company Stacks",
+      "group": "Banks — Australia",
       "description": "A representative public snapshot of Westpac’s technology stack: React and TypeScript frontends with Java, Kotlin and Spring Boot microservices, PostgreSQL-family data stores, and a hybrid multi-cloud environment centred on Microsoft Azure (AKS, Synapse, Cosmos DB) alongside AWS under the Unite simplification program. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "react",
@@ -875,6 +901,7 @@
       "slug": "anz",
       "title": "ANZ",
       "series": "Company Stacks",
+      "group": "Banks — Australia",
       "description": "A representative public snapshot of ANZ’s technology stack: Go and Java microservices with Temporal workflows on Kubernetes, Terraform-managed Google Cloud infrastructure with Pub/Sub, BigQuery analytics, and Apigee API management for payments. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "go",
@@ -907,6 +934,7 @@
       "slug": "national-australia-bank",
       "title": "National Australia Bank",
       "series": "Company Stacks",
+      "group": "Banks — Australia",
       "description": "A representative public snapshot of National Australia Bank’s technology stack: Java and Spring Boot microservices with Python, containers on Kubernetes and ECS with AWS Lambda serverless, across a three-provider multi-cloud spanning AWS, Microsoft Azure and Google Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "java",
@@ -938,6 +966,7 @@
       "slug": "deutsche-bank",
       "title": "Deutsche Bank",
       "series": "Company Stacks",
+      "group": "Banks — Germany",
       "description": "A representative public snapshot of Deutsche Bank’s technology stack: Java and Spring Boot microservices with Python, Terraform-managed Google Cloud platforms (GKE, Cloud Run, Pub/Sub, Spanner, BigQuery) behind Landing Zone automation, plus the Autobahn FX trading platform on Google Distributed Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "java",
@@ -968,6 +997,7 @@
       "slug": "commerzbank",
       "title": "Commerzbank",
       "series": "Company Stacks",
+      "group": "Banks — Germany",
       "description": "A representative public snapshot of Commerzbank’s technology stack: Java and Spring Boot microservices with Kotlin, React and Angular frontends, Swift mobile apps, Kafka and OpenShift/Kubernetes across Azure and Google Cloud, alongside a mainframe backbone the bank publicly describes as a future-oriented platform. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "react",
@@ -1005,6 +1035,7 @@
       "slug": "ing",
       "title": "ING",
       "series": "Company Stacks",
+      "group": "Banks — Netherlands",
       "description": "A representative public snapshot of ING’s technology stack — including ING Deutschland, one of Germany’s largest retail banks: a heavily Java-centred estate with fast-growing Kotlin adoption (including the Benelux payment gateway), Spring Boot services, and more than 2,000 microservices behind a custom service mesh across a hybrid cloud on Kubernetes. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": ["java", "kotlin", "spring-boot", "kubernetes"],
       "sources": [
@@ -1026,6 +1057,7 @@
       "slug": "jpmorgan-chase",
       "title": "JPMorgan Chase",
       "series": "Company Stacks",
+      "group": "Banks — United States",
       "description": "A representative public snapshot of JPMorgan Chase’s technology stack: Java and Python microservices with Go and Scala, Kafka streaming on Kubernetes (EKS), Terraform-managed AWS infrastructure with Azure in a multi-cloud estate. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "java",
@@ -1058,6 +1090,7 @@
       "slug": "bank-of-america",
       "title": "Bank of America",
       "series": "Company Stacks",
+      "group": "Banks — United States",
       "description": "A representative public snapshot of Bank of America’s technology stack: Java and Spring microservices with Python and Node.js, Kafka and RabbitMQ messaging, Kubernetes and OpenShift container platforms, and AWS cloud modernizing the CashPro digital banking platform. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "java",
@@ -1088,6 +1121,7 @@
       "slug": "citi",
       "title": "Citi",
       "series": "Company Stacks",
+      "group": "Banks — United States",
       "description": "A representative public snapshot of Citi’s technology stack: Java and Spring Boot microservices at 99.999% availability for real-time payments, Kafka event streaming with Flink, Angular and React frontends, and cloud-native deployment on OpenShift, Kubernetes and Docker with Prometheus and Grafana observability. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "angular",
@@ -1119,6 +1153,7 @@
       "slug": "wells-fargo",
       "title": "Wells Fargo",
       "series": "Company Stacks",
+      "group": "Banks — United States",
       "description": "A representative public snapshot of Wells Fargo’s technology stack: Java and Spring Boot microservices with Python data services, Kafka and Solace messaging, SQL Server and MongoDB persistence, across a multi-cloud estate spanning Azure, Google Cloud and AWS. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "java",
@@ -1150,6 +1185,7 @@
       "slug": "rabobank",
       "title": "Rabobank",
       "series": "Company Stacks",
+      "group": "Banks — Netherlands",
       "description": "A representative public snapshot of Rabobank’s technology stack: a large Java estate where all new code is written in Kotlin with Spring Boot, Kafka event streaming, and a Kubernetes estate spanning roughly 150 AKS clusters, 40 EKS clusters and on-premises OpenShift, secured with Cilium zero-trust networking. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "java",
@@ -1180,6 +1216,7 @@
       "slug": "abn-amro",
       "title": "ABN AMRO",
       "series": "Company Stacks",
+      "group": "Banks — Netherlands",
       "description": "A representative public snapshot of ABN AMRO’s technology stack: polyglot applications led by Java and Spring Boot on Azure Kubernetes Service within a deliberately hybrid, multi-cloud estate spanning Azure, AWS and private cloud, built by the Stratus container platform team. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "java",
@@ -1208,6 +1245,7 @@
       "slug": "rbc",
       "title": "RBC",
       "series": "Company Stacks",
+      "group": "Banks — Canada",
       "description": "A representative public snapshot of Royal Bank of Canada’s technology stack: Angular frontends with Java and Spring Boot services plus Node.js and Python, Kafka and Redis integration layers, containerized on Kubernetes and OpenShift across Azure, AWS and Google Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "angular",
@@ -1237,6 +1275,7 @@
       "slug": "td-bank",
       "title": "TD Bank",
       "series": "Company Stacks",
+      "group": "Banks — Canada",
       "description": "A representative public snapshot of TD Bank’s technology stack: Java and Spring Boot microservices with Python and Angular, Kafka event streaming, and containerized deployment on Azure AKS within a multi-cloud strategy. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "angular",
@@ -1267,6 +1306,7 @@
       "slug": "dbs",
       "title": "DBS",
       "series": "Company Stacks",
+      "group": "Banks — Singapore",
       "description": "A representative public snapshot of DBS Bank’s technology stack: Java and Spring Boot microservices with PostgreSQL-family databases on Kubernetes across AWS, Azure and GCP, with Prometheus observability — shaped by the GANDALF transformation program that committed the bank to open source, public cloud and automation. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "java",
@@ -1298,6 +1338,7 @@
       "slug": "ocbc",
       "title": "OCBC",
       "series": "Company Stacks",
+      "group": "Banks — Singapore",
       "description": "A representative public snapshot of OCBC’s technology stack: Java and Spring Boot microservices with Apache Camel integration, Kafka and IBM MQ messaging, WSO2 API platforms, and cloud-native deployment on OpenShift and Kubernetes across AWS. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "java",
@@ -1327,6 +1368,7 @@
       "slug": "uob",
       "title": "UOB",
       "series": "Company Stacks",
+      "group": "Banks — Singapore",
       "description": "A representative public snapshot of UOB’s technology stack: containerized applications on Kubernetes and OpenShift platforms spanning AWS, Azure, Google Cloud and on-premises environments, with framework teams building cloud-native data and integration platforms. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": ["docker", "kubernetes", "aws", "microsoft-azure", "google-cloud"],
       "sources": [
@@ -1344,6 +1386,7 @@
       "slug": "bank-of-ireland",
       "title": "Bank of Ireland",
       "series": "Company Stacks",
+      "group": "Banks — Ireland",
       "description": "A representative public snapshot of Bank of Ireland’s technology stack: Java, Go and Python engineering on cloud landing zones spanning AWS and Azure, automated with Terraform and CloudFormation infrastructure as code by a DevOps centre of excellence. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": ["java", "go", "python", "terraform", "aws", "microsoft-azure"],
       "sources": [
@@ -1365,6 +1408,7 @@
       "slug": "aib",
       "title": "AIB",
       "series": "Company Stacks",
+      "group": "Banks — Ireland",
       "description": "A representative public snapshot of AIB’s technology stack: Java and Spring Boot microservice frameworks shared across the bank, REST APIs with event-driven messaging, and containerisation with Docker on OpenShift and Kubernetes as part of its cloud migration. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": ["java", "spring-boot", "docker", "kubernetes"],
       "sources": [
@@ -1382,6 +1426,7 @@
       "slug": "maybank",
       "title": "Maybank",
       "series": "Company Stacks",
+      "group": "Banks — Malaysia",
       "description": "A representative public snapshot of Maybank’s technology stack: Java and Spring Boot microservices with React frontends, SQL databases including PostgreSQL, and containerised delivery on Kubernetes and OpenShift across Azure, AWS and Google Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "react",
@@ -1409,6 +1454,7 @@
       "slug": "cimb",
       "title": "CIMB",
       "series": "Company Stacks",
+      "group": "Banks — Malaysia",
       "description": "A representative public snapshot of CIMB’s technology stack: Java and Spring Boot backend services for core banking and digital channels, REST APIs on SQL databases, and containerised deployment on Kubernetes through enterprise CI/CD pipelines. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": ["java", "spring-boot", "docker", "kubernetes"],
       "sources": [

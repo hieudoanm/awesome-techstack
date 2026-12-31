@@ -17,6 +17,7 @@ export interface Collection {
   slug: string;
   title: string;
   series: string;
+  group?: string;
   description: string;
   resources: Resource[];
   sources: CollectionSource[];
@@ -51,6 +52,7 @@ const collectionDefs = (
       slug: string;
       title: string;
       series: string;
+      group?: string;
       description: string;
       ids: string[];
       sources?: CollectionSource[];
@@ -66,6 +68,7 @@ export const getCollections = (): Collection[] =>
     slug: def.slug,
     title: def.title,
     series: def.series,
+    group: def.group,
     description: def.description,
     sources: def.sources ?? [],
     resources: def.ids.flatMap((id) => {

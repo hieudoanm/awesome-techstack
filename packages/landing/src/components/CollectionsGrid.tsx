@@ -16,12 +16,18 @@ const matches = (collection: Collection, q: string): boolean =>
   [
     collection.title,
     collection.series,
+    collection.group ?? '',
     collection.description,
     ...collection.resources.flatMap((r) => [r.name, r.description]),
   ].some((field) => field.toLowerCase().includes(q));
 
-const seriesAnchor = (series: string): string =>
-  `series-${series.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
+const anchor = (value: string): string =>
+  value.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+
+const seriesAnchor = (series: string): string => `series-${anchor(series)}`;
+
+const groupAnchor = (series: string, group: string): string =>
+  `group-${anchor(series)}-${anchor(group)}`;
 
 const groupBySeries = (collections: Collection[]): [string, Collection[]][] => {
   const groups = new Map<string, Collection[]>();
@@ -32,6 +38,63 @@ const groupBySeries = (collections: Collection[]): [string, Collection[]][] => {
   }
   return [...groups.entries()];
 };
+
+/** Split a series' collections into named groups, preserving first-seen order. */
+const groupByGroup = (
+  collections: Collection[]
+): [string | undefined, Collection[]][] => {
+  const groups = new Map<string | undefined, Collection[]>();
+  for (const collection of collections) {
+    const key = collection.group;
+    const group = groups.get(key) ?? [];
+    group.push(collection);
+    groups.set(key, group);
+  }
+  return [...groups.entries()];
+};
+
+const CollectionCard: FC<{ collection: Collection }> = ({ collection }) => (
+  <Link
+    href={collectionPath(collection)}
+    className="card border-base-300 bg-base-100 hover:border-primary/50 group border transition-colors">
+    <div className="card-body gap-2 p-5">
+      <div className="flex items-center justify-between">
+        <h4 className="group-hover:text-primary text-base font-semibold transition-colors">
+          {collection.title}
+        </h4>
+        <span className="text-base-content/40 text-xs">
+          {collection.resources.length} resources
+        </span>
+      </div>
+      <p className="text-base-content/55 text-sm leading-relaxed">
+        {collection.description}
+      </p>
+      <div className="mt-1 flex flex-wrap gap-1.5">
+        {collection.resources.slice(0, 4).map((resource) => (
+          <span key={resource.slug} className="badge badge-ghost badge-sm">
+            {resource.name}
+          </span>
+        ))}
+        {collection.resources.length > 4 && (
+          <span className="text-base-content/40 badge badge-ghost badge-sm">
+            +{collection.resources.length - 4}
+          </span>
+        )}
+      </div>
+      <span className="text-primary mt-1 inline-flex items-center gap-1 text-xs font-medium">
+        Browse collection <PiArrowRight className="h-3 w-3" />
+      </span>
+    </div>
+  </Link>
+);
+
+const CardGrid: FC<{ collections: Collection[] }> = ({ collections }) => (
+  <div className="grid gap-4 sm:grid-cols-2">
+    {collections.map((collection) => (
+      <CollectionCard key={collection.slug} collection={collection} />
+    ))}
+  </div>
+);
 
 const CollectionsGrid: FC<CollectionsGridProps> = ({ collections }) => {
   const [query, setQuery] = useState('');
@@ -73,59 +136,43 @@ const CollectionsGrid: FC<CollectionsGridProps> = ({ collections }) => {
         </div>
       ) : (
         <div className="space-y-10">
-          {grouped.map(([series, seriesCollections]) => (
-            <section key={series} aria-labelledby={seriesAnchor(series)}>
-              <div className="mb-4 flex items-baseline justify-between">
-                <h2
-                  id={seriesAnchor(series)}
-                  className="text-base-content text-xl font-bold tracking-tight">
-                  {series}
-                </h2>
-                <span className="text-base-content/45 text-sm">
-                  {seriesCollections.length} collections
-                </span>
-              </div>
-              <div className="grid gap-4 sm:grid-cols-2">
-                {seriesCollections.map((collection) => (
-                  <Link
-                    key={collection.slug}
-                    href={collectionPath(collection)}
-                    className="card border-base-300 bg-base-100 hover:border-primary/50 group border transition-colors">
-                    <div className="card-body gap-2 p-5">
-                      <div className="flex items-center justify-between">
-                        <h3 className="group-hover:text-primary text-base font-semibold transition-colors">
-                          {collection.title}
-                        </h3>
-                        <span className="text-base-content/40 text-xs">
-                          {collection.resources.length} resources
-                        </span>
-                      </div>
-                      <p className="text-base-content/55 text-sm leading-relaxed">
-                        {collection.description}
-                      </p>
-                      <div className="mt-1 flex flex-wrap gap-1.5">
-                        {collection.resources.slice(0, 4).map((resource) => (
-                          <span
-                            key={resource.slug}
-                            className="badge badge-ghost badge-sm">
-                            {resource.name}
+          {grouped.map(([series, seriesCollections]) => {
+            const subGroups = groupByGroup(seriesCollections);
+            const hasNamedGroups = subGroups.some(([name]) => name);
+            return (
+              <section key={series} aria-labelledby={seriesAnchor(series)}>
+                <div className="mb-4 flex items-baseline justify-between">
+                  <h2
+                    id={seriesAnchor(series)}
+                    className="text-base-content text-xl font-bold tracking-tight">
+                    {series}
+                  </h2>
+                  <span className="text-base-content/45 text-sm">
+                    {seriesCollections.length} collections
+                  </span>
+                </div>
+                <div className={hasNamedGroups ? 'space-y-6' : ''}>
+                  {subGroups.map(([groupName, groupCollections]) => (
+                    <div key={groupName ?? 'ungrouped'}>
+                      {groupName ? (
+                        <div className="mb-3 flex items-baseline justify-between">
+                          <h3
+                            id={groupAnchor(series, groupName)}
+                            className="text-base-content/80 text-sm font-semibold tracking-wide uppercase">
+                            {groupName}
+                          </h3>
+                          <span className="text-base-content/40 text-xs">
+                            {groupCollections.length}
                           </span>
-                        ))}
-                        {collection.resources.length > 4 && (
-                          <span className="text-base-content/40 badge badge-ghost badge-sm">
-                            +{collection.resources.length - 4}
-                          </span>
-                        )}
-                      </div>
-                      <span className="text-primary mt-1 inline-flex items-center gap-1 text-xs font-medium">
-                        Browse collection <PiArrowRight className="h-3 w-3" />
-                      </span>
+                        </div>
+                      ) : null}
+                      <CardGrid collections={groupCollections} />
                     </div>
-                  </Link>
-                ))}
-              </div>
-            </section>
-          ))}
+                  ))}
+                </div>
+              </section>
+            );
+          })}
         </div>
       )}
     </div>

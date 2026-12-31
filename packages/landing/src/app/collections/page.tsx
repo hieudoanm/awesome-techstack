@@ -17,8 +17,8 @@ const CollectionsPage: FC = () => (
         Collections
       </h1>
       <p className="text-base-content/60 mt-3 max-w-xl text-lg">
-        Curated groupings of resources across categories, grouped by series —
-        maintained in{' '}
+        Curated groupings of resources across categories, grouped by series and
+        sub-group — maintained in{' '}
         <code className="bg-base-200 rounded px-1.5 py-0.5 text-xs">
           packages/data/collections.json
         </code>
