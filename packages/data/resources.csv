@@ -165,6 +165,7 @@ C,c,Programming language for CLI development,,,CLI,Language,unknown,,https://en.
 Haskell,haskell,Programming language for CLI development,,,CLI,Language,unknown,,https://www.haskell.org,,,,,,,,language,cli
 Java,java,Programming language for CLI development,,,CLI,Language,unknown,,https://www.java.com,,,,,,,,language,cli;data-science
 Nim,nim,Programming language for CLI development,,,CLI,Language,unknown,,https://nim-lang.org,,,,,,,,language;runtime,cli
+Lua,lua,Programming language for CLI development,,,CLI,Language,unknown,,https://www.lua.org,,,,,,,,language;runtime,cli
 Perl,perl,Programming language for CLI development,,,CLI,Language,unknown,,https://www.perl.org,,,,,,,,language;runtime,cli
 Clojure,clojure,Programming language for CLI development,,,CLI,Language,unknown,,https://clojure.org,,,,,,,,language;runtime,cli
 C++,cpp,Programming language for CLI development,,,CLI,Language,unknown,,https://isocpp.org,,,,,,,,language;runtime,cli
@@ -244,6 +245,7 @@ Microsoft Azure,microsoft-azure,Cloud computing platform for application infrast
 AWS Lambda,aws-lambda,Serverless compute service for application infrastructure,,,Infrastructure,Compute,unknown,,https://aws.amazon.com/lambda,,,,,,,,compute,cloud
 Docker,docker,Container platform for application infrastructure,,,Infrastructure,Container,unknown,,https://www.docker.com,,,,,,,,infrastructure,cloud
 Kubernetes,kubernetes,Container orchestration platform for application infrastructure,,,Infrastructure,Orchestration,unknown,,https://kubernetes.io,,,,,,,,infrastructure,cloud
+Nomad,nomad,Workload orchestrator for application infrastructure,,,Infrastructure,Orchestration,unknown,,https://www.nomadproject.io,,,,,,,,infrastructure,cloud
 Terraform,terraform,Infrastructure-as-code tool for application infrastructure,,,Infrastructure,Infrastructure as Code,unknown,,https://www.terraform.io,,,,,,,,infrastructure,cloud
 NGINX,nginx,Web server and reverse proxy for application infrastructure,,,Infrastructure,Networking,unknown,,https://nginx.org,,,,,,,,networking,web
 Envoy,envoy,Edge and service proxy for application infrastructure,,,Infrastructure,Networking,unknown,,https://www.envoyproxy.io,,,,,,,,networking,cloud

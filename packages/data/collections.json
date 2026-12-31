@@ -2068,6 +2068,135 @@
       ]
     },
     {
+      "slug": "riot-games",
+      "title": "Riot Games",
+      "series": "Company Stacks",
+      "group": "Game Companies",
+      "description": "A representative public snapshot of Riot Games’ technology stack: Java and Go as first-class service languages in a Docker-packaged microservice estate, MySQL clusters with memcached caching behind game features, a declarative environment model deploying League of Legends shards globally across bare-metal data centres and AWS, with the game-server platform migrated from Mesos to Amazon EKS. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "go",
+        "mysql",
+        "memcached",
+        "docker",
+        "kubernetes",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Running online services at Riot: Part I (Riot Games Technology)",
+          "url": "https://technology.riotgames.com/news/running-online-services-riot-part-i"
+        },
+        {
+          "label": "Leveraging Golang for game development and operations (Riot Games)",
+          "url": "https://www.riotgames.com/en/news/leveraging-golang-game-development-and-operations"
+        },
+        {
+          "label": "Riot Games cuts $10M annual infrastructure costs migrating to Amazon EKS (AWS case study)",
+          "url": "https://aws.amazon.com/solutions/case-studies/riot-games-case-study/"
+        }
+      ]
+    },
+    {
+      "slug": "epic-games",
+      "title": "Epic Games",
+      "series": "Company Stacks",
+      "group": "Game Companies",
+      "description": "A representative public snapshot of Epic Games’ technology stack: the Unreal Engine maker runs Fortnite almost entirely on AWS — its worldwide game-server fleet, backend platform and websites across 24 availability zones on tens of thousands of EC2 instances — with microservices in Java and Scala moving from manual Docker deployments onto Amazon EKS with Prometheus observability, and a petabyte-scale analytics data lake. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "unreal-engine",
+        "cpp",
+        "java",
+        "scala",
+        "docker",
+        "kubernetes",
+        "prometheus",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Epic Games goes all-in on AWS (press release)",
+          "url": "https://press.aboutamazon.com/2018/7/epic-games-goes-all-in-on-aws"
+        },
+        {
+          "label": "Containers on a Fortnite scale (OpenInfra Superuser)",
+          "url": "https://superuser.openinfra.org/articles/containers-on-a-fornite-scale/"
+        },
+        {
+          "label": "Epic Games transforms gaming by innovating on AWS",
+          "url": "https://aws.amazon.com/blogs/gametech/epic-games-transforms-gaming-and-other-industries-by-innovating-on-aws/"
+        }
+      ]
+    },
+    {
+      "slug": "roblox",
+      "title": "Roblox",
+      "series": "Company Stacks",
+      "group": "Game Companies",
+      "description": "A representative public snapshot of Roblox’s technology stack: a C++ game engine ported from Windows to Linux and scripted in the Luau dialect of Lua, orchestrated with HashiCorp Nomad across a private cloud of well over one hundred thousand servers in two core and more than twenty edge data centres interconnected by a private backbone, with selective public-cloud use. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["cpp", "lua", "nomad"],
+      "sources": [
+        {
+          "label": "Roblox runs its platform on HashiCorp Nomad (Architect’s Corner interview)",
+          "url": "https://portworx.com/blog/architects-corner-roblox-runs-platform-70-million-gamers-hashicorp-nomad/"
+        },
+        {
+          "label": "How the infrastructure group drives the future of everything at Roblox",
+          "url": "https://about.roblox.com/newsroom/2024/07/how-the-infrastructure-group-drives-the-future-of-everything-we-do-at-roblox"
+        },
+        {
+          "label": "The infrastructure supporting record-breaking experiences (Roblox)",
+          "url": "https://about.roblox.com/newsroom/2025/06/roblox-infrastructure-supporting-record-breaking-games"
+        }
+      ]
+    },
+    {
+      "slug": "supercell",
+      "title": "Supercell",
+      "series": "Company Stacks",
+      "group": "Game Companies",
+      "description": "A representative public snapshot of Supercell’s technology stack: small independent game teams behind Clash of Clans running stateful game servers on the proprietary Titan engine entirely on AWS since day one, with sharded MySQL migrated to Aurora, Kinesis ingesting tens of billions of in-game events per day into DynamoDB and EMR analytics, and battle sites distributed across AWS regions close to players. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "mysql",
+        "amazon-aurora",
+        "amazon-dynamodb",
+        "amazon-kinesis",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Supercell case study (AWS)",
+          "url": "https://aws.amazon.com/solutions/case-studies/supercell/"
+        },
+        {
+          "label": "The engine behind every Supercell game (Supercell)",
+          "url": "https://supercell.com/en/news/game-engine-called-titan/"
+        },
+        {
+          "label": "re:Invent 2024: Supercell’s Squad Busters launch strategy and AWS implementation",
+          "url": "https://zenn.dev/kiiwami/articles/adb920173a7b1a90?locale=en"
+        }
+      ]
+    },
+    {
+      "slug": "niantic",
+      "title": "Niantic",
+      "series": "Company Stacks",
+      "group": "Game Companies",
+      "description": "A representative public snapshot of Niantic’s technology stack: the Pokémon GO backend written in Java and running on Google Kubernetes Engine — at launch one of the largest Kubernetes deployments ever — with Cloud Datastore and Bigtable holding the shared game world, Protocol Buffers for efficient wire format, and Cloud Dataflow for rapid iteration over planet-scale game state. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["java", "kubernetes", "protocol-buffers", "google-cloud"],
+      "sources": [
+        {
+          "label": "Bringing Pokémon GO to life on Google Cloud",
+          "url": "https://cloud.google.com/blog/products/containers-kubernetes/bringing-pokemon-go-to-life-on-google-cloud"
+        },
+        {
+          "label": "How Pokémon Go needed a Kubernetes-powered Java cloud (The Server Side, GDC talk coverage)",
+          "url": "https://www.theserverside.com/feature/How-Pokemon-Go-created-a-Kuburnetes-powered-Java-cloud"
+        }
+      ]
+    },
+    {
       "slug": "react-tailwind-css-expressjs-postgresql",
       "title": "React + Tailwind CSS + Express.js + PostgreSQL",
       "series": "Reference Stacks",
