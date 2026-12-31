@@ -4,7 +4,7 @@
       "slug": "netflix",
       "title": "Netflix",
       "series": "Company Stacks",
-      "group": "Technology Companies",
+      "group": "Video Streaming",
       "description": "A representative public snapshot of Netflix’s technology stack across native apps, web, backend services, data infrastructure and cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "swift",
@@ -32,6 +32,74 @@
         {
           "label": "ByteByteGo — Netflix tech stack research",
           "url": "https://blog.bytebytego.com/p/ep76-netflixs-tech-stack"
+        }
+      ]
+    },
+    {
+      "slug": "twitch",
+      "title": "Twitch",
+      "series": "Company Stacks",
+      "group": "Video Streaming",
+      "description": "A representative public snapshot of Twitch’s technology stack: a Go-first microservice estate grown out of the original Rails monolith, with C and C++ video transcode, a Go chat system serving millions of concurrent connections, an nginx-fronted Go API edge, and a global private backbone of nearly a hundred bare-metal points of presence alongside increasing AWS adoption. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "go",
+        "c",
+        "cpp",
+        "ruby",
+        "rails",
+        "python",
+        "typescript",
+        "nginx",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Twitch Engineering: an introduction and overview",
+          "url": "https://blog.twitch.tv/en/2015/12/18/twitch-engineering-an-introduction-and-overview-a23917b71a25/"
+        },
+        {
+          "label": "Breaking the monolith at Twitch: Part 1",
+          "url": "https://blog.twitch.tv/en/2022/03/30/breaking-the-monolith-at-twitch/"
+        },
+        {
+          "label": "Breaking the monolith at Twitch: Part 2",
+          "url": "https://blog.twitch.tv/en/2022/04/12/breaking-the-monolith-at-twitch-part-2/"
+        }
+      ]
+    },
+    {
+      "slug": "hulu",
+      "title": "Hulu",
+      "series": "Company Stacks",
+      "group": "Video Streaming",
+      "description": "A representative public snapshot of Hulu’s technology stack: polyglot microservices in Python, Java, Scala, Go and C++ communicating over REST, hosted on Donki — an in-house Heroku-like PaaS written in Python that targets both AWS and Hulu’s own data centres — with React on the web and Redis serving viewed-history at multi-billion-video scale. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["python", "java", "scala", "go", "cpp", "react", "redis", "aws"],
+      "sources": [
+        {
+          "label": "Introducing the Hulu technical landscape (Disney Streaming)",
+          "url": "https://medium.com/disney-streaming/introducing-the-hulu-technical-landscape-93f4c136c568"
+        },
+        {
+          "label": "Introducing Hulu’s modern web stack (Hulu Tech Blog)",
+          "url": "https://medium.com/hulu-tech-blog/introducing-hulus-modern-web-stack-d0be4cf4f439"
+        },
+        {
+          "label": "How Hulu scaled serving 4 billion videos using Redis (case study)",
+          "url": "https://blogs.vmware.com/tanzu/case-study-how-hulu-scaled-serving-4-billion-videos-using-redis/"
+        }
+      ]
+    },
+    {
+      "slug": "vimeo",
+      "title": "Vimeo",
+      "series": "Company Stacks",
+      "group": "Video Streaming",
+      "description": "A representative public snapshot of Vimeo’s technology stack: over a million lines of PHP kept in production for more than fifteen years — defended publicly as a deliberate, modern choice rather than legacy — complemented by a polyglot mix of Go, Ruby, Python, Node.js and Java backend services. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["php", "go", "ruby", "python", "nodejs", "java"],
+      "sources": [
+        {
+          "label": "It’s not legacy code — it’s PHP (Vimeo Engineering Blog)",
+          "url": "https://medium.com/vimeo-engineering-blog/its-not-legacy-code-it-s-php-1f0ee0462580"
         }
       ]
     },
@@ -148,7 +216,7 @@
       "slug": "airbnb",
       "title": "Airbnb",
       "series": "Company Stacks",
-      "group": "Technology Companies",
+      "group": "Travel",
       "description": "A representative public snapshot of Airbnb’s technology stack across web rendering, application services, data infrastructure, containers and cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "react",
@@ -179,6 +247,68 @@
         {
           "label": "InfoQ — monolith to services migration",
           "url": "https://www.infoq.com/news/2019/02/airbnb-monolith-migration-soa/"
+        }
+      ]
+    },
+    {
+      "slug": "booking-com",
+      "title": "Booking.com",
+      "series": "Company Stacks",
+      "group": "Travel",
+      "description": "A representative public snapshot of Booking.com’s technology stack: one of the world’s largest Perl codebases being incrementally modernized into Java services with Cassandra, Kafka and GraphQL, Node.js server-side rendering of per-page React services, and a self-built vanilla Kubernetes platform after a year on OpenShift. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "perl",
+        "java",
+        "nodejs",
+        "rust",
+        "react",
+        "apache-cassandra",
+        "apache-kafka",
+        "graphql",
+        "kubernetes"
+      ],
+      "sources": [
+        {
+          "label": "Booking.com builds its own Kubernetes platform (CNCF case study)",
+          "url": "https://www.cncf.io/case-studies/bookingcom/"
+        },
+        {
+          "label": "Node.js at scale, rebalanced: how we cut cost by 38% (Booking.com)",
+          "url": "https://medium.com/booking-com-development/node-js-at-scale-rebalanced-how-we-cut-cost-by-38-62ce247a3002"
+        },
+        {
+          "label": "Modernizing a legacy endpoint step by step (Booking.com)",
+          "url": "https://medium.com/booking-com-development/modernizing-a-legacy-endpoint-and-why-its-worth-it-a-step-by-step-guide-085d92b419a3"
+        }
+      ]
+    },
+    {
+      "slug": "expedia-group",
+      "title": "Expedia Group",
+      "series": "Company Stacks",
+      "group": "Travel",
+      "description": "A representative public snapshot of Expedia Group’s technology stack: Java microservices on Kubernetes with gRPC replacing REST/JSON across hundreds of services, Kafka event streaming as a source of truth, Cassandra caching for flight-shopping data, Elasticsearch review search, and a unified compute platform spanning more than 500 Kubernetes clusters across AWS. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "grpc",
+        "apache-kafka",
+        "apache-cassandra",
+        "elasticsearch",
+        "kubernetes",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "How Expedia Group platform engineering revamped their compute platform",
+          "url": "https://medium.com/expedia-group-tech/how-expedia-group-platform-engineering-revamped-their-compute-platform-9ebc1d3144e6"
+        },
+        {
+          "label": "Introducing gRPC to our Hotels.com platform (Expedia Group)",
+          "url": "https://medium.com/expedia-group-tech/introducing-grpc-to-our-hotels-com-platform-part-1-61716af50b13"
+        },
+        {
+          "label": "How Expedia reviews engineering uses event streams as a source of truth",
+          "url": "https://medium.com/expedia-group-tech/how-expedia-reviews-engineering-is-using-event-streams-as-a-source-of-truth-d3df616cccd8"
         }
       ]
     },
@@ -331,7 +461,7 @@
       "slug": "spotify",
       "title": "Spotify",
       "series": "Company Stacks",
-      "group": "Technology Companies",
+      "group": "Music Streaming",
       "description": "A representative public snapshot of Spotify’s technology stack across web clients, backend services, storage, streaming, containers and Google Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "react",
@@ -359,6 +489,85 @@
         {
           "label": "CNCF — Spotify Kubernetes case study",
           "url": "https://www.cncf.io/case-studies/spotify/"
+        }
+      ]
+    },
+    {
+      "slug": "soundcloud",
+      "title": "SoundCloud",
+      "series": "Company Stacks",
+      "group": "Music Streaming",
+      "description": "A representative public snapshot of SoundCloud’s technology stack: microservices extracted from the original Rails Mothership monolith into Scala-on-Finagle services with Clojure, JRuby and Go for infrastructure tooling, RabbitMQ semantic events, MySQL and memcached storage, Elasticsearch search, and Prometheus telemetry on Docker and Kubernetes. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "scala",
+        "ruby",
+        "rails",
+        "go",
+        "clojure",
+        "mysql",
+        "memcached",
+        "elasticsearch",
+        "rabbitmq",
+        "prometheus",
+        "docker",
+        "kubernetes"
+      ],
+      "sources": [
+        {
+          "label": "Building Products at SoundCloud Part III: microservices in Scala and Finagle",
+          "url": "https://developers.soundcloud.com/blog/building-products-at-soundcloud-part-3-microservices-in-scala-and-finagle/"
+        },
+        {
+          "label": "Microservices and the monolith (SoundCloud Backstage Blog)",
+          "url": "https://developers.soundcloud.com/blog/microservices-and-the-monolith/"
+        },
+        {
+          "label": "Go at SoundCloud",
+          "url": "https://developers.soundcloud.com/blog/go-at-soundcloud/"
+        }
+      ]
+    },
+    {
+      "slug": "deezer",
+      "title": "Deezer",
+      "series": "Company Stacks",
+      "group": "Music Streaming",
+      "description": "A representative public snapshot of Deezer’s technology stack: a music streaming service still centred on its original PHP platform, with Kafka, Cassandra and Elasticsearch in the data layer, running as Docker images on bare-metal Kubernetes in production since 2018 with Prometheus-driven autoscaling. Public evidence leans on Deezer’s own blog and is thinner than for larger streaming companies. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "php",
+        "apache-kafka",
+        "apache-cassandra",
+        "elasticsearch",
+        "docker",
+        "kubernetes",
+        "prometheus"
+      ],
+      "sources": [
+        {
+          "label": "Optimizing Kubernetes resources with HPA via custom metrics (Deezer I/O)",
+          "url": "https://deezer.io/optimizing-kubernetes-resources-with-horizontal-pod-autoscaling-via-custom-metrics-and-the-a76c1a66ff1c"
+        },
+        {
+          "label": "Content import in PHP at Deezer (Deezer I/O)",
+          "url": "https://deezer.io/content-import-en-php-chez-deezer-9fdad6968893"
+        },
+        {
+          "label": "Deezer stacks and tech (Welcome to the Jungle company page)",
+          "url": "https://www.welcometothejungle.com/en/companies-v1/deezer/tech"
+        }
+      ]
+    },
+    {
+      "slug": "pandora",
+      "title": "Pandora",
+      "series": "Company Stacks",
+      "group": "Music Streaming",
+      "description": "A representative public snapshot of Pandora’s technology stack: personalization powered by a Hadoop analytics estate grown to over 2,500 on-premises nodes since 2010, with Hive, Spark and Presto over roughly six petabytes of data, moving big-data and analytics workloads to Google Cloud with BigQuery. Public evidence concentrates on the data platform rather than the streaming backend. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["apache-hadoop", "apache-spark", "google-cloud", "bigquery"],
+      "sources": [
+        {
+          "label": "Investing in Pandora’s core differentiators (Pandora Engineering)",
+          "url": "https://engineering.pandora.com/investing-in-pandoras-core-differentiators-1fbec589e1d"
         }
       ]
     },

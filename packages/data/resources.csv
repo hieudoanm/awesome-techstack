@@ -167,6 +167,7 @@ Java,java,Programming language for CLI development,,,CLI,Language,unknown,,https
 Nim,nim,Programming language for CLI development,,,CLI,Language,unknown,,https://nim-lang.org,,,,,,,,language;runtime,cli
 Perl,perl,Programming language for CLI development,,,CLI,Language,unknown,,https://www.perl.org,,,,,,,,language;runtime,cli
 Clojure,clojure,Programming language for CLI development,,,CLI,Language,unknown,,https://clojure.org,,,,,,,,language;runtime,cli
+C++,cpp,Programming language for CLI development,,,CLI,Language,unknown,,https://isocpp.org,,,,,,,,language;runtime,cli
 Crystal,crystal,Programming language for CLI development,,,CLI,Language,unknown,,https://crystal-lang.org,,,,,,,,language;runtime,cli
 Erlang,erlang,Programming language for CLI development,,,CLI,Language,unknown,,https://www.erlang.org,,,,,,,,language;runtime,cli
 Elixir,elixir,Programming language for CLI development,,,CLI,Language,unknown,,https://elixir-lang.org,,,,,,,,language;runtime,cli
@@ -248,6 +249,7 @@ NGINX,nginx,Web server and reverse proxy for application infrastructure,,,Infras
 Envoy,envoy,Edge and service proxy for application infrastructure,,,Infrastructure,Networking,unknown,,https://www.envoyproxy.io,,,,,,,,networking,cloud
 Apache Kafka,apache-kafka,Distributed event-streaming platform for application infrastructure,,,Infrastructure,Messaging,unknown,,https://kafka.apache.org,,,,,,,,messaging,cloud
 Amazon SQS,amazon-sqs,Managed message queue service for application infrastructure,,,Infrastructure,Messaging,unknown,,https://aws.amazon.com/sqs,,,,,,,,messaging,cloud
+RabbitMQ,rabbitmq,Message broker for application infrastructure,,,Infrastructure,Messaging,unknown,,https://www.rabbitmq.com,,,,,,,,messaging,cloud
 Amazon Kinesis,amazon-kinesis,Managed data streaming service for application infrastructure,,,Infrastructure,Messaging,unknown,,https://aws.amazon.com/kinesis,,,,,,,,messaging,cloud
 NSQ,nsq,Distributed messaging platform for application infrastructure,,,Infrastructure,Messaging,unknown,,https://nsq.io,,,,,,,,messaging,cloud
 Apache Cassandra,apache-cassandra,Distributed NoSQL database for application infrastructure,,,Infrastructure,Database,unknown,,https://cassandra.apache.org,,,,,,,,database,cloud
