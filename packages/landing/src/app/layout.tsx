@@ -50,6 +50,7 @@ export const metadata: Metadata = {
       'Frameworks, languages, runtimes, databases, cloud infrastructure and developer tools across the technology stack landscape — structured, searchable and machine-readable.',
     images: ['/og.png'],
   },
+  twitter: { card: 'summary_large_image', images: ['/og.png'] },
 };
 
 const JSON_LD = {
