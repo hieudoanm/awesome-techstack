@@ -2070,427 +2070,487 @@
     {
       "slug": "react-tailwind-css-expressjs-postgresql",
       "title": "React + Tailwind CSS + Express.js + PostgreSQL",
+      "series": "Reference Stacks",
+      "group": "Web",
       "description": "A coherent web technology stack combining React, Tailwind CSS, Express.js and PostgreSQL.",
-      "ids": ["react", "tailwind-css", "expressjs", "postgresql"],
-      "series": "Reference Stacks"
+      "ids": ["react", "tailwind-css", "expressjs", "postgresql"]
     },
     {
       "slug": "vue-daisyui-django-sqlite",
       "title": "Vue + DaisyUI + Django + SQLite",
+      "series": "Reference Stacks",
+      "group": "Web",
       "description": "A coherent web technology stack combining Vue, DaisyUI, Django and SQLite.",
-      "ids": ["vue", "daisyui", "django", "sqlite"],
-      "series": "Reference Stacks"
+      "ids": ["vue", "daisyui", "django", "sqlite"]
     },
     {
       "slug": "angular-material-ui-spring-boot-mysql",
       "title": "Angular + Material UI + Spring Boot + MySQL",
+      "series": "Reference Stacks",
+      "group": "Web",
       "description": "A coherent web technology stack combining Angular, Material UI, Spring Boot and MySQL.",
-      "ids": ["angular", "material-ui", "spring-boot", "mysql"],
-      "series": "Reference Stacks"
+      "ids": ["angular", "material-ui", "spring-boot", "mysql"]
     },
     {
       "slug": "svelte-shadcnui-hono-turso",
       "title": "Svelte + Shadcn/ui + Hono + Turso",
+      "series": "Reference Stacks",
+      "group": "Web",
       "description": "A coherent web technology stack combining Svelte, Shadcn/ui, Hono and Turso.",
-      "ids": ["svelte", "shadcnui", "hono", "turso"],
-      "series": "Reference Stacks"
+      "ids": ["svelte", "shadcnui", "hono", "turso"]
     },
     {
       "slug": "solid-unocss-fastapi-mongodb",
       "title": "Solid + UnoCSS + FastAPI + MongoDB",
+      "series": "Reference Stacks",
+      "group": "Web",
       "description": "A coherent web technology stack combining Solid, UnoCSS, FastAPI and MongoDB.",
-      "ids": ["solid", "unocss", "fastapi", "mongodb"],
-      "series": "Reference Stacks"
+      "ids": ["solid", "unocss", "fastapi", "mongodb"]
     },
     {
       "slug": "lit-mantine-nestjs-prisma",
       "title": "Lit + Mantine + Nest.js + Prisma",
+      "series": "Reference Stacks",
+      "group": "Web",
       "description": "A coherent web technology stack combining Lit, Mantine, Nest.js and Prisma.",
-      "ids": ["lit", "mantine", "nestjs", "prisma"],
-      "series": "Reference Stacks"
+      "ids": ["lit", "mantine", "nestjs", "prisma"]
     },
     {
       "slug": "qwik-radix-ui-axum-redis",
       "title": "Qwik + Radix UI + Axum + Redis",
+      "series": "Reference Stacks",
+      "group": "Web",
       "description": "A coherent web technology stack combining Qwik, Radix UI, Axum and Redis.",
-      "ids": ["qwik", "radix-ui", "axum", "redis"],
-      "series": "Reference Stacks"
+      "ids": ["qwik", "radix-ui", "axum", "redis"]
     },
     {
       "slug": "alpine-headless-ui-rails-neon",
       "title": "Alpine + Headless UI + Rails + Neon",
+      "series": "Reference Stacks",
+      "group": "Web",
       "description": "A coherent web technology stack combining Alpine, Headless UI, Rails and Neon.",
-      "ids": ["alpine", "headless-ui", "rails", "neon"],
-      "series": "Reference Stacks"
+      "ids": ["alpine", "headless-ui", "rails", "neon"]
     },
     {
       "slug": "preact-chakra-ui-gin-planetscale",
       "title": "Preact + Chakra UI + Gin + PlanetScale",
+      "series": "Reference Stacks",
+      "group": "Web",
       "description": "A coherent web technology stack combining Preact, Chakra UI, Gin and PlanetScale.",
-      "ids": ["preact", "chakra-ui", "gin", "planetscale"],
-      "series": "Reference Stacks"
+      "ids": ["preact", "chakra-ui", "gin", "planetscale"]
     },
     {
       "slug": "ember-ant-design-ktor-supabase",
       "title": "Ember + Ant Design + Ktor + Supabase",
+      "series": "Reference Stacks",
+      "group": "Web",
       "description": "A coherent web technology stack combining Ember, Ant Design, Ktor and Supabase.",
-      "ids": ["ember", "ant-design", "ktor", "supabase"],
-      "series": "Reference Stacks"
+      "ids": ["ember", "ant-design", "ktor", "supabase"]
     },
     {
       "slug": "react-native-nativewind-app-store-firebase",
       "title": "React Native + NativeWind + App Store + Firebase",
+      "series": "Reference Stacks",
+      "group": "Mobile",
       "description": "A coherent mobile technology stack combining React Native, NativeWind, App Store and Firebase.",
-      "ids": ["react-native", "nativewind", "app-store", "firebase"],
-      "series": "Reference Stacks"
+      "ids": ["react-native", "nativewind", "app-store", "firebase"]
     },
     {
       "slug": "flutter-tailwind-css-google-play-supabase",
       "title": "Flutter + Tailwind CSS + Google Play + Supabase",
+      "series": "Reference Stacks",
+      "group": "Mobile",
       "description": "A coherent mobile technology stack combining Flutter, Tailwind CSS, Google Play and Supabase.",
-      "ids": ["flutter", "tailwind-css", "google-play", "supabase"],
-      "series": "Reference Stacks"
+      "ids": ["flutter", "tailwind-css", "google-play", "supabase"]
     },
     {
       "slug": "kotlin-multiplatform-shadcnui-amazon-appstore-aws-amplify",
       "title": "Kotlin Multiplatform + Shadcn/ui + Amazon Appstore + AWS Amplify",
+      "series": "Reference Stacks",
+      "group": "Mobile",
       "description": "A coherent mobile technology stack combining Kotlin Multiplatform, Shadcn/ui, Amazon Appstore and AWS Amplify.",
       "ids": [
         "kotlin-multiplatform",
         "shadcnui",
         "amazon-appstore",
         "aws-amplify"
-      ],
-      "series": "Reference Stacks"
+      ]
     },
     {
       "slug": "expo-tamagui-huawei-appgallery-appwrite",
       "title": "Expo + Tamagui + Huawei AppGallery + Appwrite",
+      "series": "Reference Stacks",
+      "group": "Mobile",
       "description": "A coherent mobile technology stack combining Expo, Tamagui, Huawei AppGallery and Appwrite.",
-      "ids": ["expo", "tamagui", "huawei-appgallery", "appwrite"],
-      "series": "Reference Stacks"
+      "ids": ["expo", "tamagui", "huawei-appgallery", "appwrite"]
     },
     {
       "slug": "ionic-styled-components-f-droid-parse",
       "title": "Ionic + Styled Components + F-Droid + Parse",
+      "series": "Reference Stacks",
+      "group": "Mobile",
       "description": "A coherent mobile technology stack combining Ionic, Styled Components, F-Droid and Parse.",
-      "ids": ["ionic", "styled-components", "f-droid", "parse"],
-      "series": "Reference Stacks"
+      "ids": ["ionic", "styled-components", "f-droid", "parse"]
     },
     {
       "slug": "capacitor-unocss-samsung-galaxy-store-pocketbase",
       "title": "Capacitor + UnoCSS + Samsung Galaxy Store + PocketBase",
+      "series": "Reference Stacks",
+      "group": "Mobile",
       "description": "A coherent mobile technology stack combining Capacitor, UnoCSS, Samsung Galaxy Store and PocketBase.",
-      "ids": ["capacitor", "unocss", "samsung-galaxy-store", "pocketbase"],
-      "series": "Reference Stacks"
+      "ids": ["capacitor", "unocss", "samsung-galaxy-store", "pocketbase"]
     },
     {
       "slug": "swiftui-emotion-apkpure-nhost",
       "title": "SwiftUI + Emotion + APKPure + Nhost",
+      "series": "Reference Stacks",
+      "group": "Mobile",
       "description": "A coherent mobile technology stack combining SwiftUI, Emotion, APKPure and Nhost.",
-      "ids": ["swiftui", "emotion", "apkpure", "nhost"],
-      "series": "Reference Stacks"
+      "ids": ["swiftui", "emotion", "apkpure", "nhost"]
     },
     {
       "slug": "jetpack-compose-restyle-aptoide-kinvey",
       "title": "Jetpack Compose + Restyle + Aptoide + Kinvey",
+      "series": "Reference Stacks",
+      "group": "Mobile",
       "description": "A coherent mobile technology stack combining Jetpack Compose, Restyle, Aptoide and Kinvey.",
-      "ids": ["jetpack-compose", "restyle", "aptoide", "kinvey"],
-      "series": "Reference Stacks"
+      "ids": ["jetpack-compose", "restyle", "aptoide", "kinvey"]
     },
     {
       "slug": "nativescript-gluestack-tizen-store-backendless",
       "title": "NativeScript + Gluestack + Tizen Store + Backendless",
+      "series": "Reference Stacks",
+      "group": "Mobile",
       "description": "A coherent mobile technology stack combining NativeScript, Gluestack, Tizen Store and Backendless.",
-      "ids": ["nativescript", "gluestack", "tizen-store", "backendless"],
-      "series": "Reference Stacks"
+      "ids": ["nativescript", "gluestack", "tizen-store", "backendless"]
     },
     {
       "slug": "xamarin-stylex-getjar-realm",
       "title": "Xamarin + StyleX + GetJar + Realm",
+      "series": "Reference Stacks",
+      "group": "Mobile",
       "description": "A coherent mobile technology stack combining Xamarin, StyleX, GetJar and Realm.",
-      "ids": ["xamarin", "stylex", "getjar", "realm"],
-      "series": "Reference Stacks"
+      "ids": ["xamarin", "stylex", "getjar", "realm"]
     },
     {
       "slug": "electron-cef-electron-builder-github-releases",
       "title": "Electron + CEF + Electron Builder + GitHub Releases",
+      "series": "Reference Stacks",
+      "group": "Desktop",
       "description": "A coherent desktop technology stack combining Electron, CEF, Electron Builder and GitHub Releases.",
-      "ids": ["electron", "cef", "electron-builder", "github-releases"],
-      "series": "Reference Stacks"
+      "ids": ["electron", "cef", "electron-builder", "github-releases"]
     },
     {
       "slug": "tauri-webview-tauri-bundler-mac-app-store",
       "title": "Tauri + WebView + Tauri Bundler + Mac App Store",
+      "series": "Reference Stacks",
+      "group": "Desktop",
       "description": "A coherent desktop technology stack combining Tauri, WebView, Tauri Bundler and Mac App Store.",
-      "ids": ["tauri", "webview", "tauri-bundler", "mac-app-store"],
-      "series": "Reference Stacks"
+      "ids": ["tauri", "webview", "tauri-bundler", "mac-app-store"]
     },
     {
       "slug": "qt-qt-widgets-wix-microsoft-store",
       "title": "Qt + Qt Widgets + WiX + Microsoft Store",
+      "series": "Reference Stacks",
+      "group": "Desktop",
       "description": "A coherent desktop technology stack combining Qt, Qt Widgets, WiX and Microsoft Store.",
-      "ids": ["qt", "qt-widgets", "wix", "microsoft-store"],
-      "series": "Reference Stacks"
+      "ids": ["qt", "qt-widgets", "wix", "microsoft-store"]
     },
     {
       "slug": "net-maui-winui-nsis-chocolatey",
       "title": ".NET MAUI + WinUI + NSIS + Chocolatey",
+      "series": "Reference Stacks",
+      "group": "Desktop",
       "description": "A coherent desktop technology stack combining .NET MAUI, WinUI, NSIS and Chocolatey.",
-      "ids": ["net-maui", "winui", "nsis", "chocolatey"],
-      "series": "Reference Stacks"
+      "ids": ["net-maui", "winui", "nsis", "chocolatey"]
     },
     {
       "slug": "flutter-desktop-gtk-inno-setup-steam",
       "title": "Flutter Desktop + GTK + Inno Setup + Steam",
+      "series": "Reference Stacks",
+      "group": "Desktop",
       "description": "A coherent desktop technology stack combining Flutter Desktop, GTK, Inno Setup and Steam.",
-      "ids": ["flutter-desktop", "gtk", "inno-setup", "steam"],
-      "series": "Reference Stacks"
+      "ids": ["flutter-desktop", "gtk", "inno-setup", "steam"]
     },
     {
       "slug": "compose-multiplatform-sciter-dmg-canvas-itchio",
       "title": "Compose Multiplatform + Sciter + DMG Canvas + itch.io",
+      "series": "Reference Stacks",
+      "group": "Desktop",
       "description": "A coherent desktop technology stack combining Compose Multiplatform, Sciter, DMG Canvas and itch.io.",
-      "ids": ["compose-multiplatform", "sciter", "dmg-canvas", "itchio"],
-      "series": "Reference Stacks"
+      "ids": ["compose-multiplatform", "sciter", "dmg-canvas", "itchio"]
     },
     {
       "slug": "javafx-fltk-flatpak-flathub",
       "title": "JavaFX + FLTK + Flatpak + Flathub",
+      "series": "Reference Stacks",
+      "group": "Desktop",
       "description": "A coherent desktop technology stack combining JavaFX, FLTK, Flatpak and Flathub.",
-      "ids": ["javafx", "fltk", "flatpak", "flathub"],
-      "series": "Reference Stacks"
+      "ids": ["javafx", "fltk", "flatpak", "flathub"]
     },
     {
       "slug": "swiftui-macos-dear-imgui-appimage-snap-store",
       "title": "SwiftUI macOS + Dear ImGui + AppImage + Snap Store",
+      "series": "Reference Stacks",
+      "group": "Desktop",
       "description": "A coherent desktop technology stack combining SwiftUI macOS, Dear ImGui, AppImage and Snap Store.",
-      "ids": ["swiftui-macos", "dear-imgui", "appimage", "snap-store"],
-      "series": "Reference Stacks"
+      "ids": ["swiftui-macos", "dear-imgui", "appimage", "snap-store"]
     },
     {
       "slug": "uno-platform-nuklear-snap-scoop",
       "title": "Uno Platform + Nuklear + Snap + Scoop",
+      "series": "Reference Stacks",
+      "group": "Desktop",
       "description": "A coherent desktop technology stack combining Uno Platform, Nuklear, Snap and Scoop.",
-      "ids": ["uno-platform", "nuklear", "snap", "scoop"],
-      "series": "Reference Stacks"
+      "ids": ["uno-platform", "nuklear", "snap", "scoop"]
     },
     {
       "slug": "avalonia-wxwidgets-homebrew-winget",
       "title": "Avalonia + wxWidgets + Homebrew + winget",
+      "series": "Reference Stacks",
+      "group": "Desktop",
       "description": "A coherent desktop technology stack combining Avalonia, wxWidgets, Homebrew and winget.",
-      "ids": ["avalonia", "wxwidgets", "homebrew", "winget"],
-      "series": "Reference Stacks"
+      "ids": ["avalonia", "wxwidgets", "homebrew", "winget"]
     },
     {
       "slug": "unity-directx-physx-blender",
       "title": "Unity + DirectX + PhysX + Blender",
+      "series": "Reference Stacks",
+      "group": "Game",
       "description": "A coherent game technology stack combining Unity, DirectX, PhysX and Blender.",
-      "ids": ["unity", "directx", "physx", "blender"],
-      "series": "Reference Stacks"
+      "ids": ["unity", "directx", "physx", "blender"]
     },
     {
       "slug": "unreal-engine-vulkan-havok-aseprite",
       "title": "Unreal Engine + Vulkan + Havok + Aseprite",
+      "series": "Reference Stacks",
+      "group": "Game",
       "description": "A coherent game technology stack combining Unreal Engine, Vulkan, Havok and Aseprite.",
-      "ids": ["unreal-engine", "vulkan", "havok", "aseprite"],
-      "series": "Reference Stacks"
+      "ids": ["unreal-engine", "vulkan", "havok", "aseprite"]
     },
     {
       "slug": "godot-opengl-rapier-tiled",
       "title": "Godot + OpenGL + Rapier + Tiled",
+      "series": "Reference Stacks",
+      "group": "Game",
       "description": "A coherent game technology stack combining Godot, OpenGL, Rapier and Tiled.",
-      "ids": ["godot", "opengl", "rapier", "tiled"],
-      "series": "Reference Stacks"
+      "ids": ["godot", "opengl", "rapier", "tiled"]
     },
     {
       "slug": "gamemaker-webgl-box2d-ldtk",
       "title": "GameMaker + WebGL + Box2D + LDtk",
+      "series": "Reference Stacks",
+      "group": "Game",
       "description": "A coherent game technology stack combining GameMaker, WebGL, Box2D and LDtk.",
-      "ids": ["gamemaker", "webgl", "box2d", "ldtk"],
-      "series": "Reference Stacks"
+      "ids": ["gamemaker", "webgl", "box2d", "ldtk"]
     },
     {
       "slug": "phaser-metal-bullet-spine",
       "title": "Phaser + Metal + Bullet + Spine",
+      "series": "Reference Stacks",
+      "group": "Game",
       "description": "A coherent game technology stack combining Phaser, Metal, Bullet and Spine.",
-      "ids": ["phaser", "metal", "bullet", "spine"],
-      "series": "Reference Stacks"
+      "ids": ["phaser", "metal", "bullet", "spine"]
     },
     {
       "slug": "pixijs-threejs-matterjs-texturepacker",
       "title": "PixiJS + Three.js + Matter.js + TexturePacker",
+      "series": "Reference Stacks",
+      "group": "Game",
       "description": "A coherent game technology stack combining PixiJS, Three.js, Matter.js and TexturePacker.",
-      "ids": ["pixijs", "threejs", "matterjs", "texturepacker"],
-      "series": "Reference Stacks"
+      "ids": ["pixijs", "threejs", "matterjs", "texturepacker"]
     },
     {
       "slug": "construct-babylonjs-ammojs-audacity",
       "title": "Construct + Babylon.js + Ammo.js + Audacity",
+      "series": "Reference Stacks",
+      "group": "Game",
       "description": "A coherent game technology stack combining Construct, Babylon.js, Ammo.js and Audacity.",
-      "ids": ["construct", "babylonjs", "ammojs", "audacity"],
-      "series": "Reference Stacks"
+      "ids": ["construct", "babylonjs", "ammojs", "audacity"]
     },
     {
       "slug": "cocos-creator-webgpu-chipmunk-gimp",
       "title": "Cocos Creator + WebGPU + Chipmunk + GIMP",
+      "series": "Reference Stacks",
+      "group": "Game",
       "description": "A coherent game technology stack combining Cocos Creator, WebGPU, Chipmunk and GIMP.",
-      "ids": ["cocos-creator", "webgpu", "chipmunk", "gimp"],
-      "series": "Reference Stacks"
+      "ids": ["cocos-creator", "webgpu", "chipmunk", "gimp"]
     },
     {
       "slug": "defold-playcanvas-cannonjs-krita",
       "title": "Defold + PlayCanvas + Cannon.js + Krita",
+      "series": "Reference Stacks",
+      "group": "Game",
       "description": "A coherent game technology stack combining Defold, PlayCanvas, Cannon.js and Krita.",
-      "ids": ["defold", "playcanvas", "cannonjs", "krita"],
-      "series": "Reference Stacks"
+      "ids": ["defold", "playcanvas", "cannonjs", "krita"]
     },
     {
       "slug": "bevy-wgpu-jolt-material-maker",
       "title": "Bevy + Wgpu + Jolt + Material Maker",
+      "series": "Reference Stacks",
+      "group": "Game",
       "description": "A coherent game technology stack combining Bevy, Wgpu, Jolt and Material Maker.",
-      "ids": ["bevy", "wgpu", "jolt", "material-maker"],
-      "series": "Reference Stacks"
+      "ids": ["bevy", "wgpu", "jolt", "material-maker"]
     },
     {
       "slug": "go-cobra-bubble-tea",
       "title": "Go + Cobra + Bubble Tea",
+      "series": "Reference Stacks",
+      "group": "CLI",
       "description": "A coherent cli technology stack combining Go, Cobra and Bubble Tea.",
-      "ids": ["go", "cobra", "bubble-tea"],
-      "series": "Reference Stacks"
+      "ids": ["go", "cobra", "bubble-tea"]
     },
     {
       "slug": "rust-clap-ratatui",
       "title": "Rust + Clap + Ratatui",
+      "series": "Reference Stacks",
+      "group": "CLI",
       "description": "A coherent cli technology stack combining Rust, Clap and Ratatui.",
-      "ids": ["rust", "clap", "ratatui"],
-      "series": "Reference Stacks"
+      "ids": ["rust", "clap", "ratatui"]
     },
     {
       "slug": "typescript-commander-nodejs-ink",
       "title": "TypeScript + Commander + Node.js + Ink",
+      "series": "Reference Stacks",
+      "group": "CLI",
       "description": "A coherent cli technology stack combining TypeScript, Commander, Node.js and Ink.",
-      "ids": ["typescript", "commander", "nodejs", "ink"],
-      "series": "Reference Stacks"
+      "ids": ["typescript", "commander", "nodejs", "ink"]
     },
     {
       "slug": "python-click-textual",
       "title": "Python + Click + Textual",
+      "series": "Reference Stacks",
+      "group": "CLI",
       "description": "A coherent cli technology stack combining Python, Click and Textual.",
-      "ids": ["python", "click", "textual"],
-      "series": "Reference Stacks"
+      "ids": ["python", "click", "textual"]
     },
     {
       "slug": "ruby-optparse-tty",
       "title": "Ruby + optparse + TTY",
+      "series": "Reference Stacks",
+      "group": "CLI",
       "description": "A coherent cli technology stack combining Ruby, optparse and TTY.",
-      "ids": ["ruby", "optparse", "tty"],
-      "series": "Reference Stacks"
+      "ids": ["ruby", "optparse", "tty"]
     },
     {
       "slug": "kotlin-clikt-jvm-mordant",
       "title": "Kotlin + Clikt + JVM + Mordant",
+      "series": "Reference Stacks",
+      "group": "CLI",
       "description": "A coherent cli technology stack combining Kotlin, Clikt, JVM and Mordant.",
-      "ids": ["kotlin", "clikt", "jvm", "mordant"],
-      "series": "Reference Stacks"
+      "ids": ["kotlin", "clikt", "jvm", "mordant"]
     },
     {
       "slug": "c-getopt-ncurses",
       "title": "C + getopt + ncurses",
+      "series": "Reference Stacks",
+      "group": "CLI",
       "description": "A coherent cli technology stack combining C, getopt and ncurses.",
-      "ids": ["c", "getopt", "ncurses"],
-      "series": "Reference Stacks"
+      "ids": ["c", "getopt", "ncurses"]
     },
     {
       "slug": "haskell-optparse-applicative-ghc-brick",
       "title": "Haskell + optparse-applicative + GHC + Brick",
+      "series": "Reference Stacks",
+      "group": "CLI",
       "description": "A coherent cli technology stack combining Haskell, optparse-applicative, GHC and Brick.",
-      "ids": ["haskell", "optparse-applicative", "ghc", "brick"],
-      "series": "Reference Stacks"
+      "ids": ["haskell", "optparse-applicative", "ghc", "brick"]
     },
     {
       "slug": "java-picocli-jvm-lanterna",
       "title": "Java + picocli + JVM + Lanterna",
+      "series": "Reference Stacks",
+      "group": "CLI",
       "description": "A coherent cli technology stack combining Java, picocli, JVM and Lanterna.",
-      "ids": ["java", "picocli", "jvm", "lanterna"],
-      "series": "Reference Stacks"
+      "ids": ["java", "picocli", "jvm", "lanterna"]
     },
     {
       "slug": "nim-cligen-illwill",
       "title": "Nim + cligen + illwill",
+      "series": "Reference Stacks",
+      "group": "CLI",
       "description": "A coherent cli technology stack combining Nim, cligen and illwill.",
-      "ids": ["nim", "cligen", "illwill"],
-      "series": "Reference Stacks"
+      "ids": ["nim", "cligen", "illwill"]
     },
     {
       "slug": "python-pytorch-matplotlib-jupyter",
       "title": "Python + PyTorch + Matplotlib + Jupyter",
+      "series": "Reference Stacks",
+      "group": "Data Science",
       "description": "A coherent data science technology stack combining Python, PyTorch, Matplotlib and Jupyter.",
-      "ids": ["python", "pytorch", "matplotlib", "jupyter"],
-      "series": "Reference Stacks"
+      "ids": ["python", "pytorch", "matplotlib", "jupyter"]
     },
     {
       "slug": "r-tensorflow-seaborn-rstudio",
       "title": "R + TensorFlow + Seaborn + RStudio",
+      "series": "Reference Stacks",
+      "group": "Data Science",
       "description": "A coherent data science technology stack combining R, TensorFlow, Seaborn and RStudio.",
-      "ids": ["r", "tensorflow", "seaborn", "rstudio"],
-      "series": "Reference Stacks"
+      "ids": ["r", "tensorflow", "seaborn", "rstudio"]
     },
     {
       "slug": "julia-jax-plotly-jupyterlab",
       "title": "Julia + JAX + Plotly + JupyterLab",
+      "series": "Reference Stacks",
+      "group": "Data Science",
       "description": "A coherent data science technology stack combining Julia, JAX, Plotly and JupyterLab.",
-      "ids": ["julia", "jax", "plotly", "jupyterlab"],
-      "series": "Reference Stacks"
+      "ids": ["julia", "jax", "plotly", "jupyterlab"]
     },
     {
       "slug": "scala-xgboost-bokeh-colab",
       "title": "Scala + XGBoost + Bokeh + Colab",
+      "series": "Reference Stacks",
+      "group": "Data Science",
       "description": "A coherent data science technology stack combining Scala, XGBoost, Bokeh and Colab.",
-      "ids": ["scala", "xgboost", "bokeh", "colab"],
-      "series": "Reference Stacks"
+      "ids": ["scala", "xgboost", "bokeh", "colab"]
     },
     {
       "slug": "sql-langchain-vega-lite-observable",
       "title": "SQL + LangChain + Vega-Lite + Observable",
+      "series": "Reference Stacks",
+      "group": "Data Science",
       "description": "A coherent data science technology stack combining SQL, LangChain, Vega-Lite and Observable.",
-      "ids": ["sql", "langchain", "vega-lite", "observable"],
-      "series": "Reference Stacks"
+      "ids": ["sql", "langchain", "vega-lite", "observable"]
     },
     {
       "slug": "typescript-hugging-face-d3js-deepnote",
       "title": "TypeScript + Hugging Face + D3.js + Deepnote",
+      "series": "Reference Stacks",
+      "group": "Data Science",
       "description": "A coherent data science technology stack combining TypeScript, Hugging Face, D3.js and Deepnote.",
-      "ids": ["typescript", "hugging-face", "d3js", "deepnote"],
-      "series": "Reference Stacks"
+      "ids": ["typescript", "hugging-face", "d3js", "deepnote"]
     },
     {
       "slug": "matlab-scikit-learn-grafana-kaggle",
       "title": "MATLAB + scikit-learn + Grafana + Kaggle",
+      "series": "Reference Stacks",
+      "group": "Data Science",
       "description": "A coherent data science technology stack combining MATLAB, scikit-learn, Grafana and Kaggle.",
-      "ids": ["matlab", "scikit-learn", "grafana", "kaggle"],
-      "series": "Reference Stacks"
+      "ids": ["matlab", "scikit-learn", "grafana", "kaggle"]
     },
     {
       "slug": "go-keras-tableau-vs-code",
       "title": "Go + Keras + Tableau + VS Code",
+      "series": "Reference Stacks",
+      "group": "Data Science",
       "description": "A coherent data science technology stack combining Go, Keras, Tableau and VS Code.",
-      "ids": ["go", "keras", "tableau", "vs-code"],
-      "series": "Reference Stacks"
+      "ids": ["go", "keras", "tableau", "vs-code"]
     },
     {
       "slug": "rust-lightgbm-altair-quarto",
       "title": "Rust + LightGBM + Altair + Quarto",
+      "series": "Reference Stacks",
+      "group": "Data Science",
       "description": "A coherent data science technology stack combining Rust, LightGBM, Altair and Quarto.",
-      "ids": ["rust", "lightgbm", "altair", "quarto"],
-      "series": "Reference Stacks"
+      "ids": ["rust", "lightgbm", "altair", "quarto"]
     },
     {
       "slug": "java-catboost-looker-hex",
       "title": "Java + CatBoost + Looker + Hex",
+      "series": "Reference Stacks",
+      "group": "Data Science",
       "description": "A coherent data science technology stack combining Java, CatBoost, Looker and Hex.",
-      "ids": ["java", "catboost", "looker", "hex"],
-      "series": "Reference Stacks"
+      "ids": ["java", "catboost", "looker", "hex"]
     }
   ]
 }
