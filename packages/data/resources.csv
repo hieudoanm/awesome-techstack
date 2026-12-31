@@ -165,7 +165,9 @@ C,c,Programming language for CLI development,,,CLI,Language,unknown,,https://en.
 Haskell,haskell,Programming language for CLI development,,,CLI,Language,unknown,,https://www.haskell.org,,,,,,,,language,cli
 Java,java,Programming language for CLI development,,,CLI,Language,unknown,,https://www.java.com,,,,,,,,language,cli;data-science
 Nim,nim,Programming language for CLI development,,,CLI,Language,unknown,,https://nim-lang.org,,,,,,,,language;runtime,cli
+Perl,perl,Programming language for CLI development,,,CLI,Language,unknown,,https://www.perl.org,,,,,,,,language;runtime,cli
 Clojure,clojure,Programming language for CLI development,,,CLI,Language,unknown,,https://clojure.org,,,,,,,,language;runtime,cli
+Crystal,crystal,Programming language for CLI development,,,CLI,Language,unknown,,https://crystal-lang.org,,,,,,,,language;runtime,cli
 Erlang,erlang,Programming language for CLI development,,,CLI,Language,unknown,,https://www.erlang.org,,,,,,,,language;runtime,cli
 Elixir,elixir,Programming language for CLI development,,,CLI,Language,unknown,,https://elixir-lang.org,,,,,,,,language;runtime,cli
 Cobra,cobra,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://cobra.dev,,,,,,,,parser,cli
@@ -264,5 +266,6 @@ BigQuery,bigquery,Serverless cloud data warehouse for analytics infrastructure,,
 Apache Spark,apache-spark,Distributed data-processing engine for analytics infrastructure,,,Infrastructure,Data Processing,unknown,,https://spark.apache.org,,,,,,,,data-processing,cloud
 Apache Hadoop,apache-hadoop,Distributed data storage and processing platform for analytics infrastructure,,,Infrastructure,Data Processing,unknown,,https://hadoop.apache.org,,,,,,,,data-processing,cloud
 Apache Samza,apache-samza,Distributed stream-processing framework for analytics infrastructure,,,Infrastructure,Stream Processing,unknown,,https://samza.apache.org,,,,,,,,data-processing,cloud
+Apache Flink,apache-flink,Stream processing framework for application infrastructure,,,Infrastructure,Stream Processing,unknown,,https://flink.apache.org,,,,,,,,data-processing,cloud
 Apache Beam,apache-beam,Unified batch and stream data-processing model for analytics infrastructure,,,Infrastructure,Data Processing,unknown,,https://beam.apache.org,,,,,,,,data-processing,cloud
 Bazel,bazel,Build and test system for software development infrastructure,,,Infrastructure,Build,unknown,,https://bazel.build,,,,,,,,tooling,

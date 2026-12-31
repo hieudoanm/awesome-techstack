@@ -39,7 +39,7 @@
       "slug": "uber",
       "title": "Uber",
       "series": "Company Stacks",
-      "group": "Technology Companies",
+      "group": "Mobility",
       "description": "A representative public snapshot of Uber’s technology stack across edge services, backend languages, storage, streaming and infrastructure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "nodejs",
@@ -66,6 +66,81 @@
         {
           "label": "Uber — real-time data infrastructure paper",
           "url": "https://arxiv.org/pdf/2104.00087"
+        }
+      ]
+    },
+    {
+      "slug": "lyft",
+      "title": "Lyft",
+      "series": "Company Stacks",
+      "group": "Mobility",
+      "description": "A representative public snapshot of Lyft’s technology stack: backend microservices written mostly in Python and Go with Node.js frontend services, a streaming architecture founded on Apache Flink and Apache Beam for real-time machine learning such as surge pricing, Redis-coordinated marketplace services, and an AWS S3 data lake. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "python",
+        "go",
+        "nodejs",
+        "redis",
+        "apache-flink",
+        "apache-beam",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Real-time ML with Beam at Lyft (Apache Beam case study)",
+          "url": "https://beam.apache.org/case-studies/lyft/"
+        },
+        {
+          "label": "Developer experience at Lyft (InfoQ)",
+          "url": "https://www.infoq.com/news/2022/03/lyft-cloud-local-dev/"
+        }
+      ]
+    },
+    {
+      "slug": "grab",
+      "title": "Grab",
+      "series": "Company Stacks",
+      "group": "Mobility",
+      "description": "A representative public snapshot of Grab’s technology stack: a Go paved-road backend ecosystem in a mono-repository, an in-house Go event-sourcing and stream-processing platform over Kafka handling more than 300 billion events a week, and machine-learning model serving on Amazon EKS with Kubernetes CRDs. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["go", "apache-kafka", "kubernetes", "aws"],
+      "sources": [
+        {
+          "label": "Plumbing at Scale: event sourcing and stream processing at Grab",
+          "url": "https://engineering.grab.com/plumbing-at-scale"
+        },
+        {
+          "label": "Evolution of Catwalk: model serving platform at Grab",
+          "url": "https://engineering.grab.com/catwalk-evolution"
+        }
+      ]
+    },
+    {
+      "slug": "gojek",
+      "title": "Gojek",
+      "series": "Company Stacks",
+      "group": "Mobility",
+      "description": "A representative public snapshot of Gojek’s technology stack: hundreds of Go microservices on Google Cloud since 2015, PostgreSQL databases, Kafka messaging, Redis-backed geo-search for driver allocation, BigQuery analytics over billions of daily events, and Terraform-managed GKE infrastructure under Project Olympus. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "go",
+        "postgresql",
+        "apache-kafka",
+        "redis",
+        "terraform",
+        "kubernetes",
+        "google-cloud",
+        "bigquery"
+      ],
+      "sources": [
+        {
+          "label": "How Indonesia’s Go-Jek scales the heights with cloud (Computer Weekly)",
+          "url": "https://www.computerweekly.com/news/252446425/How-Indonesias-Go-Jek-scales-the-heights-with-cloud"
+        },
+        {
+          "label": "Olympus: Terraforming repeatable and extensible infrastructure at GO-JEK",
+          "url": "https://www.gojek.io/blog/olympus-terraforming-repeatable-and-extensible-infrastructure-at-go-jek"
+        },
+        {
+          "label": "Scaling our geo-search service for 10x load",
+          "url": "https://www.gojek.io/blog/scaling-our-geo-search-service-for-10x-load"
         }
       ]
     },
@@ -140,7 +215,7 @@
       "slug": "google",
       "title": "Google",
       "series": "Company Stacks",
-      "group": "Technology Companies",
+      "group": "Search Engines",
       "description": "A representative public snapshot of Google’s technology stack across languages, application frameworks, service infrastructure, machine learning and build systems. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "angular",
@@ -170,6 +245,60 @@
         {
           "label": "Google StartupOS — open-source stack examples",
           "url": "https://github.com/google/startup-os"
+        }
+      ]
+    },
+    {
+      "slug": "duckduckgo",
+      "title": "DuckDuckGo",
+      "series": "Company Stacks",
+      "group": "Search Engines",
+      "description": "A representative public snapshot of DuckDuckGo’s technology stack: a privacy-focused search engine historically built in Perl and JavaScript, served via nginx, FastCGI and memcached with PostgreSQL data storage across its own servers and Amazon EC2, later adding Go and Couchbase components. Public evidence for this collection is comparatively dated. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["perl", "nginx", "memcached", "postgresql", "aws"],
+      "sources": [
+        {
+          "label": "DuckDuckGo architecture (archived company documentation)",
+          "url": "https://web.archive.org/web/20180422235108/https:/duck.co/help/company/architecture"
+        },
+        {
+          "label": "Open Source at DuckDuckGo (FOSDEM 2019 interview)",
+          "url": "https://archive.fosdem.org/2019/interviews/chris-brind/"
+        }
+      ]
+    },
+    {
+      "slug": "mojeek",
+      "title": "Mojeek",
+      "series": "Company Stacks",
+      "group": "Search Engines",
+      "description": "A representative public snapshot of Mojeek’s technology stack: an independent crawler-based search engine whose indexing technology is written almost entirely from scratch in C, with PHP, PostgreSQL and Redis serving the frontend from Mojeek’s own bare-metal servers in a UK green data centre, deliberately avoiding dependence on big-tech clouds. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["c", "php", "postgresql", "redis"],
+      "sources": [
+        {
+          "label": "Mojeek technology stack FAQ",
+          "url": "https://blog.mojeek.com/2020/12/frequently-asked-questions-about-mojeek-search-engines-technology-stack.html"
+        },
+        {
+          "label": "Team, Technology and History (Mojeek)",
+          "url": "https://www.mojeek.com/about/technology.html"
+        },
+        {
+          "label": "Mojeek: search results independent of Google, Microsoft, and Yandex (Vivaldi interview)",
+          "url": "https://vivaldi.com/blog/mojeek-search-results-independent-of-google-microsoft-yandex/"
+        }
+      ]
+    },
+    {
+      "slug": "kagi",
+      "title": "Kagi",
+      "series": "Company Stacks",
+      "group": "Search Engines",
+      "description": "A representative public snapshot of Kagi’s technology stack: a paid privacy-first search engine whose backend is written in the Crystal programming language against a largely custom framework, querying PostgreSQL with raw SQL and rendering server-side through a Crystal port of Jinja templates with as little JavaScript as possible. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["crystal", "postgresql"],
+      "sources": [
+        {
+          "label": "Taking on Google search: Perplexity and Kagi (The Pragmatic Engineer)",
+          "url": "https://newsletter.pragmaticengineer.com/p/perplexity-and-kagi"
         }
       ]
     },
@@ -460,7 +589,7 @@
       "slug": "github",
       "title": "GitHub",
       "series": "Company Stacks",
-      "group": "Technology Companies",
+      "group": "Version Control",
       "description": "A representative public snapshot of GitHub’s technology stack across the Rails monolith, React clients, backend services, data stores, search, containers and Azure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "rails",
@@ -487,6 +616,58 @@
         {
           "label": "GitHub — infrastructure engineering archive",
           "url": "https://blog.github.com/engineering/infrastructure/page/2/"
+        }
+      ]
+    },
+    {
+      "slug": "gitlab",
+      "title": "GitLab",
+      "series": "Company Stacks",
+      "group": "Version Control",
+      "description": "A representative public snapshot of GitLab’s technology stack: a large Ruby on Rails monolith now being decomposed into modular services, PostgreSQL as the approved OLTP store with Redis-backed Sidekiq job queues, Go components like Gitaly and Workhorse serving Git traffic behind nginx, deployable on Kubernetes through official Helm charts. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "ruby",
+        "rails",
+        "go",
+        "postgresql",
+        "redis",
+        "nginx",
+        "kubernetes"
+      ],
+      "sources": [
+        {
+          "label": "GitLab architecture overview (GitLab Docs)",
+          "url": "https://docs.gitlab.com/development/architecture/"
+        },
+        {
+          "label": "Database guidelines (GitLab Handbook)",
+          "url": "https://handbook.gitlab.com/handbook/engineering/architecture/guidelines/database/"
+        },
+        {
+          "label": "Technology roadmap (GitLab Handbook)",
+          "url": "https://handbook.gitlab.com/handbook/engineering/architecture/roadmap/"
+        }
+      ]
+    },
+    {
+      "slug": "bitbucket",
+      "title": "Bitbucket",
+      "series": "Company Stacks",
+      "group": "Version Control",
+      "description": "A representative public snapshot of Bitbucket’s technology stack: Atlassian’s Git hosting service centred on a large Django Python monolith serving the website and REST API, backed by PostgreSQL with read-replica scaling, running containerised on AWS through Atlassian’s Micros PaaS and Kubernetes after a full data-centre-to-cloud migration. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["python", "django", "postgresql", "kubernetes", "aws"],
+      "sources": [
+        {
+          "label": "Scaling Bitbucket’s database (Inside Atlassian)",
+          "url": "https://www.atlassian.com/blog/how-we-build/scaling-bitbuckets-database"
+        },
+        {
+          "label": "Migrating complex CI/CD workflows in Bitbucket Cloud",
+          "url": "https://www.atlassian.com/blog/how-we-build/how-we-migrated-complex-ci-cd-workflows-to-bitbucket-pipelines"
+        },
+        {
+          "label": "Atlassian cloud architecture and operational practices",
+          "url": "https://www.atlassian.com/trust/reliability/cloud-architecture-and-operational-practices"
         }
       ]
     },
