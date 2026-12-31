@@ -237,7 +237,7 @@
       "slug": "stripe",
       "title": "Stripe",
       "series": "Company Stacks",
-      "group": "Technology Companies",
+      "group": "Payments",
       "description": "A representative public snapshot of Stripe’s technology stack across application languages, dashboard clients, document storage, caching, streaming, containers and cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "ruby",
@@ -269,10 +269,94 @@
       ]
     },
     {
+      "slug": "adyen",
+      "title": "Adyen",
+      "series": "Company Stacks",
+      "group": "Payments",
+      "description": "A representative public snapshot of Adyen’s technology stack: a single payments platform in one monorepo written almost exclusively in Java, backed by PostgreSQL at every layer — including hundreds-of-terabytes transactional clusters and a custom graph database built on PostgreSQL and MyBatis. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["java", "postgresql"],
+      "sources": [
+        {
+          "label": "Adyen — open source or built in-house",
+          "url": "https://www.adyen.com/knowledge-hub/the-adyen-way-of-engineering-oss-or-built-in-house"
+        },
+        {
+          "label": "Adyen — design to duty: architecture decisions",
+          "url": "https://www.adyen.com/knowledge-hub/design-to-duty-adyen-architecture"
+        },
+        {
+          "label": "Adyen — updating a 50 terabyte PostgreSQL database",
+          "url": "https://www.adyen.com/knowledge-hub/updating-a-50-terabyte-postgresql-database"
+        }
+      ]
+    },
+    {
+      "slug": "block",
+      "title": "Block",
+      "series": "Company Stacks",
+      "group": "Payments",
+      "description": "A representative public snapshot of Block’s technology stack: Kotlin-first backend services alongside Java, Ruby and Go microservices communicating over Protocol Buffers and an Envoy service mesh, React, Vue and Ember web applications, and AWS-powered CI at scale. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "kotlin",
+        "java",
+        "ruby",
+        "go",
+        "react",
+        "vue",
+        "envoy",
+        "protocol-buffers",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Block — the road to an Envoy service mesh",
+          "url": "https://developer.squareup.com/blog/the-road-to-an-envoy-service-mesh/"
+        },
+        {
+          "label": "Block — evolution of developer productivity",
+          "url": "https://developer.squareup.com/blog/evolution-of-developer-productivity-at-square-part-one/"
+        },
+        {
+          "label": "Block — joining the Kotlin Foundation",
+          "url": "https://block.xyz/inside/block-joins-the-kotlin-foundation"
+        },
+        {
+          "label": "Block — from polyrepo fragmentation to monorepo leverage",
+          "url": "https://engineering.block.xyz/blog/from-polyrepo-fragmentation-to-monorepo-leverage"
+        }
+      ]
+    },
+    {
+      "slug": "wise",
+      "title": "Wise",
+      "series": "Company Stacks",
+      "group": "Payments",
+      "description": "A representative public snapshot of Wise’s technology stack: over a thousand Java and Kotlin Spring Boot microservices with Kafka asynchronous messaging, PostgreSQL and MongoDB databases on Amazon RDS and EC2, standardised through an in-house microservice chassis. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "kotlin",
+        "spring-boot",
+        "apache-kafka",
+        "postgresql",
+        "mongodb",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Wise — tech stack 2022 edition",
+          "url": "https://medium.com/wise-engineering/wise-tech-stack-2022-edition-a6ac089a382f"
+        },
+        {
+          "label": "Wise — tech stack 2025 update",
+          "url": "https://medium.com/wise-engineering/wise-tech-stack-2025-update-d0e63fe718c7"
+        }
+      ]
+    },
+    {
       "slug": "shopify",
       "title": "Shopify",
       "series": "Company Stacks",
-      "group": "Technology Companies",
+      "group": "E-commerce",
       "description": "A representative public snapshot of Shopify’s technology stack across Rails applications, React clients, data stores, streaming, containers and Google Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "rails",
@@ -300,6 +384,75 @@
         {
           "label": "InfoQ — Shopify architecture for flash sales",
           "url": "https://www.infoq.com/presentations/shopify-architecture-flash-sale/"
+        }
+      ]
+    },
+    {
+      "slug": "etsy",
+      "title": "Etsy",
+      "series": "Company Stacks",
+      "group": "E-commerce",
+      "description": "A representative public snapshot of Etsy’s technology stack: a large PHP web application and API with TypeScript client code, MySQL storage sharded with Vitess, and infrastructure on Google Cloud with Kubernetes powering cloud-native search. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "php",
+        "typescript",
+        "mysql",
+        "vitess",
+        "kubernetes",
+        "google-cloud"
+      ],
+      "sources": [
+        {
+          "label": "Etsy — Code as Craft engineering blog",
+          "url": "https://www.etsy.com/codeascraft"
+        },
+        {
+          "label": "Etsy — journey to TypeScript on a PHP API",
+          "url": "https://www.etsy.com/codeascraft/etsys-journey-to-typescript"
+        },
+        {
+          "label": "Thoughtworks — scaling up at Etsy (LAMP, GKE)",
+          "url": "https://www.thoughtworks.com/en-us/insights/podcasts/technology-podcasts/scaling-up-at-Etsy"
+        }
+      ]
+    },
+    {
+      "slug": "mercado-libre",
+      "title": "Mercado Libre",
+      "series": "Company Stacks",
+      "group": "E-commerce",
+      "description": "A representative public snapshot of Mercado Libre’s technology stack: high-throughput Go APIs serving millions of requests per minute on Docker containers, orchestrated on Kubernetes through Fury, its in-house multi-cloud developer platform spanning AWS and Google Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["go", "docker", "kubernetes", "aws", "google-cloud"],
+      "sources": [
+        {
+          "label": "Go — MercadoLibre grows with Go",
+          "url": "https://go.dev/solutions/mercadolibre"
+        },
+        {
+          "label": "Mercado Libre — Kubernetes at the core of Fury",
+          "url": "https://medium.com/mercadolibre-tech/how-kubernetes-became-the-right-fit-for-mercado-libres-internal-developer-platform-fb02df289def"
+        },
+        {
+          "label": "Mercado Libre — the technological evolution of Fury",
+          "url": "https://medium.com/mercadolibre-tech/the-technological-evolution-at-mercado-libre-fb269776a4e8"
+        }
+      ]
+    },
+    {
+      "slug": "zalando",
+      "title": "Zalando",
+      "series": "Company Stacks",
+      "group": "E-commerce",
+      "description": "A representative public snapshot of Zalando’s technology stack: JVM backend services in Java, Scala and fast-adopted Kotlin with API-first OpenAPI design, deployed on Kubernetes with a company-wide tech radar guiding technology selection. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["java", "kotlin", "scala", "kubernetes"],
+      "sources": [
+        {
+          "label": "Zalando — Kotlin for backend services",
+          "url": "https://engineering.zalando.com/posts/2021/07/kotlin-for-backend-services.html"
+        },
+        {
+          "label": "Zalando — engineering blog",
+          "url": "https://engineering.zalando.com/"
         }
       ]
     },
@@ -373,7 +526,7 @@
       "slug": "slack",
       "title": "Slack",
       "series": "Company Stacks",
-      "group": "Technology Companies",
+      "group": "Workplace Collaboration",
       "description": "A representative public snapshot of Slack’s technology stack across desktop clients, web application runtimes, real-time services, data storage and service networking. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "react",
@@ -401,6 +554,62 @@
         {
           "label": "Slack Engineering — scaling datastores with Vitess",
           "url": "https://slack.engineering/scaling-datastores-at-slack-with-vitess/"
+        }
+      ]
+    },
+    {
+      "slug": "discord",
+      "title": "Discord",
+      "series": "Company Stacks",
+      "group": "Workplace Collaboration",
+      "description": "A representative public snapshot of Discord’s technology stack: Elixir real-time services scaled to millions of concurrent users with Rust-native acceleration, a Python API monolith, React and React Native clients, and message storage migrated from Cassandra to ScyllaDB. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "elixir",
+        "python",
+        "rust",
+        "react",
+        "react-native",
+        "apache-cassandra",
+        "scylladb"
+      ],
+      "sources": [
+        {
+          "label": "Discord — scaling Elixir to 5,000,000 concurrent users",
+          "url": "https://discord.com/blog/how-discord-scaled-elixir-to-5-000-000-concurrent-users"
+        },
+        {
+          "label": "Discord — using Rust to scale Elixir",
+          "url": "https://discord.com/blog/using-rust-to-scale-elixir-for-11-million-concurrent-users"
+        },
+        {
+          "label": "Discord — how Discord stores trillions of messages",
+          "url": "https://discord.com/blog/how-discord-stores-trillions-of-messages/"
+        },
+        {
+          "label": "Elixir — real-time communication at scale at Discord",
+          "url": "https://elixir-lang.org/blog/2020/10/08/real-time-communication-at-scale-with-elixir-at-discord/"
+        }
+      ]
+    },
+    {
+      "slug": "notion",
+      "title": "Notion",
+      "series": "Company Stacks",
+      "group": "Workplace Collaboration",
+      "description": "A representative public snapshot of Notion’s technology stack: application-level sharded PostgreSQL on Amazon RDS grown from one instance to 96 physical shards, with SQLite client-side caching in the browser via WebAssembly and in native apps for offline-capable performance. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["postgresql", "sqlite", "aws"],
+      "sources": [
+        {
+          "label": "Notion — lessons learned from sharding Postgres",
+          "url": "https://www.notion.com/blog/sharding-postgres-at-notion"
+        },
+        {
+          "label": "Notion — the great re-shard with zero downtime",
+          "url": "https://www.notion.com/blog/the-great-re-shard"
+        },
+        {
+          "label": "Notion — speeding up the browser with WASM SQLite",
+          "url": "https://www.notion.com/blog/how-we-sped-up-notion-in-the-browser-with-wasm-sqlite"
         }
       ]
     },

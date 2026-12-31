@@ -167,6 +167,7 @@ Java,java,Programming language for CLI development,,,CLI,Language,unknown,,https
 Nim,nim,Programming language for CLI development,,,CLI,Language,unknown,,https://nim-lang.org,,,,,,,,language;runtime,cli
 Clojure,clojure,Programming language for CLI development,,,CLI,Language,unknown,,https://clojure.org,,,,,,,,language;runtime,cli
 Erlang,erlang,Programming language for CLI development,,,CLI,Language,unknown,,https://www.erlang.org,,,,,,,,language;runtime,cli
+Elixir,elixir,Programming language for CLI development,,,CLI,Language,unknown,,https://elixir-lang.org,,,,,,,,language;runtime,cli
 Cobra,cobra,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://cobra.dev,,,,,,,,parser,cli
 Clap,clap,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://docs.rs/clap,,,,,,,,parser,cli
 Commander,commander,Command-line argument parser for CLI development,,,CLI,Parser,unknown,,https://github.com/tj/commander.js,,,,,,,,parser,cli
@@ -253,6 +254,7 @@ Memcached,memcached,Distributed memory caching system for application infrastruc
 Prometheus,prometheus,Monitoring and alerting system for application infrastructure,,,Infrastructure,Observability,unknown,,https://prometheus.io,,,,,,,,observability,cloud
 RocksDB,rocksdb,Embeddable key-value storage engine for application infrastructure,,,Infrastructure,Database,unknown,,https://rocksdb.org,,,,,,,,database,cloud
 Vitess,vitess,Database clustering system for horizontal MySQL scaling,,,Infrastructure,Database,unknown,,https://vitess.io,,,,,,,,database,cloud
+ScyllaDB,scylladb,Cassandra-compatible distributed database for application infrastructure,,,Infrastructure,Database,unknown,,https://www.scylladb.com,,,,,,,,database,cloud
 Amazon DynamoDB,amazon-dynamodb,Managed key-value and document database for application infrastructure,,,Infrastructure,Database,unknown,,https://aws.amazon.com/dynamodb,,,,,,,,database,cloud
 Amazon Aurora,amazon-aurora,Managed relational database service for application infrastructure,,,Infrastructure,Database,unknown,,https://aws.amazon.com/rds/aurora,,,,,,,,database,cloud
 Datomic,datomic,Immutable transactional database for application infrastructure,,,Infrastructure,Database,unknown,,https://www.datomic.com,,,,,,,,database,cloud
