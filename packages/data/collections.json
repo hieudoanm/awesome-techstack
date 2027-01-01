@@ -2197,6 +2197,100 @@
       ]
     },
     {
+      "slug": "chess-com",
+      "title": "Chess.com",
+      "series": "Company Stacks",
+      "group": "Game Companies",
+      "description": "A representative public snapshot of Chess.com’s technology stack: a platform evolved beyond its PHP and MySQL monolith into Java and TypeScript services with Kafka messaging, Elasticsearch and Redis, operating MySQL, ScyllaDB and Elasticsearch data stores on Google Cloud — including Cloud SQL for MySQL — with Kubernetes-orchestrated, globally distributed low-latency gameplay nodes and cloud-spilling Stockfish analysis across thousands of cores. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "php",
+        "java",
+        "typescript",
+        "mysql",
+        "redis",
+        "elasticsearch",
+        "apache-kafka",
+        "scylladb",
+        "kubernetes",
+        "google-cloud"
+      ],
+      "sources": [
+        {
+          "label": "Chess.com relies on Google Cloud as users and traffic surge",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/chess-com-relies-on-google-cloud-as-users-and-traffic-surges"
+        },
+        {
+          "label": "Chess.com upgrades to Cloud SQL Enterprise Plus (Google Cloud)",
+          "url": "https://cloud.google.com/blog/products/databases/online-chess-platform-upgrades-to-cloud-sql-enterprise-plus"
+        },
+        {
+          "label": "Josh Levine (Chess.com CTO) on scaling through traffic surges (Code Story podcast)",
+          "url": "https://www.codestory.co/episodes/s10-e13-the-scale-to-30-billion-era-re-architecting-postgres-and-managing-viral-traffic-surges-for-the-worlds-largest-gaming-community-with-josh-levine-cto-of-chesscom/"
+        }
+      ]
+    },
+    {
+      "slug": "lichess",
+      "title": "lichess.org",
+      "series": "Company Stacks",
+      "group": "Game Companies",
+      "description": "A representative public snapshot of lichess.org’s technology stack: the free, open-source chess server written in Scala 3 on a fork of the Play framework with asynchronous Pekko streams, storing more than twelve billion games in MongoDB indexed by Elasticsearch, a TypeScript and snabbdom frontend, Redis-linked WebSocket servers, a growing constellation of Rust satellite services, and distributed Stockfish analysis across a donated fishnet cluster — all proxied by nginx. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "scala",
+        "typescript",
+        "rust",
+        "cpp",
+        "mongodb",
+        "elasticsearch",
+        "redis",
+        "nginx"
+      ],
+      "sources": [
+        {
+          "label": "lichess-org/lila (GitHub repository README)",
+          "url": "https://github.com/lichess-org/lila/"
+        },
+        {
+          "label": "Lichess source code and architecture (lichess.org/source)",
+          "url": "https://lichess.org/source"
+        },
+        {
+          "label": "Lichess end of year update 2022 (Lichess blog)",
+          "url": "https://lichess.org/@/lichess/blog/lichess-end-of-year-update-2022/Y7C2yxAA"
+        }
+      ]
+    },
+    {
+      "slug": "supabase",
+      "title": "Supabase",
+      "series": "Company Stacks",
+      "group": "Developer Platforms",
+      "description": "A representative public snapshot of Supabase’s technology stack: an open-source Firebase alternative composed entirely of existing open-source tools around an unabstracted PostgreSQL core — PostgREST in Haskell generating APIs straight from the database, the Go-based Auth service forked from Netlify’s GoTrue, a globally distributed Elixir and Phoenix Realtime cluster for WebSockets, Kong and Envoy gateway routing, and a TypeScript Studio dashboard. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "postgresql",
+        "typescript",
+        "go",
+        "elixir",
+        "haskell",
+        "kong",
+        "envoy"
+      ],
+      "sources": [
+        {
+          "label": "Architecture (Supabase Docs)",
+          "url": "https://supabase.com/docs/guides/getting-started/architecture"
+        },
+        {
+          "label": "Realtime architecture (Supabase Docs)",
+          "url": "https://supabase.com/docs/guides/realtime/architecture"
+        },
+        {
+          "label": "Auth architecture (Supabase Docs)",
+          "url": "https://supabase.com/docs/guides/auth/architecture"
+        }
+      ]
+    },
+    {
       "slug": "react-tailwind-css-expressjs-postgresql",
       "title": "React + Tailwind CSS + Express.js + PostgreSQL",
       "series": "Reference Stacks",

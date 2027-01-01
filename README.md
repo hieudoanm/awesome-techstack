@@ -1,6 +1,6 @@
 # Awesome Techstack [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![resources](https://img.shields.io/badge/resources-274-2dd4bf) ![categories](https://img.shields.io/badge/categories-7-7c6cf0) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-techstack)](https://github.com/hieudoanm/awesome-techstack/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-techstack?style=flat)](https://github.com/hieudoanm/awesome-techstack)
+![resources](https://img.shields.io/badge/resources-275-2dd4bf) ![categories](https://img.shields.io/badge/categories-7-7c6cf0) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-techstack)](https://github.com/hieudoanm/awesome-techstack/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-techstack?style=flat)](https://github.com/hieudoanm/awesome-techstack)
 
 ![Awesome Techstack — a structured technology stack directory](assets/branding/svg/og.svg)
 
@@ -29,13 +29,13 @@ Discover frameworks, languages, runtimes, databases, application platforms and d
 
 Awesome Techstack is a curated, community-maintained directory of technology stack resources: frameworks, languages, runtimes, databases, cloud and application platforms, backend services, developer tools, game engines, CLI tools and data-science environments. It is built for developers comparing technologies, assembling coherent project stacks and studying how large technology companies build production systems.
 
-The catalogue is maintained as structured data — one row per resource in `packages/data/resources.csv` — and rendered both here and on the searchable website. Entries carry technology-role and application-platform tags where available. [Collections](https://hieudoanm.github.io/awesome-techstack/collections) are grouped into series: **Company Stacks** (75 publicly documented representative stacks from popular technology companies, with source links) and **Reference Stacks** (coherent technology combinations derived from the original VibeSlotCode dataset). The same canonical data powers CSV, JSON and SQLite exports, making the project reusable as a dataset rather than only readable as a list.
+The catalogue is maintained as structured data — one row per resource in `packages/data/resources.csv` — and rendered both here and on the searchable website. Entries carry technology-role and application-platform tags where available. [Collections](https://hieudoanm.github.io/awesome-techstack/collections) are grouped into series: **Company Stacks** (78 publicly documented representative stacks from popular technology companies, with source links) and **Reference Stacks** (coherent technology combinations derived from the original VibeSlotCode dataset). The same canonical data powers CSV, JSON and SQLite exports, making the project reusable as a dataset rather than only readable as a list.
 
 ## At a glance
 
 |                   |                  |                 |                |
 | ----------------- | ---------------- | --------------- | -------------- |
-| **274** resources | **7** categories | **7** platforms | **135** stacks |
+| **275** resources | **7** categories | **7** platforms | **138** stacks |
 
 ## Explore categories
 
@@ -45,7 +45,7 @@ The catalogue is maintained as structured data — one row per resource in `pack
 | Data Science   |        35 |
 | Desktop        |        40 |
 | Game           |        40 |
-| Infrastructure |        34 |
+| Infrastructure |        35 |
 | Mobile         |        38 |
 | Web            |        47 |
 
@@ -293,6 +293,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 
 - [NGINX](https://nginx.org) - Web server and reverse proxy for application infrastructure. · (platform:web · role:networking).
 - [Envoy](https://www.envoyproxy.io) - Edge and service proxy for application infrastructure. · (platform:cloud · role:networking).
+- [Kong](https://konghq.com) - API gateway for application infrastructure. · (platform:cloud · role:networking).
 
 ### Messaging
 

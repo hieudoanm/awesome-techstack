@@ -249,6 +249,7 @@ Nomad,nomad,Workload orchestrator for application infrastructure,,,Infrastructur
 Terraform,terraform,Infrastructure-as-code tool for application infrastructure,,,Infrastructure,Infrastructure as Code,unknown,,https://www.terraform.io,,,,,,,,infrastructure,cloud
 NGINX,nginx,Web server and reverse proxy for application infrastructure,,,Infrastructure,Networking,unknown,,https://nginx.org,,,,,,,,networking,web
 Envoy,envoy,Edge and service proxy for application infrastructure,,,Infrastructure,Networking,unknown,,https://www.envoyproxy.io,,,,,,,,networking,cloud
+Kong,kong,API gateway for application infrastructure,,,Infrastructure,Networking,unknown,,https://konghq.com,,,,,,,,networking,cloud
 Apache Kafka,apache-kafka,Distributed event-streaming platform for application infrastructure,,,Infrastructure,Messaging,unknown,,https://kafka.apache.org,,,,,,,,messaging,cloud
 Amazon SQS,amazon-sqs,Managed message queue service for application infrastructure,,,Infrastructure,Messaging,unknown,,https://aws.amazon.com/sqs,,,,,,,,messaging,cloud
 RabbitMQ,rabbitmq,Message broker for application infrastructure,,,Infrastructure,Messaging,unknown,,https://www.rabbitmq.com,,,,,,,,messaging,cloud
