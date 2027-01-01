@@ -29,6 +29,7 @@
   "dependencies": {
     "@awesome-techstack/data": "workspace:*",
     "daisyui": "5.8.3",
+    "marked": "^15.0.12",
     "motion": "15.0.3",
     "next": "16.5.3",
     "react": "19.3.1",
