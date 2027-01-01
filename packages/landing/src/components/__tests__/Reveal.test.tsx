@@ -1,18 +1,15 @@
 import { renderToStaticMarkup } from 'react-dom/server';
-import { createElement } from 'react';
 import { describe, expect, it } from 'vitest';
 import Reveal from '../Reveal';
 
 describe('Reveal', () => {
-  it('renders immediate variant', () => {
-    const html = renderToStaticMarkup(
-      createElement(Reveal, { immediate: true }, 'content')
-    );
+  it('renders animate variant', () => {
+    const html = renderToStaticMarkup(<Reveal mode="animate">content</Reveal>);
     expect(html).toContain('content');
   });
 
   it('renders scroll-triggered variant', () => {
-    const html = renderToStaticMarkup(createElement(Reveal, {}, 'content'));
+    const html = renderToStaticMarkup(<Reveal>content</Reveal>);
     expect(html).toContain('content');
   });
 });

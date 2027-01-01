@@ -1,6 +1,7 @@
 import { renderToStaticMarkup } from 'react-dom/server';
 import { createElement } from 'react';
 import { describe, expect, it } from 'vitest';
+import type { Resource } from '@awesome-techstack/data/resources';
 import ResourceCard from '../ResourceCard';
 
 const base = {
@@ -24,12 +25,12 @@ const base = {
   license: 'MIT',
   modality: 'parser;tui',
   platform: 'cli;web',
-} as never;
+};
 
 describe('ResourceCard', () => {
   it('renders full metadata variant', () => {
     const html = renderToStaticMarkup(
-      createElement(ResourceCard, { resource: base })
+      createElement(ResourceCard, { resource: base as Resource })
     );
     expect(html).toContain('X Tool');
     expect(html).toContain('access:free');
@@ -44,11 +45,11 @@ describe('ResourceCard', () => {
       access: '',
       license: '',
       githubUrl: '',
-    } as never;
+    };
     delete (minimal as Record<string, unknown>).modality;
     delete (minimal as Record<string, unknown>).platform;
     const html = renderToStaticMarkup(
-      createElement(ResourceCard, { resource: minimal })
+      createElement(ResourceCard, { resource: minimal as unknown as Resource })
     );
     expect(html).toContain('X Tool');
     expect(html).not.toContain('access:');
