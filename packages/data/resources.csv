@@ -1,5 +1,6 @@
 name,id,description,city,country,category,subcategory,status,last_verified,url,github_url,linkedin_url,instagram_url,twitter_url,youtube_url,access,license,modality,platform
 React,react,Framework for web development,,,Web,Framework,unknown,,https://react.dev,,,,,,,,framework,web
+Next.js,nextjs,Framework for web development,,,Web,Framework,unknown,,https://nextjs.org,,,,,,,,framework,web
 Vue,vue,Framework for web development,,,Web,Framework,unknown,,https://vuejs.org,,,,,,,,framework,web
 Angular,angular,Framework for web development,,,Web,Framework,unknown,,https://angular.dev,,,,,,,,framework,web
 Svelte,svelte,Framework for web development,,,Web,Framework,unknown,,https://svelte.dev,,,,,,,,framework,web
@@ -242,6 +243,7 @@ Dart,dart,Programming language for mobile development,,,Mobile,Language,unknown,
 Amazon Web Services,aws,Cloud computing platform for application infrastructure,,,Infrastructure,Cloud,unknown,,https://aws.amazon.com,,,,,,,,cloud,cloud
 Google Cloud,google-cloud,Cloud computing platform for application infrastructure,,,Infrastructure,Cloud,unknown,,https://cloud.google.com,,,,,,,,cloud,cloud
 Microsoft Azure,microsoft-azure,Cloud computing platform for application infrastructure,,,Infrastructure,Cloud,unknown,,https://azure.microsoft.com,,,,,,,,cloud,cloud
+CUDA,cuda,Parallel computing platform for application infrastructure,,,Infrastructure,Compute,unknown,,https://developer.nvidia.com/cuda-zone,,,,,,,,compute,cloud
 AWS Lambda,aws-lambda,Serverless compute service for application infrastructure,,,Infrastructure,Compute,unknown,,https://aws.amazon.com/lambda,,,,,,,,compute,cloud
 Docker,docker,Container platform for application infrastructure,,,Infrastructure,Container,unknown,,https://www.docker.com,,,,,,,,infrastructure,cloud
 Kubernetes,kubernetes,Container orchestration platform for application infrastructure,,,Infrastructure,Orchestration,unknown,,https://kubernetes.io,,,,,,,,infrastructure,cloud

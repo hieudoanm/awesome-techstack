@@ -1,6 +1,6 @@
 # Awesome Techstack [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![resources](https://img.shields.io/badge/resources-275-2dd4bf) ![categories](https://img.shields.io/badge/categories-7-7c6cf0) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-techstack)](https://github.com/hieudoanm/awesome-techstack/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-techstack?style=flat)](https://github.com/hieudoanm/awesome-techstack)
+![resources](https://img.shields.io/badge/resources-277-2dd4bf) ![categories](https://img.shields.io/badge/categories-7-7c6cf0) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-techstack)](https://github.com/hieudoanm/awesome-techstack/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-techstack?style=flat)](https://github.com/hieudoanm/awesome-techstack)
 
 ![Awesome Techstack — a structured technology stack directory](assets/branding/svg/og.svg)
 
@@ -29,13 +29,13 @@ Discover frameworks, languages, runtimes, databases, application platforms and d
 
 Awesome Techstack is a curated, community-maintained directory of technology stack resources: frameworks, languages, runtimes, databases, cloud and application platforms, backend services, developer tools, game engines, CLI tools and data-science environments. It is built for developers comparing technologies, assembling coherent project stacks and studying how large technology companies build production systems.
 
-The catalogue is maintained as structured data — one row per resource in `packages/data/resources.csv` — and rendered both here and on the searchable website. Entries carry technology-role and application-platform tags where available. [Collections](https://hieudoanm.github.io/awesome-techstack/collections) are grouped into series: **Company Stacks** (81 publicly documented representative stacks from popular technology companies, with source links) and **Reference Stacks** (coherent technology combinations derived from the original VibeSlotCode dataset). The same canonical data powers CSV, JSON and SQLite exports, making the project reusable as a dataset rather than only readable as a list.
+The catalogue is maintained as structured data — one row per resource in `packages/data/resources.csv` — and rendered both here and on the searchable website. Entries carry technology-role and application-platform tags where available. [Collections](https://hieudoanm.github.io/awesome-techstack/collections) are grouped into series: **Company Stacks** (87 publicly documented representative stacks from popular technology companies, with source links) and **Reference Stacks** (coherent technology combinations derived from the original VibeSlotCode dataset). The same canonical data powers CSV, JSON and SQLite exports, making the project reusable as a dataset rather than only readable as a list.
 
 ## At a glance
 
 |                   |                  |                 |                |
 | ----------------- | ---------------- | --------------- | -------------- |
-| **275** resources | **7** categories | **7** platforms | **141** stacks |
+| **277** resources | **7** categories | **7** platforms | **147** stacks |
 
 ## Explore categories
 
@@ -45,9 +45,9 @@ The catalogue is maintained as structured data — one row per resource in `pack
 | Data Science   |        35 |
 | Desktop        |        40 |
 | Game           |        40 |
-| Infrastructure |        35 |
+| Infrastructure |        36 |
 | Mobile         |        38 |
-| Web            |        47 |
+| Web            |        48 |
 
 ## Resource directory
 
@@ -274,6 +274,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 
 ### Compute
 
+- [CUDA](https://developer.nvidia.com/cuda-zone) - Parallel computing platform for application infrastructure. · (platform:cloud · role:compute).
 - [AWS Lambda](https://aws.amazon.com/lambda) - Serverless compute service for application infrastructure. · (platform:cloud · role:compute).
 
 ### Container
@@ -406,6 +407,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 ### Framework
 
 - [React](https://react.dev) - Framework for web development. · (platform:web · role:framework).
+- [Next.js](https://nextjs.org) - Framework for web development. · (platform:web · role:framework).
 - [Vue](https://vuejs.org) - Framework for web development. · (platform:web · role:framework).
 - [Angular](https://angular.dev) - Framework for web development. · (platform:web · role:framework).
 - [Svelte](https://svelte.dev) - Framework for web development. · (platform:web · role:framework).

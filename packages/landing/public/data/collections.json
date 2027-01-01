@@ -2366,6 +2366,136 @@
       ]
     },
     {
+      "slug": "openai",
+      "title": "OpenAI",
+      "series": "Company Stacks",
+      "group": "AI Companies",
+      "description": "A representative public snapshot of OpenAI’s technology stack: large-model training for systems like GPT-3, CLIP and DALL·E on Kubernetes clusters scaled to 7,500 nodes — a single pod per GPU node with full-bisection-bandwidth networking — running on Microsoft Azure virtual machines and physical hardware, with Python and PyTorch as the dominant research stack. Public evidence concentrates on infrastructure rather than the serving stack. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["python", "pytorch", "kubernetes", "microsoft-azure"],
+      "sources": [
+        {
+          "label": "Scaling Kubernetes to 7,500 nodes (OpenAI)",
+          "url": "https://openai.com/index/scaling-kubernetes-to-7500-nodes/"
+        },
+        {
+          "label": "OpenAI masters scale with Kubernetes on Microsoft Azure",
+          "url": "https://opensource.microsoft.com/blog/2018/01/22/openai-masters-scale-kubernetes-azure/"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic",
+      "title": "Anthropic",
+      "series": "Company Stacks",
+      "group": "AI Companies",
+      "description": "A representative public snapshot of Anthropic’s technology stack: one of the industry’s largest AI compute fleets spanning AWS, Google Cloud, Azure and custom-built datacentres across GPU, Trainium and TPU chips, orchestrated by a custom Kubernetes scheduler that treats interconnect topology as a first-class scheduling domain with gang admission — presented at KubeCon with clusters approaching GKE’s 65,000-node limit. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["python", "kubernetes", "aws", "google-cloud", "microsoft-azure"],
+      "sources": [
+        {
+          "label": "Anthropic’s Kubernetes scheduler for frontier AI: what worked, what broke (KubeCon talk)",
+          "url": "https://www.youtube.com/watch?v=Gw1kY1vp21k"
+        },
+        {
+          "label": "Staff Software Engineer, Node Infra (Anthropic job post)",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5211498008-4"
+        },
+        {
+          "label": "Software Engineer, Systems Infrastructure (Anthropic job post)",
+          "url": "https://job-boards.greenhouse.io/anthropic_referrals/jobs/5108818008"
+        }
+      ]
+    },
+    {
+      "slug": "google-deepmind",
+      "title": "Google DeepMind",
+      "series": "Company Stacks",
+      "group": "AI Companies",
+      "description": "A representative public snapshot of Google DeepMind’s technology stack: Gemini models trained and served on Google’s TPU pods — co-designed hardware and software spanning the XLA compiler, JAX and PyTorch frameworks, MaxText for fault-tolerant pre-training, and Pathways, the distributed runtime built by Google DeepMind that powers Google’s internal large-scale training and inference infrastructure. Public evidence describes the platform rather than application-level services. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["python", "jax", "pytorch", "google-cloud"],
+      "sources": [
+        {
+          "label": "Inside the Ironwood TPU codesigned AI stack (Google Cloud)",
+          "url": "https://cloud.google.com/blog/products/compute/inside-the-ironwood-tpu-codesigned-ai-stack"
+        },
+        {
+          "label": "Introducing Cloud TPU v5p and AI Hypercomputer — Gemini trained and served on TPUs",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-cloud-tpu-v5p-and-ai-hypercomputer"
+        },
+        {
+          "label": "What’s new with AI Hypercomputer — Pathways, developed by Google DeepMind",
+          "url": "https://cloud.google.com/blog/products/compute/whats-new-with-ai-hypercomputer"
+        }
+      ]
+    },
+    {
+      "slug": "xai",
+      "title": "xAI",
+      "series": "Company Stacks",
+      "group": "AI Companies",
+      "description": "A representative public snapshot of xAI’s technology stack: the Grok models trained on Colossus — a Memphis supercomputer built in 122 days around 100,000 liquid-cooled NVIDIA Hopper GPUs in Supermicro racks, later doubled towards 200,000 — using NVIDIA Spectrum-X Ethernet with BlueField-3 SuperNICs for the RDMA fabric rather than InfiniBand. Public evidence covers hardware and networking; the software stack is not publicly documented. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["cuda"],
+      "sources": [
+        {
+          "label": "NVIDIA Spectrum-X Ethernet networking accelerates xAI’s Colossus (NVIDIA Newsroom)",
+          "url": "https://nvidianews.nvidia.com/news/spectrum-x-ethernet-networking-xai-colossus"
+        },
+        {
+          "label": "Inside the 100K GPU xAI Colossus cluster Supermicro helped build (ServeTheHome)",
+          "url": "https://www.servethehome.com/inside-100000-nvidia-gpu-xai-colossus-cluster-supermicro-helped-build-for-elon-musk/"
+        }
+      ]
+    },
+    {
+      "slug": "perplexity",
+      "title": "Perplexity",
+      "series": "Company Stacks",
+      "group": "AI Companies",
+      "description": "A representative public snapshot of Perplexity’s technology stack: a TypeScript, React and Next.js product surface over Python and PyTorch machine-learning infrastructure, with the ROSE in-house inference engine — built in Python on PyTorch with CUDA kernels, migrating performance-sensitive serving to Rust — disaggregated prefill and decode over RDMA networking, and dozens of model architectures served across Kubernetes-managed GPU pods. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "typescript",
+        "react",
+        "nextjs",
+        "python",
+        "pytorch",
+        "rust",
+        "cuda",
+        "kubernetes",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Disaggregated prefill and decode (Perplexity engineering hub)",
+          "url": "https://www.perplexity.ai/hub/blog/disaggregated-prefill-and-decode"
+        },
+        {
+          "label": "GPT-OSS on day 0 — the ROSE inference engine (Perplexity engineering hub)",
+          "url": "https://www.perplexity.ai/hub/blog/gpt-oss-on-day-0"
+        },
+        {
+          "label": "Taking on Google search: Perplexity and Kagi (The Pragmatic Engineer)",
+          "url": "https://newsletter.pragmaticengineer.com/p/perplexity-and-kagi"
+        }
+      ]
+    },
+    {
+      "slug": "moonshot-ai",
+      "title": "Moonshot AI",
+      "series": "Company Stacks",
+      "group": "AI Companies",
+      "description": "A representative public snapshot of Moonshot AI’s technology stack: the Kimi chatbot served by Mooncake — an open-source KVCache-centric disaggregated architecture separating prefill and decoding clusters, exploiting the CPU, DRAM, SSD and RDMA resources of NVIDIA GPU clusters for distributed cache, running across thousands of nodes and processing over one hundred billion tokens daily. The open-source implementation is written primarily in C++ and Python. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["cpp", "python", "cuda"],
+      "sources": [
+        {
+          "label": "Mooncake: a KVCache-centric disaggregated architecture for LLM serving (USENIX FAST '25)",
+          "url": "https://www.usenix.org/conference/fast25/presentation/qin"
+        },
+        {
+          "label": "Mooncake paper (arXiv)",
+          "url": "https://arxiv.org/abs/2407.00079"
+        }
+      ]
+    },
+    {
       "slug": "react-tailwind-css-expressjs-postgresql",
       "title": "React + Tailwind CSS + Express.js + PostgreSQL",
       "series": "Reference Stacks",
