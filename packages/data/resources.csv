@@ -276,3 +276,25 @@ Apache Samza,apache-samza,Distributed stream-processing framework for analytics 
 Apache Flink,apache-flink,Stream processing framework for application infrastructure,,,Infrastructure,Stream Processing,unknown,,https://flink.apache.org,,,,,,,,data-processing,cloud
 Apache Beam,apache-beam,Unified batch and stream data-processing model for analytics infrastructure,,,Infrastructure,Data Processing,unknown,,https://beam.apache.org,,,,,,,,data-processing,cloud
 Bazel,bazel,Build and test system for software development infrastructure,,,Infrastructure,Build,unknown,,https://bazel.build,,,,,,,,tooling,
+Linux,linux,Operating system kernel for application infrastructure,,,Infrastructure,Operating System,unknown,,https://www.kernel.org,,,,,,,,infrastructure,server
+Apache HTTP Server,apache,Web server for application infrastructure,,,Infrastructure,Web Server,unknown,,https://httpd.apache.org,,,,,,,,infrastructure,server
+Laravel,laravel,Backend platform for web development,,,Web,Backend,unknown,,https://laravel.com,,,,,,,,backend,web
+Livewire,livewire,Full-stack framework for web development,,,Web,Framework,unknown,,https://livewire.laravel.com,,,,,,,,framework,web
+Inertia,inertia,Framework for web development,,,Web,Framework,unknown,,https://inertiajs.com,,,,,,,,framework,web
+tRPC,trpc,End-to-end typesafe API layer for web development,,,Web,API,unknown,,https://trpc.io,,,,,,,,api,web
+Hotwire,hotwire,Framework for web development,,,Web,Framework,unknown,,https://hotwired.dev,,,,,,,,framework,web
+htmx,htmx,Hypermedia framework for web development,,,Web,Framework,unknown,,https://htmx.org,,,,,,,,framework,web
+CloudKit,cloudkit,Backend platform for mobile development,,,Mobile,Backend,unknown,,https://developer.apple.com/icloud/cloudkit/,,,,,,,,backend,mobile
+C#,csharp,Programming language for game development,,,Game,Language,unknown,,https://dotnet.microsoft.com/languages/csharp,,,,,,,,language,game
+GDScript,gdscript,Programming language for game development,,,Game,Language,unknown,,https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/,,,,,,,,language,game
+Lipgloss,lipgloss,Terminal UI library for CLI development,,,CLI,TUI,unknown,,https://github.com/charmbracelet/lipgloss,,,,,,,,tui,cli
+Rich,rich,Terminal formatting library for CLI development,,,CLI,TUI,unknown,,https://github.com/Textualize/rich,,,,,,,,tui,cli
+pandas,pandas,Data analysis library for data science development,,,Data Science,Framework,unknown,,https://pandas.pydata.org,,,,,,,,framework,data-science
+NumPy,numpy,Numerical computing library for data science development,,,Data Science,Framework,unknown,,https://numpy.org,,,,,,,,framework,data-science
+Airbyte,airbyte,Data integration platform for application infrastructure,,,Infrastructure,Data Processing,unknown,,https://airbyte.com,,,,,,,,data-processing,cloud
+dbt,dbt,Data transformation framework for application infrastructure,,,Infrastructure,Data Processing,unknown,,https://www.getdbt.com,,,,,,,,data-processing,cloud
+Hugging Face Transformers,huggingface-transformers,Model library for data science development,,,Data Science,Framework,unknown,,https://huggingface.co/docs/transformers,,,,,,,,framework,data-science
+tidyverse,tidyverse,Data science library collection for data science development,,,Data Science,Framework,unknown,,https://www.tidyverse.org,,,,,,,,framework,data-science
+Shiny,shiny,Web application framework for data science development,,,Data Science,Framework,unknown,,https://shiny.posit.co,,,,,,,,framework,data-science
+Logstash,logstash,Log pipeline for application infrastructure,,,Infrastructure,Observability,unknown,,https://www.elastic.co/logstash,,,,,,,,observability,cloud
+Kibana,kibana,Observability visualization for application infrastructure,,,Infrastructure,Observability,unknown,,https://www.elastic.co/kibana,,,,,,,,observability,cloud

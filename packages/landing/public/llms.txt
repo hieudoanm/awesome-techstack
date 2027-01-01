@@ -1,6 +1,6 @@
 # Awesome Techstack
 
-> A structured, machine-readable directory of technology stack resources — languages, frameworks, databases, cloud platforms and stack collections with stable identifiers, taxonomy and evidence-based decision metadata. 277 resources in 7 categories, maintained as open data.
+> A structured, machine-readable directory of technology stack resources — languages, frameworks, databases, cloud platforms and stack collections with stable identifiers, taxonomy and evidence-based decision metadata. 299 resources in 7 categories, maintained as open data.
 
 - Repository: https://github.com/hieudoanm/awesome-techstack
 - Site: https://hieudoanm.github.io/awesome-techstack/

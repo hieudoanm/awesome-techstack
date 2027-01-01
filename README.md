@@ -1,6 +1,6 @@
 # Awesome Techstack [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![resources](https://img.shields.io/badge/resources-277-2dd4bf) ![categories](https://img.shields.io/badge/categories-7-7c6cf0) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-techstack)](https://github.com/hieudoanm/awesome-techstack/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-techstack?style=flat)](https://github.com/hieudoanm/awesome-techstack)
+![resources](https://img.shields.io/badge/resources-299-2dd4bf) ![categories](https://img.shields.io/badge/categories-7-7c6cf0) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-techstack)](https://github.com/hieudoanm/awesome-techstack/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-techstack?style=flat)](https://github.com/hieudoanm/awesome-techstack)
 
 ![Awesome Techstack — a structured technology stack directory](assets/branding/svg/og.svg)
 
@@ -35,19 +35,19 @@ The catalogue is maintained as structured data — one row per resource in `pack
 
 |                   |                  |                 |                |
 | ----------------- | ---------------- | --------------- | -------------- |
-| **277** resources | **7** categories | **7** platforms | **188** stacks |
+| **299** resources | **7** categories | **8** platforms | **165** stacks |
 
 ## Explore categories
 
 | Category       | Resources |
 | -------------- | --------: |
-| CLI            |        40 |
-| Data Science   |        35 |
+| CLI            |        42 |
+| Data Science   |        40 |
 | Desktop        |        40 |
-| Game           |        40 |
-| Infrastructure |        36 |
-| Mobile         |        38 |
-| Web            |        48 |
+| Game           |        42 |
+| Infrastructure |        42 |
+| Mobile         |        39 |
+| Web            |        54 |
 
 ## Resource directory
 
@@ -106,6 +106,8 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 - [Brick](https://github.com/jtdaugherty/brick) - Terminal UI library for CLI development. · (platform:cli · role:tui).
 - [Lanterna](https://github.com/mabe02/lanterna) - Terminal UI library for CLI development. · (platform:cli · role:tui).
 - [illwill](https://github.com/johnnovak/illwill) - Terminal UI library for CLI development. · (platform:cli · role:tui).
+- [Lipgloss](https://github.com/charmbracelet/lipgloss) - Terminal UI library for CLI development. · (platform:cli · role:tui).
+- [Rich](https://github.com/Textualize/rich) - Terminal formatting library for CLI development. · (platform:cli · role:tui).
 
 ## Data Science
 
@@ -129,6 +131,11 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 - [Keras](https://keras.io) - Framework for data science development. · (platform:data-science · role:framework).
 - [LightGBM](https://lightgbm.readthedocs.io) - Framework for data science development. · (platform:data-science · role:framework).
 - [CatBoost](https://catboost.ai) - Framework for data science development. · (platform:data-science · role:framework).
+- [pandas](https://pandas.pydata.org) - Data analysis library for data science development. · (platform:data-science · role:framework).
+- [NumPy](https://numpy.org) - Numerical computing library for data science development. · (platform:data-science · role:framework).
+- [Hugging Face Transformers](https://huggingface.co/docs/transformers) - Model library for data science development. · (platform:data-science · role:framework).
+- [tidyverse](https://www.tidyverse.org) - Data science library collection for data science development. · (platform:data-science · role:framework).
+- [Shiny](https://shiny.posit.co) - Web application framework for data science development. · (platform:data-science · role:framework).
 
 ### Visualization
 
@@ -264,6 +271,11 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 - [Krita](https://krita.org) - Game-development tool for game development. · (platform:game · role:tooling).
 - [Material Maker](https://www.materialmaker.org) - Game-development tool for game development. · (platform:game · role:tooling).
 
+### Language
+
+- [C#](https://dotnet.microsoft.com/languages/csharp) - Programming language for game development. · (platform:game · role:language).
+- [GDScript](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/) - Programming language for game development. · (platform:game · role:language).
+
 ## Infrastructure
 
 ### Cloud
@@ -325,6 +337,8 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 ### Observability
 
 - [Prometheus](https://prometheus.io) - Monitoring and alerting system for application infrastructure. · (platform:cloud · role:observability).
+- [Logstash](https://www.elastic.co/logstash) - Log pipeline for application infrastructure. · (platform:cloud · role:observability).
+- [Kibana](https://www.elastic.co/kibana) - Observability visualization for application infrastructure. · (platform:cloud · role:observability).
 
 ### Data Warehouse
 
@@ -337,6 +351,8 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 - [Apache Spark](https://spark.apache.org) - Distributed data-processing engine for analytics infrastructure. · (platform:cloud · role:data-processing).
 - [Apache Hadoop](https://hadoop.apache.org) - Distributed data storage and processing platform for analytics infrastructure. · (platform:cloud · role:data-processing).
 - [Apache Beam](https://beam.apache.org) - Unified batch and stream data-processing model for analytics infrastructure. · (platform:cloud · role:data-processing).
+- [Airbyte](https://airbyte.com) - Data integration platform for application infrastructure. · (platform:cloud · role:data-processing).
+- [dbt](https://www.getdbt.com) - Data transformation framework for application infrastructure. · (platform:cloud · role:data-processing).
 
 ### Stream Processing
 
@@ -346,6 +362,14 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 ### Build
 
 - [Bazel](https://bazel.build) - Build and test system for software development infrastructure. · (role:tooling).
+
+### Operating System
+
+- [Linux](https://www.kernel.org) - Operating system kernel for application infrastructure. · (platform:server · role:infrastructure).
+
+### Web Server
+
+- [Apache HTTP Server](https://httpd.apache.org) - Web server for application infrastructure. · (platform:server · role:infrastructure).
 
 ## Mobile
 
@@ -396,6 +420,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 - [Kinvey](https://www.kinvey.com) - Backend platform for mobile development. · (platform:mobile · role:backend).
 - [Backendless](https://backendless.com) - Backend platform for mobile development. · (platform:mobile · role:backend).
 - [Realm](https://realm.io) - Backend platform for mobile development. · (platform:mobile · role:backend).
+- [CloudKit](https://developer.apple.com/icloud/cloudkit/) - Backend platform for mobile development. · (platform:mobile · role:backend).
 
 ### Language
 
@@ -417,6 +442,10 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 - [Alpine](https://alpinejs.dev) - Framework for web development. · (platform:web · role:framework).
 - [Preact](https://preactjs.com) - Framework for web development. · (platform:web · role:framework).
 - [Ember](https://emberjs.com) - Framework for web development. · (platform:web · role:framework).
+- [Livewire](https://livewire.laravel.com) - Full-stack framework for web development. · (platform:web · role:framework).
+- [Inertia](https://inertiajs.com) - Framework for web development. · (platform:web · role:framework).
+- [Hotwire](https://hotwired.dev) - Framework for web development. · (platform:web · role:framework).
+- [htmx](https://htmx.org) - Hypermedia framework for web development. · (platform:web · role:framework).
 
 ### Styling
 
@@ -443,6 +472,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 - [Rails](https://rubyonrails.org) - Backend platform for web development. · (platform:web · role:backend).
 - [Gin](https://gin-gonic.com) - Backend platform for web development. · (platform:web · role:backend).
 - [Ktor](https://ktor.io) - Backend platform for web development. · (platform:web · role:backend).
+- [Laravel](https://laravel.com) - Backend platform for web development. · (platform:web · role:backend).
 
 ### Database
 
@@ -472,6 +502,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 - [gRPC](https://grpc.io) - RPC framework for web development. · (platform:web · role:api).
 - [Protocol Buffers](https://protobuf.dev) - Interface definition and serialization format for web development. · (platform:web · role:api).
 - [Apache Thrift](https://thrift.apache.org) - RPC framework for web development. · (platform:web · role:api).
+- [tRPC](https://trpc.io) - End-to-end typesafe API layer for web development. · (platform:web · role:api).
 
 ---
 

@@ -3444,489 +3444,300 @@
       ]
     },
     {
-      "slug": "react-tailwind-css-expressjs-postgresql",
-      "title": "React + Tailwind CSS + Express.js + PostgreSQL",
+      "slug": "lamp",
+      "title": "LAMP",
       "series": "Reference Stacks",
       "group": "Web",
-      "description": "A coherent web technology stack combining React, Tailwind CSS, Express.js and PostgreSQL.",
-      "ids": ["react", "tailwind-css", "expressjs", "postgresql"]
+      "description": "The original canonical web stack — Linux, Apache, MySQL and PHP — which powered the first generation of dynamic websites from WordPress to early Facebook, and remains a common shared-hosting baseline.",
+      "ids": ["linux", "apache", "mysql", "php"]
     },
     {
-      "slug": "vue-daisyui-django-sqlite",
-      "title": "Vue + DaisyUI + Django + SQLite",
+      "slug": "lemp",
+      "title": "LEMP",
       "series": "Reference Stacks",
       "group": "Web",
-      "description": "A coherent web technology stack combining Vue, DaisyUI, Django and SQLite.",
-      "ids": ["vue", "daisyui", "django", "sqlite"]
+      "description": "The performance-oriented evolution of LAMP, replacing Apache with NGINX (pronounced \"engine-x\", hence the E) as the web server in front of PHP applications on Linux.",
+      "ids": ["linux", "nginx", "mysql", "php"]
     },
     {
-      "slug": "angular-material-ui-spring-boot-mysql",
-      "title": "Angular + Material UI + Spring Boot + MySQL",
+      "slug": "mean",
+      "title": "MEAN",
       "series": "Reference Stacks",
       "group": "Web",
-      "description": "A coherent web technology stack combining Angular, Material UI, Spring Boot and MySQL.",
-      "ids": ["angular", "material-ui", "spring-boot", "mysql"]
+      "description": "MongoDB, Express.js, Angular and Node.js — the original all-JavaScript acronym stack, popularised in the mid-2010s as a uniform language across database, server and client.",
+      "ids": ["mongodb", "expressjs", "angular", "nodejs"]
     },
     {
-      "slug": "svelte-shadcnui-hono-turso",
-      "title": "Svelte + Shadcn/ui + Hono + Turso",
+      "slug": "mern",
+      "title": "MERN",
       "series": "Reference Stacks",
       "group": "Web",
-      "description": "A coherent web technology stack combining Svelte, Shadcn/ui, Hono and Turso.",
-      "ids": ["svelte", "shadcnui", "hono", "turso"]
+      "description": "MongoDB, Express.js, React and Node.js — the React variant of MEAN that became the most widely taught and deployed JavaScript full-stack combination.",
+      "ids": ["mongodb", "expressjs", "react", "nodejs"]
     },
     {
-      "slug": "solid-unocss-fastapi-mongodb",
-      "title": "Solid + UnoCSS + FastAPI + MongoDB",
+      "slug": "mevn",
+      "title": "MEVN",
       "series": "Reference Stacks",
       "group": "Web",
-      "description": "A coherent web technology stack combining Solid, UnoCSS, FastAPI and MongoDB.",
-      "ids": ["solid", "unocss", "fastapi", "mongodb"]
+      "description": "MongoDB, Express.js, Vue and Node.js — the Vue variant of the MEAN family of all-JavaScript stacks.",
+      "ids": ["mongodb", "expressjs", "vue", "nodejs"]
     },
     {
-      "slug": "lit-mantine-nestjs-prisma",
-      "title": "Lit + Mantine + Nest.js + Prisma",
+      "slug": "pern",
+      "title": "PERN",
       "series": "Reference Stacks",
       "group": "Web",
-      "description": "A coherent web technology stack combining Lit, Mantine, Nest.js and Prisma.",
-      "ids": ["lit", "mantine", "nestjs", "prisma"]
+      "description": "PostgreSQL, Express.js, React and Node.js — the relational-database variant of MERN, substituting PostgreSQL where transactional integrity matters.",
+      "ids": ["postgresql", "expressjs", "react", "nodejs"]
     },
     {
-      "slug": "qwik-radix-ui-axum-redis",
-      "title": "Qwik + Radix UI + Axum + Redis",
+      "slug": "t3",
+      "title": "T3",
       "series": "Reference Stacks",
       "group": "Web",
-      "description": "A coherent web technology stack combining Qwik, Radix UI, Axum and Redis.",
-      "ids": ["qwik", "radix-ui", "axum", "redis"]
+      "description": "The T3 Stack from create-t3-app — Next.js, TypeScript, Tailwind CSS, tRPC and Prisma — the canonical typesafe full-stack React combination of the 2020s, built around end-to-end type inference.",
+      "ids": ["nextjs", "typescript", "tailwind-css", "trpc", "prisma"]
     },
     {
-      "slug": "alpine-headless-ui-rails-neon",
-      "title": "Alpine + Headless UI + Rails + Neon",
+      "slug": "tall",
+      "title": "TALL",
       "series": "Reference Stacks",
       "group": "Web",
-      "description": "A coherent web technology stack combining Alpine, Headless UI, Rails and Neon.",
-      "ids": ["alpine", "headless-ui", "rails", "neon"]
+      "description": "Tailwind CSS, Alpine.js, Laravel and Livewire — the canonical modern PHP stack, where Livewire renders interactive interfaces server-side without writing a JavaScript frontend.",
+      "ids": ["tailwind-css", "alpine", "laravel", "livewire"]
     },
     {
-      "slug": "preact-chakra-ui-gin-planetscale",
-      "title": "Preact + Chakra UI + Gin + PlanetScale",
+      "slug": "vilt",
+      "title": "VILT",
       "series": "Reference Stacks",
       "group": "Web",
-      "description": "A coherent web technology stack combining Preact, Chakra UI, Gin and PlanetScale.",
-      "ids": ["preact", "chakra-ui", "gin", "planetscale"]
+      "description": "Vue, Inertia, Laravel and Tailwind CSS — the monolith-with-SPA-feel PHP stack, using Inertia to couple Laravel backends directly to Vue pages without a separate API layer.",
+      "ids": ["vue", "inertia", "laravel", "tailwind-css"]
     },
     {
-      "slug": "ember-ant-design-ktor-supabase",
-      "title": "Ember + Ant Design + Ktor + Supabase",
+      "slug": "rails-hotwire",
+      "title": "Rails + Hotwire",
       "series": "Reference Stacks",
       "group": "Web",
-      "description": "A coherent web technology stack combining Ember, Ant Design, Ktor and Supabase.",
-      "ids": ["ember", "ant-design", "ktor", "supabase"]
+      "description": "The \"majestic monolith\" — Ruby on Rails with Hotwire (Turbo and Stimulus) delivering SPA-like interactivity over the wire, the architecture 37signals uses for Basecamp and HEY, increasingly paired with SQLite in production.",
+      "ids": ["rails", "hotwire", "sqlite"]
     },
     {
-      "slug": "react-native-nativewind-app-store-firebase",
-      "title": "React Native + NativeWind + App Store + Firebase",
+      "slug": "django-htmx",
+      "title": "Django + htmx",
+      "series": "Reference Stacks",
+      "group": "Web",
+      "description": "The canonical Python hypermedia stack — Django’s batteries-included backend with htmx driving dynamic interfaces directly from server-rendered HTML, skipping the separate JavaScript frontend entirely.",
+      "ids": ["django", "htmx", "postgresql"]
+    },
+    {
+      "slug": "flutter-firebase",
+      "title": "Flutter + Firebase",
       "series": "Reference Stacks",
       "group": "Mobile",
-      "description": "A coherent mobile technology stack combining React Native, NativeWind, App Store and Firebase.",
-      "ids": ["react-native", "nativewind", "app-store", "firebase"]
+      "description": "The canonical Google mobile pairing — Flutter/Dart for cross-platform UI with Firebase providing auth, Firestore, cloud functions and analytics as the serverless backend.",
+      "ids": ["flutter", "dart", "firebase"]
     },
     {
-      "slug": "flutter-tailwind-css-google-play-supabase",
-      "title": "Flutter + Tailwind CSS + Google Play + Supabase",
+      "slug": "react-native-expo",
+      "title": "React Native + Expo",
       "series": "Reference Stacks",
       "group": "Mobile",
-      "description": "A coherent mobile technology stack combining Flutter, Tailwind CSS, Google Play and Supabase.",
-      "ids": ["flutter", "tailwind-css", "google-play", "supabase"]
+      "description": "The canonical JavaScript mobile stack — React Native applications built and deployed through the Expo toolchain, with TypeScript now the default across the ecosystem.",
+      "ids": ["react-native", "expo", "typescript"]
     },
     {
-      "slug": "kotlin-multiplatform-shadcnui-amazon-appstore-aws-amplify",
-      "title": "Kotlin Multiplatform + Shadcn/ui + Amazon Appstore + AWS Amplify",
+      "slug": "swiftui-cloudkit",
+      "title": "SwiftUI + CloudKit",
       "series": "Reference Stacks",
       "group": "Mobile",
-      "description": "A coherent mobile technology stack combining Kotlin Multiplatform, Shadcn/ui, Amazon Appstore and AWS Amplify.",
-      "ids": [
-        "kotlin-multiplatform",
-        "shadcnui",
-        "amazon-appstore",
-        "aws-amplify"
-      ]
+      "description": "The canonical indie Apple-platform stack — SwiftUI declarative interfaces backed by CloudKit for sync and storage, requiring no backend server of your own.",
+      "ids": ["swiftui", "swift", "cloudkit"]
     },
     {
-      "slug": "expo-tamagui-huawei-appgallery-appwrite",
-      "title": "Expo + Tamagui + Huawei AppGallery + Appwrite",
+      "slug": "kotlin-multiplatform-compose",
+      "title": "Kotlin Multiplatform + Compose",
       "series": "Reference Stacks",
       "group": "Mobile",
-      "description": "A coherent mobile technology stack combining Expo, Tamagui, Huawei AppGallery and Appwrite.",
-      "ids": ["expo", "tamagui", "huawei-appgallery", "appwrite"]
+      "description": "The canonical modern Kotlin stack — shared business logic through Kotlin Multiplatform with Compose Multiplatform declarative UI across Android, desktop and beyond.",
+      "ids": ["kotlin-multiplatform", "jetpack-compose", "kotlin"]
     },
     {
-      "slug": "ionic-styled-components-f-droid-parse",
-      "title": "Ionic + Styled Components + F-Droid + Parse",
+      "slug": "ionic-capacitor",
+      "title": "Ionic + Capacitor",
       "series": "Reference Stacks",
       "group": "Mobile",
-      "description": "A coherent mobile technology stack combining Ionic, Styled Components, F-Droid and Parse.",
-      "ids": ["ionic", "styled-components", "f-droid", "parse"]
+      "description": "The canonical web-to-mobile stack — web applications written once (historically Angular) wrapped natively by Capacitor with access to device APIs and app-store distribution.",
+      "ids": ["ionic", "capacitor", "angular"]
     },
     {
-      "slug": "capacitor-unocss-samsung-galaxy-store-pocketbase",
-      "title": "Capacitor + UnoCSS + Samsung Galaxy Store + PocketBase",
-      "series": "Reference Stacks",
-      "group": "Mobile",
-      "description": "A coherent mobile technology stack combining Capacitor, UnoCSS, Samsung Galaxy Store and PocketBase.",
-      "ids": ["capacitor", "unocss", "samsung-galaxy-store", "pocketbase"]
-    },
-    {
-      "slug": "swiftui-emotion-apkpure-nhost",
-      "title": "SwiftUI + Emotion + APKPure + Nhost",
-      "series": "Reference Stacks",
-      "group": "Mobile",
-      "description": "A coherent mobile technology stack combining SwiftUI, Emotion, APKPure and Nhost.",
-      "ids": ["swiftui", "emotion", "apkpure", "nhost"]
-    },
-    {
-      "slug": "jetpack-compose-restyle-aptoide-kinvey",
-      "title": "Jetpack Compose + Restyle + Aptoide + Kinvey",
-      "series": "Reference Stacks",
-      "group": "Mobile",
-      "description": "A coherent mobile technology stack combining Jetpack Compose, Restyle, Aptoide and Kinvey.",
-      "ids": ["jetpack-compose", "restyle", "aptoide", "kinvey"]
-    },
-    {
-      "slug": "nativescript-gluestack-tizen-store-backendless",
-      "title": "NativeScript + Gluestack + Tizen Store + Backendless",
-      "series": "Reference Stacks",
-      "group": "Mobile",
-      "description": "A coherent mobile technology stack combining NativeScript, Gluestack, Tizen Store and Backendless.",
-      "ids": ["nativescript", "gluestack", "tizen-store", "backendless"]
-    },
-    {
-      "slug": "xamarin-stylex-getjar-realm",
-      "title": "Xamarin + StyleX + GetJar + Realm",
-      "series": "Reference Stacks",
-      "group": "Mobile",
-      "description": "A coherent mobile technology stack combining Xamarin, StyleX, GetJar and Realm.",
-      "ids": ["xamarin", "stylex", "getjar", "realm"]
-    },
-    {
-      "slug": "electron-cef-electron-builder-github-releases",
-      "title": "Electron + CEF + Electron Builder + GitHub Releases",
+      "slug": "electron-react-typescript",
+      "title": "Electron + React + TypeScript",
       "series": "Reference Stacks",
       "group": "Desktop",
-      "description": "A coherent desktop technology stack combining Electron, CEF, Electron Builder and GitHub Releases.",
-      "ids": ["electron", "cef", "electron-builder", "github-releases"]
+      "description": "The de-facto desktop-application boilerplate — Electron shell with a React/TypeScript renderer — powering Slack, VS Code, Discord and much of the modern desktop landscape.",
+      "ids": ["electron", "react", "typescript"]
     },
     {
-      "slug": "tauri-webview-tauri-bundler-mac-app-store",
-      "title": "Tauri + WebView + Tauri Bundler + Mac App Store",
+      "slug": "tauri-rust",
+      "title": "Tauri + Rust",
       "series": "Reference Stacks",
       "group": "Desktop",
-      "description": "A coherent desktop technology stack combining Tauri, WebView, Tauri Bundler and Mac App Store.",
-      "ids": ["tauri", "webview", "tauri-bundler", "mac-app-store"]
+      "description": "The lightweight Electron alternative — a Rust core using the operating system’s native webview for the frontend, producing small fast binaries; the canonical pairing for performance-conscious desktop apps.",
+      "ids": ["tauri", "rust"]
     },
     {
-      "slug": "qt-qt-widgets-wix-microsoft-store",
-      "title": "Qt + Qt Widgets + WiX + Microsoft Store",
+      "slug": "qt-cpp",
+      "title": "Qt + C++",
       "series": "Reference Stacks",
       "group": "Desktop",
-      "description": "A coherent desktop technology stack combining Qt, Qt Widgets, WiX and Microsoft Store.",
-      "ids": ["qt", "qt-widgets", "wix", "microsoft-store"]
+      "description": "The veteran native desktop stack — Qt widgets and QML with C++ — behind decades of cross-platform applications from KDE to Autodesk tooling.",
+      "ids": ["qt", "cpp"]
     },
     {
-      "slug": "net-maui-winui-nsis-chocolatey",
-      "title": ".NET MAUI + WinUI + NSIS + Chocolatey",
+      "slug": "compose-multiplatform-desktop",
+      "title": "Compose Multiplatform",
       "series": "Reference Stacks",
       "group": "Desktop",
-      "description": "A coherent desktop technology stack combining .NET MAUI, WinUI, NSIS and Chocolatey.",
-      "ids": ["net-maui", "winui", "nsis", "chocolatey"]
+      "description": "JetBrains’ canonical Kotlin desktop stack — Compose Multiplatform sharing declarative UI code across desktop platforms from a single Kotlin codebase.",
+      "ids": ["compose-multiplatform", "kotlin"]
     },
     {
-      "slug": "flutter-desktop-gtk-inno-setup-steam",
-      "title": "Flutter Desktop + GTK + Inno Setup + Steam",
-      "series": "Reference Stacks",
-      "group": "Desktop",
-      "description": "A coherent desktop technology stack combining Flutter Desktop, GTK, Inno Setup and Steam.",
-      "ids": ["flutter-desktop", "gtk", "inno-setup", "steam"]
-    },
-    {
-      "slug": "compose-multiplatform-sciter-dmg-canvas-itchio",
-      "title": "Compose Multiplatform + Sciter + DMG Canvas + itch.io",
-      "series": "Reference Stacks",
-      "group": "Desktop",
-      "description": "A coherent desktop technology stack combining Compose Multiplatform, Sciter, DMG Canvas and itch.io.",
-      "ids": ["compose-multiplatform", "sciter", "dmg-canvas", "itchio"]
-    },
-    {
-      "slug": "javafx-fltk-flatpak-flathub",
-      "title": "JavaFX + FLTK + Flatpak + Flathub",
-      "series": "Reference Stacks",
-      "group": "Desktop",
-      "description": "A coherent desktop technology stack combining JavaFX, FLTK, Flatpak and Flathub.",
-      "ids": ["javafx", "fltk", "flatpak", "flathub"]
-    },
-    {
-      "slug": "swiftui-macos-dear-imgui-appimage-snap-store",
-      "title": "SwiftUI macOS + Dear ImGui + AppImage + Snap Store",
-      "series": "Reference Stacks",
-      "group": "Desktop",
-      "description": "A coherent desktop technology stack combining SwiftUI macOS, Dear ImGui, AppImage and Snap Store.",
-      "ids": ["swiftui-macos", "dear-imgui", "appimage", "snap-store"]
-    },
-    {
-      "slug": "uno-platform-nuklear-snap-scoop",
-      "title": "Uno Platform + Nuklear + Snap + Scoop",
-      "series": "Reference Stacks",
-      "group": "Desktop",
-      "description": "A coherent desktop technology stack combining Uno Platform, Nuklear, Snap and Scoop.",
-      "ids": ["uno-platform", "nuklear", "snap", "scoop"]
-    },
-    {
-      "slug": "avalonia-wxwidgets-homebrew-winget",
-      "title": "Avalonia + wxWidgets + Homebrew + winget",
-      "series": "Reference Stacks",
-      "group": "Desktop",
-      "description": "A coherent desktop technology stack combining Avalonia, wxWidgets, Homebrew and winget.",
-      "ids": ["avalonia", "wxwidgets", "homebrew", "winget"]
-    },
-    {
-      "slug": "unity-directx-physx-blender",
-      "title": "Unity + DirectX + PhysX + Blender",
+      "slug": "unity-csharp",
+      "title": "Unity + C#",
       "series": "Reference Stacks",
       "group": "Game",
-      "description": "A coherent game technology stack combining Unity, DirectX, PhysX and Blender.",
-      "ids": ["unity", "directx", "physx", "blender"]
+      "description": "The canonical indie-and-mobile game stack — the Unity engine scripted in C# — powering the majority of mobile titles and a large share of indie releases.",
+      "ids": ["unity", "csharp"]
     },
     {
-      "slug": "unreal-engine-vulkan-havok-aseprite",
-      "title": "Unreal Engine + Vulkan + Havok + Aseprite",
+      "slug": "unreal-cpp",
+      "title": "Unreal Engine + C++",
       "series": "Reference Stacks",
       "group": "Game",
-      "description": "A coherent game technology stack combining Unreal Engine, Vulkan, Havok and Aseprite.",
-      "ids": ["unreal-engine", "vulkan", "havok", "aseprite"]
+      "description": "The canonical AAA game stack — Unreal Engine with C++ gameplay code and Blueprint visual scripting layered on top.",
+      "ids": ["unreal-engine", "cpp"]
     },
     {
-      "slug": "godot-opengl-rapier-tiled",
-      "title": "Godot + OpenGL + Rapier + Tiled",
+      "slug": "godot-gdscript",
+      "title": "Godot + GDScript",
       "series": "Reference Stacks",
       "group": "Game",
-      "description": "A coherent game technology stack combining Godot, OpenGL, Rapier and Tiled.",
-      "ids": ["godot", "opengl", "rapier", "tiled"]
+      "description": "The canonical open-source game stack — the Godot engine with its Python-like GDScript language — the community favourite for indie and jam development.",
+      "ids": ["godot", "gdscript"]
     },
     {
-      "slug": "gamemaker-webgl-box2d-ldtk",
-      "title": "GameMaker + WebGL + Box2D + LDtk",
+      "slug": "phaser-typescript",
+      "title": "Phaser + TypeScript",
       "series": "Reference Stacks",
       "group": "Game",
-      "description": "A coherent game technology stack combining GameMaker, WebGL, Box2D and LDtk.",
-      "ids": ["gamemaker", "webgl", "box2d", "ldtk"]
+      "description": "The canonical browser-game stack — the Phaser HTML5 framework written in TypeScript for 2D web games.",
+      "ids": ["phaser", "typescript"]
     },
     {
-      "slug": "phaser-metal-bullet-spine",
-      "title": "Phaser + Metal + Bullet + Spine",
-      "series": "Reference Stacks",
-      "group": "Game",
-      "description": "A coherent game technology stack combining Phaser, Metal, Bullet and Spine.",
-      "ids": ["phaser", "metal", "bullet", "spine"]
-    },
-    {
-      "slug": "pixijs-threejs-matterjs-texturepacker",
-      "title": "PixiJS + Three.js + Matter.js + TexturePacker",
-      "series": "Reference Stacks",
-      "group": "Game",
-      "description": "A coherent game technology stack combining PixiJS, Three.js, Matter.js and TexturePacker.",
-      "ids": ["pixijs", "threejs", "matterjs", "texturepacker"]
-    },
-    {
-      "slug": "construct-babylonjs-ammojs-audacity",
-      "title": "Construct + Babylon.js + Ammo.js + Audacity",
-      "series": "Reference Stacks",
-      "group": "Game",
-      "description": "A coherent game technology stack combining Construct, Babylon.js, Ammo.js and Audacity.",
-      "ids": ["construct", "babylonjs", "ammojs", "audacity"]
-    },
-    {
-      "slug": "cocos-creator-webgpu-chipmunk-gimp",
-      "title": "Cocos Creator + WebGPU + Chipmunk + GIMP",
-      "series": "Reference Stacks",
-      "group": "Game",
-      "description": "A coherent game technology stack combining Cocos Creator, WebGPU, Chipmunk and GIMP.",
-      "ids": ["cocos-creator", "webgpu", "chipmunk", "gimp"]
-    },
-    {
-      "slug": "defold-playcanvas-cannonjs-krita",
-      "title": "Defold + PlayCanvas + Cannon.js + Krita",
-      "series": "Reference Stacks",
-      "group": "Game",
-      "description": "A coherent game technology stack combining Defold, PlayCanvas, Cannon.js and Krita.",
-      "ids": ["defold", "playcanvas", "cannonjs", "krita"]
-    },
-    {
-      "slug": "bevy-wgpu-jolt-material-maker",
-      "title": "Bevy + Wgpu + Jolt + Material Maker",
-      "series": "Reference Stacks",
-      "group": "Game",
-      "description": "A coherent game technology stack combining Bevy, Wgpu, Jolt and Material Maker.",
-      "ids": ["bevy", "wgpu", "jolt", "material-maker"]
-    },
-    {
-      "slug": "go-cobra-bubble-tea",
-      "title": "Go + Cobra + Bubble Tea",
+      "slug": "go-cobra",
+      "title": "Go + Cobra",
       "series": "Reference Stacks",
       "group": "CLI",
-      "description": "A coherent cli technology stack combining Go, Cobra and Bubble Tea.",
-      "ids": ["go", "cobra", "bubble-tea"]
+      "description": "The canonical Go CLI stack — Cobra command structure powering kubectl, hugo and the GitHub CLI, often paired with Viper for configuration.",
+      "ids": ["go", "cobra"]
     },
     {
-      "slug": "rust-clap-ratatui",
-      "title": "Rust + Clap + Ratatui",
+      "slug": "charm",
+      "title": "Charm",
       "series": "Reference Stacks",
       "group": "CLI",
-      "description": "A coherent cli technology stack combining Rust, Clap and Ratatui.",
-      "ids": ["rust", "clap", "ratatui"]
+      "description": "The Charm ecosystem — Go TUIs built with Bubble Tea’s Elm-architecture framework styled by Lipgloss — the modern standard for beautiful terminal applications like gh and glow.",
+      "ids": ["go", "bubble-tea", "lipgloss"]
     },
     {
-      "slug": "typescript-commander-nodejs-ink",
-      "title": "TypeScript + Commander + Node.js + Ink",
+      "slug": "rust-clap",
+      "title": "Rust + clap",
       "series": "Reference Stacks",
       "group": "CLI",
-      "description": "A coherent cli technology stack combining TypeScript, Commander, Node.js and Ink.",
-      "ids": ["typescript", "commander", "nodejs", "ink"]
+      "description": "The canonical Rust CLI stack — clap derive-macro argument parsing behind ripgrep, fd and most of the modern Rust command-line renaissance.",
+      "ids": ["rust", "clap"]
     },
     {
-      "slug": "python-click-textual",
-      "title": "Python + Click + Textual",
+      "slug": "rust-ratatui",
+      "title": "Rust + Ratatui",
       "series": "Reference Stacks",
       "group": "CLI",
-      "description": "A coherent cli technology stack combining Python, Click and Textual.",
-      "ids": ["python", "click", "textual"]
+      "description": "The canonical Rust TUI stack — immediate-mode terminal interfaces with Ratatui, the community successor to tui-rs.",
+      "ids": ["rust", "ratatui"]
     },
     {
-      "slug": "ruby-optparse-tty",
-      "title": "Ruby + optparse + TTY",
+      "slug": "python-click-rich",
+      "title": "Python + Click + Rich",
       "series": "Reference Stacks",
       "group": "CLI",
-      "description": "A coherent cli technology stack combining Ruby, optparse and TTY.",
-      "ids": ["ruby", "optparse", "tty"]
+      "description": "The canonical Python CLI pairing — Click composable command definitions with Rich for coloured output, tables and progress bars.",
+      "ids": ["python", "click", "rich"]
     },
     {
-      "slug": "kotlin-clikt-jvm-mordant",
-      "title": "Kotlin + Clikt + JVM + Mordant",
+      "slug": "node-ink",
+      "title": "Node.js + Ink",
       "series": "Reference Stacks",
       "group": "CLI",
-      "description": "A coherent cli technology stack combining Kotlin, Clikt, JVM and Mordant.",
-      "ids": ["kotlin", "clikt", "jvm", "mordant"]
+      "description": "The canonical interactive Node CLI stack — React components rendered to the terminal with Ink, behind tools like the Gemini CLI and many scaffolding wizards, typically with TypeScript.",
+      "ids": ["nodejs", "ink", "typescript"]
     },
     {
-      "slug": "c-getopt-ncurses",
-      "title": "C + getopt + ncurses",
-      "series": "Reference Stacks",
-      "group": "CLI",
-      "description": "A coherent cli technology stack combining C, getopt and ncurses.",
-      "ids": ["c", "getopt", "ncurses"]
-    },
-    {
-      "slug": "haskell-optparse-applicative-ghc-brick",
-      "title": "Haskell + optparse-applicative + GHC + Brick",
-      "series": "Reference Stacks",
-      "group": "CLI",
-      "description": "A coherent cli technology stack combining Haskell, optparse-applicative, GHC and Brick.",
-      "ids": ["haskell", "optparse-applicative", "ghc", "brick"]
-    },
-    {
-      "slug": "java-picocli-jvm-lanterna",
-      "title": "Java + picocli + JVM + Lanterna",
-      "series": "Reference Stacks",
-      "group": "CLI",
-      "description": "A coherent cli technology stack combining Java, picocli, JVM and Lanterna.",
-      "ids": ["java", "picocli", "jvm", "lanterna"]
-    },
-    {
-      "slug": "nim-cligen-illwill",
-      "title": "Nim + cligen + illwill",
-      "series": "Reference Stacks",
-      "group": "CLI",
-      "description": "A coherent cli technology stack combining Nim, cligen and illwill.",
-      "ids": ["nim", "cligen", "illwill"]
-    },
-    {
-      "slug": "python-pytorch-matplotlib-jupyter",
-      "title": "Python + PyTorch + Matplotlib + Jupyter",
+      "slug": "pydata",
+      "title": "PyData",
       "series": "Reference Stacks",
       "group": "Data Science",
-      "description": "A coherent data science technology stack combining Python, PyTorch, Matplotlib and Jupyter.",
-      "ids": ["python", "pytorch", "matplotlib", "jupyter"]
+      "description": "The canonical scientific-Python stack — Jupyter notebooks driving pandas dataframes on NumPy arrays with scikit-learn for machine learning — the lingua franca of data science.",
+      "ids": ["python", "jupyter", "pandas", "numpy", "scikit-learn"]
     },
     {
-      "slug": "r-tensorflow-seaborn-rstudio",
-      "title": "R + TensorFlow + Seaborn + RStudio",
+      "slug": "modern-data-stack",
+      "title": "Modern Data Stack",
       "series": "Reference Stacks",
       "group": "Data Science",
-      "description": "A coherent data science technology stack combining R, TensorFlow, Seaborn and RStudio.",
-      "ids": ["r", "tensorflow", "seaborn", "rstudio"]
+      "description": "The canonical analytics-engineering stack — Airbyte/Fivetran-style ingestion into a cloud warehouse like Snowflake or BigQuery, transformed with dbt and explored in Looker.",
+      "ids": ["airbyte", "snowflake", "dbt", "looker"]
     },
     {
-      "slug": "julia-jax-plotly-jupyterlab",
-      "title": "Julia + JAX + Plotly + JupyterLab",
+      "slug": "pytorch-huggingface",
+      "title": "PyTorch + Hugging Face",
       "series": "Reference Stacks",
       "group": "Data Science",
-      "description": "A coherent data science technology stack combining Julia, JAX, Plotly and JupyterLab.",
-      "ids": ["julia", "jax", "plotly", "jupyterlab"]
+      "description": "The canonical modern deep-learning stack — PyTorch models loaded, trained and shared through the Hugging Face Transformers ecosystem.",
+      "ids": ["python", "pytorch", "huggingface-transformers"]
     },
     {
-      "slug": "scala-xgboost-bokeh-colab",
-      "title": "Scala + XGBoost + Bokeh + Colab",
+      "slug": "tensorflow-keras",
+      "title": "TensorFlow + Keras",
       "series": "Reference Stacks",
       "group": "Data Science",
-      "description": "A coherent data science technology stack combining Scala, XGBoost, Bokeh and Colab.",
-      "ids": ["scala", "xgboost", "bokeh", "colab"]
+      "description": "The canonical Google deep-learning stack — TensorFlow with the Keras high-level API, long the default in production ML and mobile deployment through TFLite.",
+      "ids": ["python", "tensorflow", "keras"]
     },
     {
-      "slug": "sql-langchain-vega-lite-observable",
-      "title": "SQL + LangChain + Vega-Lite + Observable",
+      "slug": "r-tidyverse-shiny",
+      "title": "R + tidyverse + Shiny",
       "series": "Reference Stacks",
       "group": "Data Science",
-      "description": "A coherent data science technology stack combining SQL, LangChain, Vega-Lite and Observable.",
-      "ids": ["sql", "langchain", "vega-lite", "observable"]
+      "description": "The canonical statistical-computing stack — tidyverse data manipulation and ggplot2 visualisation in R, with Shiny turning analyses into interactive web applications.",
+      "ids": ["r", "tidyverse", "shiny"]
     },
     {
-      "slug": "typescript-hugging-face-d3js-deepnote",
-      "title": "TypeScript + Hugging Face + D3.js + Deepnote",
+      "slug": "elk",
+      "title": "ELK",
       "series": "Reference Stacks",
-      "group": "Data Science",
-      "description": "A coherent data science technology stack combining TypeScript, Hugging Face, D3.js and Deepnote.",
-      "ids": ["typescript", "hugging-face", "d3js", "deepnote"]
+      "group": "Infrastructure",
+      "description": "Elasticsearch, Logstash and Kibana — the canonical log-management acronym stack: Logstash pipelines ingesting into Elasticsearch, visualised through Kibana.",
+      "ids": ["elasticsearch", "logstash", "kibana"]
     },
     {
-      "slug": "matlab-scikit-learn-grafana-kaggle",
-      "title": "MATLAB + scikit-learn + Grafana + Kaggle",
+      "slug": "prometheus-grafana",
+      "title": "Prometheus + Grafana",
       "series": "Reference Stacks",
-      "group": "Data Science",
-      "description": "A coherent data science technology stack combining MATLAB, scikit-learn, Grafana and Kaggle.",
-      "ids": ["matlab", "scikit-learn", "grafana", "kaggle"]
-    },
-    {
-      "slug": "go-keras-tableau-vs-code",
-      "title": "Go + Keras + Tableau + VS Code",
-      "series": "Reference Stacks",
-      "group": "Data Science",
-      "description": "A coherent data science technology stack combining Go, Keras, Tableau and VS Code.",
-      "ids": ["go", "keras", "tableau", "vs-code"]
-    },
-    {
-      "slug": "rust-lightgbm-altair-quarto",
-      "title": "Rust + LightGBM + Altair + Quarto",
-      "series": "Reference Stacks",
-      "group": "Data Science",
-      "description": "A coherent data science technology stack combining Rust, LightGBM, Altair and Quarto.",
-      "ids": ["rust", "lightgbm", "altair", "quarto"]
-    },
-    {
-      "slug": "java-catboost-looker-hex",
-      "title": "Java + CatBoost + Looker + Hex",
-      "series": "Reference Stacks",
-      "group": "Data Science",
-      "description": "A coherent data science technology stack combining Java, CatBoost, Looker and Hex.",
-      "ids": ["java", "catboost", "looker", "hex"]
+      "group": "Infrastructure",
+      "description": "The canonical cloud-native observability pairing — Prometheus metrics collection and alerting visualised through Grafana dashboards, the default across the Kubernetes ecosystem.",
+      "ids": ["prometheus", "grafana"]
     }
   ]
 }
