@@ -316,7 +316,7 @@
       "slug": "meta",
       "title": "Meta",
       "series": "Company Stacks",
-      "group": "Technology Companies",
+      "group": "Social Media",
       "description": "A representative public snapshot of Meta’s technology stack across product UI, application runtimes, storage and machine learning. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "react",
@@ -338,6 +338,38 @@
         {
           "label": "Facebook stack analysis — Engineering at Meta sources",
           "url": "https://timothechau.vet/en/posts/technique/facebook-stack/"
+        }
+      ]
+    },
+    {
+      "slug": "linkedin",
+      "title": "LinkedIn",
+      "series": "Company Stacks",
+      "group": "Social Media",
+      "description": "A representative public snapshot of LinkedIn’s technology stack across web clients, online services, streaming, batch data processing and Azure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "ember",
+        "java",
+        "python",
+        "scala",
+        "apache-kafka",
+        "apache-samza",
+        "apache-spark",
+        "apache-beam",
+        "microsoft-azure"
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn Engineering — next-generation infrastructure",
+          "url": "https://www.linkedin.com/blog/engineering/infrastructure/building-next-infra"
+        },
+        {
+          "label": "LinkedIn Engineering — Kafka infrastructure",
+          "url": "https://engineering.linkedin.com/teams/data/data-infrastructure/streams/kafka"
+        },
+        {
+          "label": "LinkedIn Engineering — real-time streaming processing",
+          "url": "https://www.linkedin.com/blog/engineering/data-streaming-processing/revolutionizing-real-time-streaming-processing--4-trillion-event"
         }
       ]
     },
@@ -429,31 +461,6 @@
         {
           "label": "Taking on Google search: Perplexity and Kagi (The Pragmatic Engineer)",
           "url": "https://newsletter.pragmaticengineer.com/p/perplexity-and-kagi"
-        }
-      ]
-    },
-    {
-      "slug": "amazon",
-      "title": "Amazon",
-      "series": "Company Stacks",
-      "group": "Technology Companies",
-      "description": "A representative public snapshot of Amazon’s technology stack across service implementation, serverless compute and purpose-built AWS data services. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
-      "ids": [
-        "java",
-        "aws",
-        "aws-lambda",
-        "amazon-dynamodb",
-        "amazon-aurora",
-        "amazon-redshift"
-      ],
-      "sources": [
-        {
-          "label": "AWS — consumer business database migration",
-          "url": "https://aws.amazon.com/blogs/aws/migration-complete-amazons-consumer-business-just-turned-off-its-final-oracle-database/"
-        },
-        {
-          "label": "AWS — production serverless application architecture",
-          "url": "https://aws.amazon.com/blogs/opensource/real-world-serverless-application/"
         }
       ]
     },
@@ -691,6 +698,31 @@
       ]
     },
     {
+      "slug": "amazon",
+      "title": "Amazon",
+      "series": "Company Stacks",
+      "group": "E-commerce",
+      "description": "A representative public snapshot of Amazon’s technology stack across service implementation, serverless compute and purpose-built AWS data services. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "aws",
+        "aws-lambda",
+        "amazon-dynamodb",
+        "amazon-aurora",
+        "amazon-redshift"
+      ],
+      "sources": [
+        {
+          "label": "AWS — consumer business database migration",
+          "url": "https://aws.amazon.com/blogs/aws/migration-complete-amazons-consumer-business-just-turned-off-its-final-oracle-database/"
+        },
+        {
+          "label": "AWS — production serverless application architecture",
+          "url": "https://aws.amazon.com/blogs/opensource/real-world-serverless-application/"
+        }
+      ]
+    },
+    {
       "slug": "shopify",
       "title": "Shopify",
       "series": "Company Stacks",
@@ -877,38 +909,6 @@
         {
           "label": "Atlassian cloud architecture and operational practices",
           "url": "https://www.atlassian.com/trust/reliability/cloud-architecture-and-operational-practices"
-        }
-      ]
-    },
-    {
-      "slug": "linkedin",
-      "title": "LinkedIn",
-      "series": "Company Stacks",
-      "group": "Technology Companies",
-      "description": "A representative public snapshot of LinkedIn’s technology stack across web clients, online services, streaming, batch data processing and Azure. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
-      "ids": [
-        "ember",
-        "java",
-        "python",
-        "scala",
-        "apache-kafka",
-        "apache-samza",
-        "apache-spark",
-        "apache-beam",
-        "microsoft-azure"
-      ],
-      "sources": [
-        {
-          "label": "LinkedIn Engineering — next-generation infrastructure",
-          "url": "https://www.linkedin.com/blog/engineering/infrastructure/building-next-infra"
-        },
-        {
-          "label": "LinkedIn Engineering — Kafka infrastructure",
-          "url": "https://engineering.linkedin.com/teams/data/data-infrastructure/streams/kafka"
-        },
-        {
-          "label": "LinkedIn Engineering — real-time streaming processing",
-          "url": "https://www.linkedin.com/blog/engineering/data-streaming-processing/revolutionizing-real-time-streaming-processing--4-trillion-event"
         }
       ]
     },
