@@ -104,6 +104,60 @@
       ]
     },
     {
+      "slug": "youtube",
+      "title": "YouTube",
+      "series": "Company Stacks",
+      "group": "Video Streaming",
+      "description": "A representative public snapshot of YouTube’s technology stack: a Python heritage application backed by MySQL scaled through Vitess — the open-source sharding and serving layer written in Go at YouTube, sitting at the core of its MySQL infrastructure and answering hundreds of thousands of queries per second — within Google’s wider infrastructure. Public evidence concentrates on the database layer rather than video processing. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["python", "go", "mysql", "vitess"],
+      "sources": [
+        {
+          "label": "Vitess: scaling MySQL at YouTube using Go (USENIX LISA '12)",
+          "url": "https://www.usenix.org/conference/lisa12/vitess-scaling-mysql-youtube-using-go"
+        },
+        {
+          "label": "Scaling with Go: YouTube’s Vitess (FOSDEM talk)",
+          "url": "https://www.youtube.com/watch?v=qATTTSg6zXk"
+        }
+      ]
+    },
+    {
+      "slug": "dazn",
+      "title": "DAZN",
+      "series": "Company Stacks",
+      "group": "Video Streaming",
+      "description": "A representative public snapshot of DAZN’s technology stack: the sports streaming platform running a micro-frontend architecture in TypeScript served through CloudFront and S3, with Node.js and TypeScript platform services on ECS Fargate across multiple AWS regions, and serverless live-event orchestration built from Step Functions, Lambda, DynamoDB and EventBridge deployed through the AWS CDK. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["typescript", "nodejs", "amazon-dynamodb", "aws-lambda", "aws"],
+      "sources": [
+        {
+          "label": "How DAZN manages micro-frontend infrastructure (DAZN Tech)",
+          "url": "https://medium.com/dazn-tech/how-dazn-manages-micro-frontend-infrastructure-f045d7c634c2"
+        },
+        {
+          "label": "How DAZN uses AWS Step Functions to orchestrate event-based video streaming at scale",
+          "url": "https://aws.amazon.com/blogs/media/how-dazn-uses-aws-step-functions-to-orchestrate-event-based-video-streaming-at-scale/"
+        }
+      ]
+    },
+    {
+      "slug": "bbc",
+      "title": "BBC",
+      "series": "Company Stacks",
+      "group": "Video Streaming",
+      "description": "A representative public snapshot of The BBC’s technology stack: most of the website rendered server-side with React on AWS — increasingly on Lambda at 2,000 concurrent invocations a second — behind an in-house nginx-based Global Traffic Manager spanning BBC data centres and AWS, with iPlayer’s API handling 140 million daily requests and native Swift/Java mobile apps. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["react", "nodejs", "aws-lambda", "nginx", "swift", "java", "aws"],
+      "sources": [
+        {
+          "label": "Moving BBC online to the cloud (BBC Product & Technology)",
+          "url": "https://medium.com/bbc-product-technology/moving-bbc-online-to-the-cloud-afdfb7c072ff"
+        },
+        {
+          "label": "The tech stack that powers BBC iPlayer",
+          "url": "https://medium.com/bbc-product-technology/the-tech-stack-that-powers-bbc-iplayer-471575318e2a"
+        }
+      ]
+    },
+    {
       "slug": "uber",
       "title": "Uber",
       "series": "Company Stacks",
@@ -213,6 +267,142 @@
       ]
     },
     {
+      "slug": "bolt",
+      "title": "Bolt",
+      "series": "Company Stacks",
+      "group": "Mobility",
+      "description": "A representative public snapshot of Bolt’s technology stack: over 1,000 backend microservices written almost entirely in Node.js with TypeScript — a deliberate “one way of doing things” philosophy — running dozens of services per EC2 machine across AWS availability zones, with Go appearing in compute-heavy services, serving ride-hailing, rentals and food delivery across 50+ countries. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["typescript", "nodejs", "go", "aws"],
+      "sources": [
+        {
+          "label": "Why does Bolt use Node.js? (Bolt Labs)",
+          "url": "https://medium.com/bolt-labs/why-does-bolt-use-node-js-e27b3a1bbcfe"
+        },
+        {
+          "label": "Supporting 50 million customers: hello from the Bolt engineering team",
+          "url": "https://medium.com/bolt-labs/supporting-50-million-customers-hello-from-the-bolt-engineering-team-695f8bc3dfab"
+        },
+        {
+          "label": "How Bolt optimized their CI pipeline (CircleCI guest post)",
+          "url": "https://circleci.com/blog/how-bolt-optimized-their-ci-pipeline-to-reduce-their-test-run-time-by-over-3x/"
+        }
+      ]
+    },
+    {
+      "slug": "didi",
+      "title": "DiDi",
+      "series": "Company Stacks",
+      "group": "Mobility",
+      "description": "A representative public snapshot of DiDi’s technology stack: core ride-hailing platform services written heavily in Go — the DUSE dispatch engine matching drivers and passengers at tens of thousands of matches per second, the DOS order system serving tens of billions of order records, a Bigtable-style schemaless store (DISE), and an Elasticsearch-based log analytics pipeline. Public evidence is a single first-party Chinese-language engineering post. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["go", "elasticsearch"],
+      "sources": [
+        {
+          "label": "基于Go构建滴滴核心业务平台的实践 (Building DiDi’s core platform with Go)",
+          "url": "https://juejin.cn/post/6844903601031086087"
+        }
+      ]
+    },
+    {
+      "slug": "doordash",
+      "title": "DoorDash",
+      "series": "Company Stacks",
+      "group": "Food Delivery",
+      "description": "A representative public snapshot of DoorDash’s technology stack: a Python 2 and Django monolith decomposed into Kotlin microservices communicating over gRPC, PostgreSQL partially replaced by Cassandra for scale, and a cell-based traffic architecture of isolated multi-cluster Kubernetes deployments on AWS linked by an Envoy service mesh and custom cross-cluster service discovery. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "kotlin",
+        "python",
+        "grpc",
+        "postgresql",
+        "apache-cassandra",
+        "envoy",
+        "kubernetes",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Migrating from Python to Kotlin for our backend services (DoorDash)",
+          "url": "https://careersatdoordash.com/blog/migrating-from-python-to-kotlin-for-our-backend-services/"
+        },
+        {
+          "label": "How DoorDash transitioned from a code monolith to microservices",
+          "url": "https://careersatdoordash.com/blog/how-doordash-transitioned-from-a-monolith-to-microservices/"
+        },
+        {
+          "label": "Staying in the zone: service mesh data transfer management (DoorDash)",
+          "url": "https://careersatdoordash.com/blog/staying-in-the-zone-how-doordash-used-a-service-mesh-to-manage-data-transfer-reducing-hops-and-cloud-spend/"
+        }
+      ]
+    },
+    {
+      "slug": "deliveroo",
+      "title": "Deliveroo",
+      "series": "Company Stacks",
+      "group": "Food Delivery",
+      "description": "A representative public snapshot of Deliveroo’s technology stack: a machine-learning platform standardised on Kubernetes, Argo and Metaflow with TensorFlow and PyTorch on Amazon EKS — cutting model iteration time two to threefold — with in-house components like the Inferoo real-time prediction service. Public evidence concentrates on the ML platform rather than the consumer application. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["python", "tensorflow", "pytorch", "kubernetes", "aws"],
+      "sources": [
+        {
+          "label": "Deliveroo’s Machine Learning Platform: powering the future of ML",
+          "url": "https://deliveroo.engineering/2025/07/02/deliveroo-ml-platform.html"
+        }
+      ]
+    },
+    {
+      "slug": "delivery-hero",
+      "title": "Delivery Hero",
+      "series": "Company Stacks",
+      "group": "Food Delivery",
+      "description": "A representative public snapshot of Delivery Hero’s technology stack: a food-delivery group operating in around seventy countries with React frontends and Swift, Kotlin and Flutter mobile apps, Go as the favoured backend language alongside Java, Kotlin and Python, PostgreSQL, Redis, DynamoDB and BigQuery data stores, billions of messages over SQS, SNS, Kinesis and Pub/Sub with Kafka adoption growing, and hundreds of GKE clusters managed through Terraform and Terragrunt. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "go",
+        "kotlin",
+        "java",
+        "python",
+        "react",
+        "postgresql",
+        "redis",
+        "amazon-dynamodb",
+        "bigquery",
+        "apache-kafka",
+        "terraform",
+        "kubernetes",
+        "google-cloud",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Delivery Hero architecture reviews — the company-wide tech radar",
+          "url": "https://deliveryhero.jobs/blog/delivery-hero-architecture-reviews/"
+        },
+        {
+          "label": "How we consistently manage hundreds of Kubernetes clusters across the globe",
+          "url": "https://deliveryhero.jobs/blog/how-we-consistently-manage-hundreds-of-kubernetes-clusters-across-the-globe/"
+        },
+        {
+          "label": "How we ended up building most of our department’s backend services in Kotlin",
+          "url": "https://deliveryhero.jobs/blog/how-we-ended-up-building-most-of-our-departments-backend-services-in-kotlin/"
+        }
+      ]
+    },
+    {
+      "slug": "just-eat-takeaway",
+      "title": "Just Eat Takeaway",
+      "series": "Company Stacks",
+      "group": "Food Delivery",
+      "description": "A representative public snapshot of Just Eat Takeaway’s technology stack: customer web applications built on Next.js, React and Node.js with module federation on containers and edge networks, a .NET backend heritage decoupled from the frontend platform, and serverless features on AWS Lambda with SQS/SNS plus Cloudflare Workers at the edge. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["nextjs", "react", "nodejs", "aws-lambda", "aws"],
+      "sources": [
+        {
+          "label": "Fozzie — Just Eat front-end component library documentation",
+          "url": "https://fozzie.just-eat.com/documentation/general/getting-started"
+        },
+        {
+          "label": "Web Platform Engineer — tech stack overview (job post)",
+          "url": "https://builtin.com/job/web-platform-engineer/7489540"
+        }
+      ]
+    },
+    {
       "slug": "airbnb",
       "title": "Airbnb",
       "series": "Company Stacks",
@@ -313,6 +503,60 @@
       ]
     },
     {
+      "slug": "skyscanner",
+      "title": "Skyscanner",
+      "series": "Company Stacks",
+      "group": "Travel",
+      "description": "A representative public snapshot of Skyscanner’s technology stack: three hundred services migrated from five on-premises data centres fully into AWS, highlighted by rewriting the core flight search stack from a .NET and SQL Server monolith into stateless Java microservices running on Kubernetes over EC2 Spot Instances, with Spark on EMR processing, S3 storage and Redis real-time caches, and a Databricks medallion data platform fed by Kinesis. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "redis",
+        "apache-spark",
+        "amazon-kinesis",
+        "kubernetes",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Skyscanner and AWS: cloudy with a chance of lessons learnt",
+          "url": "https://medium.com/@SkyscannerEng/skyscanner-and-aws-cloudy-with-a-chance-of-lessons-learnt-e5b8b70b0d2e"
+        },
+        {
+          "label": "Journey to being cloud-native — the flight stack rewrite (AWS Partner Network)",
+          "url": "https://aws.amazon.com/blogs/apn/journey-to-being-cloud-native-how-and-where-should-you-start/"
+        },
+        {
+          "label": "How Skyscanner optimizes traveler experiences with Databricks Unity Catalog",
+          "url": "https://www.databricks.com/blog/data-destinations-how-skyscanner-optimizes-traveler-experiences-databricks-unity-catalog"
+        }
+      ]
+    },
+    {
+      "slug": "trivago",
+      "title": "trivago",
+      "series": "Company Stacks",
+      "group": "Travel",
+      "description": "A representative public snapshot of trivago’s technology stack: teams free to choose their own stacks converging on Kotlin, Go and PHP backends, JavaScript frontends across Angular, React, Vue and trivago’s own open-source Melody framework, Python and R for data science, Kafka-backed fallback queues for booking transactions, and Elasticsearch, Grafana and Prometheus observability. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "kotlin",
+        "go",
+        "php",
+        "angular",
+        "react",
+        "vue",
+        "python",
+        "apache-kafka",
+        "elasticsearch",
+        "prometheus"
+      ],
+      "sources": [
+        {
+          "label": "Ask a developer: your questions answered — trivago’s tech stack (trivago tech blog)",
+          "url": "https://tech.trivago.com/post/2020-03-20-askadeveloperyourquestionsanswered"
+        }
+      ]
+    },
+    {
       "slug": "meta",
       "title": "Meta",
       "series": "Company Stacks",
@@ -370,6 +614,210 @@
         {
           "label": "LinkedIn Engineering — real-time streaming processing",
           "url": "https://www.linkedin.com/blog/engineering/data-streaming-processing/revolutionizing-real-time-streaming-processing--4-trillion-event"
+        }
+      ]
+    },
+    {
+      "slug": "x-twitter",
+      "title": "X (Twitter)",
+      "series": "Company Stacks",
+      "group": "Social Media",
+      "description": "A representative public snapshot of X/Twitter’s technology stack: the Ruby on Rails Monorail monolith decomposed into JVM microservices built on Finagle — Twitter’s open-source Scala RPC system — with a data layer evolved from a single MySQL server through Cassandra to Manhattan, an in-house distributed database serving petabytes across tens of thousands of nodes, plus Hadoop and Kafka data pipelines over privately owned data centres with Clos network topology. Evidence predominantly documents the pre-acquisition Twitter era. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "scala",
+        "ruby",
+        "rails",
+        "mysql",
+        "apache-cassandra",
+        "memcached",
+        "apache-hadoop",
+        "apache-kafka"
+      ],
+      "sources": [
+        {
+          "label": "Finagle — Twitter’s RPC system for the JVM",
+          "url": "https://twitter.github.io/finagle/"
+        },
+        {
+          "label": "The distributed database behind Twitter (engineer talk recap)",
+          "url": "https://www.yugabyte.com/blog/recap-the-distributed-database-behind-twitter/"
+        },
+        {
+          "label": "The infrastructure behind Twitter: scaling networking, storage and provisioning (InfoQ)",
+          "url": "https://www.infoq.com/news/2017/01/scaling-twitter-infrastructure/"
+        }
+      ]
+    },
+    {
+      "slug": "reddit",
+      "title": "Reddit",
+      "series": "Company Stacks",
+      "group": "Social Media",
+      "description": "A representative public snapshot of Reddit’s technology stack: the original r2 Python monolith being incrementally decomposed into Go microservices unified by GraphQL federation, with Node.js frontends, PostgreSQL and memcached for the core thing data model, Cassandra for heavy-write features, RabbitMQ job queues and Kafka moderation pipelines, hosted on AWS with Kubernetes. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "python",
+        "go",
+        "nodejs",
+        "graphql",
+        "postgresql",
+        "memcached",
+        "apache-cassandra",
+        "rabbitmq",
+        "apache-kafka",
+        "kubernetes",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "The evolution of Reddit.com’s architecture (InfoQ presentation)",
+          "url": "https://www.infoq.com/presentations/reddit-architecture-evolution/"
+        },
+        {
+          "label": "Reddit’s architecture (QCon SF 2017 slides)",
+          "url": "https://qconsf.com/sf2017/system/files/presentation-slides/qconsf-20171113-reddits-architecture.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "pinterest",
+      "title": "Pinterest",
+      "series": "Company Stacks",
+      "group": "Social Media",
+      "description": "A representative public snapshot of Pinterest’s technology stack: supported languages Java, Python, JavaScript, C++ and Go, one of the world’s largest Kafka deployments — over two thousand brokers moving more than 800 billion messages a day — one of the largest production HBase estates at its peak before migration to a new serving architecture, and Spark data processing on AWS EKS deployed with Terraform. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "python",
+        "cpp",
+        "go",
+        "apache-kafka",
+        "apache-spark",
+        "apache-hadoop",
+        "terraform",
+        "kubernetes",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "How Pinterest runs Kafka at scale (Pinterest Engineering)",
+          "url": "https://medium.com/pinterest-engineering/how-pinterest-runs-kafka-at-scale-ff9c6f735be"
+        },
+        {
+          "label": "HBase deprecation at Pinterest (Pinterest Engineering)",
+          "url": "https://medium.com/pinterest-engineering/hbase-deprecation-at-pinterest-8a99e6c8e6b7"
+        },
+        {
+          "label": "Next-gen data processing at massive scale with Moka (Pinterest Engineering)",
+          "url": "https://medium.com/pinterest-engineering/next-gen-data-processing-at-massive-scale-at-pinterest-with-moka-part-2-of-2-d0210ded34e0"
+        }
+      ]
+    },
+    {
+      "slug": "snap",
+      "title": "Snap",
+      "series": "Company Stacks",
+      "group": "Social Media",
+      "description": "A representative public snapshot of Snap’s technology stack: the Snapchat backend evolved from a Google App Engine monolith into hundreds of microservices on Kubernetes across both AWS and Google Cloud — a genuinely multi-cloud service mesh built on Envoy with DynamoDB, S3 and ElastiCache on the AWS side, Spanner, Firestore, Bigtable and BigQuery analytics on the Google side, and Snap-owned KeyDB caching bridging the two. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["kubernetes", "envoy", "amazon-dynamodb", "google-cloud", "aws"],
+      "sources": [
+        {
+          "label": "From monolith to multicloud micro-services: inside Snap’s service mesh (Snap Engineering)",
+          "url": "https://eng.snap.com/monolith-to-multicloud-microservices-snap-service-mesh"
+        },
+        {
+          "label": "Snap deploys KeyDB on Google Cloud to reduce cross-cloud latency",
+          "url": "https://cloud.google.com/blog/products/application-modernization/snap-deploys-keydb-on-google-cloud-to-reduce-cross-cloud-latency"
+        },
+        {
+          "label": "How Snap Inc. secures its services with Amazon EKS",
+          "url": "https://aws.amazon.com/blogs/containers/how-snap-inc-secures-its-services-with-amazon-eks/"
+        }
+      ]
+    },
+    {
+      "slug": "bluesky",
+      "title": "Bluesky",
+      "series": "Company Stacks",
+      "group": "Social Media",
+      "description": "A representative public snapshot of Bluesky’s technology stack: the AT Protocol reference implementation written almost entirely in TypeScript on Node.js with Go powering the relay tooling, PostgreSQL for early development giving way to ScyllaDB for the read-heavy AppView, and a novel federation design giving every user their own SQLite database on personal data servers. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["typescript", "nodejs", "go", "postgresql", "scylladb", "sqlite"],
+      "sources": [
+        {
+          "label": "Inside Bluesky’s engineering culture (The Pragmatic Engineer)",
+          "url": "https://newsletter.pragmaticengineer.com/p/bluesky-engineering-culture"
+        },
+        {
+          "label": "Building Bluesky: a distributed social network (The Pragmatic Engineer)",
+          "url": "https://newsletter.pragmaticengineer.com/p/bluesky"
+        },
+        {
+          "label": "The AT Stack (AT Protocol documentation)",
+          "url": "https://atproto.com/guides/the-at-stack"
+        }
+      ]
+    },
+    {
+      "slug": "whatsapp",
+      "title": "WhatsApp",
+      "series": "Company Stacks",
+      "group": "Social Media",
+      "description": "A representative public snapshot of WhatsApp’s technology stack: famously small-team Erlang on FreeBSD, scaled to millions of concurrent TCP connections per server — reaching one million established sessions per box in 2011 and over two million shortly after — serving billions of users with hot code upgrades and no downtime. A deliberately minimal, now-dated but legendary stack. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["erlang"],
+      "sources": [
+        {
+          "label": "ONE MILLION! (WhatsApp Blog)",
+          "url": "https://blog.whatsapp.com/on-e-millio-n"
+        },
+        {
+          "label": "1 million is so 2011 (WhatsApp Blog)",
+          "url": "https://blog.whatsapp.com/1-million-is-so-2011"
+        },
+        {
+          "label": "That’s ’Billion’ with a ’B’: scaling to the next level at WhatsApp (Rick Reed, InfoQ)",
+          "url": "https://www.infoq.com/presentations/whatsapp-scalability/"
+        }
+      ]
+    },
+    {
+      "slug": "strava",
+      "title": "Strava",
+      "series": "Company Stacks",
+      "group": "Social Media",
+      "description": "A representative public snapshot of Strava’s technology stack: a monolithic Rails application being incrementally migrated into event-driven Scala microservices — around 50 at the time of writing — using Kafka for activity and stats events, deployed as Docker images through Mesos. Evidence comes from their engineering blog’s service-design posts. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["ruby", "rails", "scala", "apache-kafka"],
+      "sources": [
+        {
+          "label": "Scala practices that powered streak challenges (Strava Engineering)",
+          "url": "https://medium.com/strava-engineering/scala-practices-that-powered-streak-challenges-64a61f400397"
+        },
+        {
+          "label": "Iterating on club leaderboards (Strava Engineering)",
+          "url": "https://medium.com/strava-engineering/iterating-on-club-leaderboards-f67862cef178"
+        }
+      ]
+    },
+    {
+      "slug": "tinder",
+      "title": "Tinder",
+      "series": "Company Stacks",
+      "group": "Dating",
+      "description": "A representative public snapshot of Tinder’s technology stack: two hundred polyglot microservices — Node.js, Java, Scala and Go — running exclusively on a Kubernetes platform scaled to 1,000 nodes, 15,000 pods and 48,000 containers on AWS EC2, with Elasticsearch powering the recommendations engine through in-house Java scoring plugins managed by Elastic Cloud on Kubernetes. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "nodejs",
+        "java",
+        "scala",
+        "go",
+        "elasticsearch",
+        "kubernetes",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Tinder’s move to Kubernetes",
+          "url": "https://medium.com/tinder/tinders-move-to-kubernetes-cda2a6372f44"
+        },
+        {
+          "label": "Tinder’s migration to Elasticsearch 8 (Life at Tinder)",
+          "url": "https://www.lifeattinder.com/blog/tinders-migration-to-elasticsearch-8"
         }
       ]
     },
@@ -698,6 +1146,50 @@
       ]
     },
     {
+      "slug": "paypal",
+      "title": "PayPal",
+      "series": "Company Stacks",
+      "group": "Payments",
+      "description": "A representative public snapshot of PayPal’s technology stack: a platform offering developers a menu of language stacks — Java and Spring services, Scala reactive applications on the open-sourced squbs stack, and Node.js web middleware built on PayPal’s open-sourced KrakenJS — deployed as containers across a hybrid cloud. Public evidence is comparatively dated and documents the platform era of the mid-2010s. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["java", "scala", "nodejs", "go"],
+      "sources": [
+        {
+          "label": "Supercharging PayPal’s application development (PayPal middleware platform talk)",
+          "url": "https://videos.itrevolution.com/watch/524027151/"
+        }
+      ]
+    },
+    {
+      "slug": "mollie",
+      "title": "Mollie",
+      "series": "Company Stacks",
+      "group": "Payments",
+      "description": "A representative public snapshot of Mollie’s technology stack: the European payments provider’s core systems written mostly in PHP and moving from monolith to domain-driven services, adjacent Java Spring Boot services, TypeScript and React frontends including a Next.js merchant dashboard, and a React Native and Expo mobile app — all hosted on Google Cloud. Evidence leans on Mollie job posts and engineering interviews. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "php",
+        "typescript",
+        "react",
+        "nextjs",
+        "java",
+        "spring-boot",
+        "google-cloud"
+      ],
+      "sources": [
+        {
+          "label": "Engineer II, Financial Services (Mollie job post)",
+          "url": "https://portfoliojobs.tcv.com/companies/mollie/jobs/39406088-engineer-ii"
+        },
+        {
+          "label": "How Mollie uses Expo to power its multi-platform payments app",
+          "url": "https://expo.dev/blog/how-mollie-uses-expo-to-power-its-multi-platform-payments-app"
+        },
+        {
+          "label": "Engineering spotlight: Vernon de Goede (Mollie)",
+          "url": "https://medium.com/mollie-payments/engineering-spotlight-vernon-de-goede-a97e341aa8c8"
+        }
+      ]
+    },
+    {
       "slug": "amazon",
       "title": "Amazon",
       "series": "Company Stacks",
@@ -823,6 +1315,124 @@
         {
           "label": "Zalando — engineering blog",
           "url": "https://engineering.zalando.com/"
+        }
+      ]
+    },
+    {
+      "slug": "ebay",
+      "title": "eBay",
+      "series": "Company Stacks",
+      "group": "E-commerce",
+      "description": "A representative public snapshot of eBay’s technology stack: 3,000+ front-end, microservice, batch and messaging applications on Java/Spring Boot, Node.js and Python standard stacks, deployed on Tess.IO — eBay’s unified Kubernetes cloud platform scaled to 5,000-node clusters — with Envoy, Helm-based delivery, and the Sherlock.io observability platform ingesting 40 million Prometheus samples per second. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "spring-boot",
+        "nodejs",
+        "python",
+        "envoy",
+        "kubernetes",
+        "prometheus"
+      ],
+      "sources": [
+        {
+          "label": "Scalability tuning on a Tess.IO cluster (eBay)",
+          "url": "https://innovation.ebayinc.com/stories/scalability-tuning-on-tess-io-cluster/"
+        },
+        {
+          "label": "How eBay leverages Kubernetes, Helm charts and Jenkins pipelines",
+          "url": "https://innovation.ebayinc.com/stories/how-ebay-leverages-kubernetes-helm-charts-and-jenkins-pipelines-to-deliver-high-quality-software/"
+        },
+        {
+          "label": "Why and how eBay pivoted to OpenTelemetry",
+          "url": "https://innovation.ebayinc.com/stories/why-and-how-ebay-pivoted-to-opentelemetry/"
+        }
+      ]
+    },
+    {
+      "slug": "allegro",
+      "title": "Allegro",
+      "series": "Company Stacks",
+      "group": "E-commerce",
+      "description": "A representative public snapshot of Allegro’s technology stack: Poland’s largest marketplace running JVM microservices in Java, Kotlin and Scala with Spring and reactive programming, high-rate business event buses, and data processing split between Apache Spark on Hadoop/Dataproc and Apache Beam pipelines on GCP — documented in depth on their long-running allegro.tech engineering blog. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "kotlin",
+        "scala",
+        "apache-spark",
+        "apache-beam",
+        "google-cloud"
+      ],
+      "sources": [
+        {
+          "label": "One task — two solutions: Apache Spark or Apache Beam? (allegro.tech)",
+          "url": "https://blog.allegro.tech/2021/06/1-task-2-solutions-spark-or-beam.html"
+        },
+        {
+          "label": "Principal Software Engineer — platform stack overview (job post)",
+          "url": "https://startup.jobs/principal-software-engineer-allegro-5938125"
+        }
+      ]
+    },
+    {
+      "slug": "walmart",
+      "title": "Walmart",
+      "series": "Company Stacks",
+      "group": "E-commerce",
+      "description": "A representative public snapshot of Walmart’s technology stack: Java-core polyglot microservices with Node.js, Python and Spring Boot, processing trillions of Kafka messages per day across 25,000+ consumers on public and private clouds, containerised on WCNP — the Walmart Cloud Native Platform built on Kubernetes — with most customer-facing services on Azure plus GCP and critical payments on private cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "java",
+        "python",
+        "nodejs",
+        "apache-kafka",
+        "docker",
+        "kubernetes",
+        "microsoft-azure",
+        "google-cloud"
+      ],
+      "sources": [
+        {
+          "label": "Reliably processing trillions of Kafka messages per day (Walmart Global Tech)",
+          "url": "https://medium.com/walmartglobaltech/reliably-processing-trillions-of-kafka-messages-per-day-23494f553ef9"
+        },
+        {
+          "label": "Building a next-generation e-commerce platform for 10x growth",
+          "url": "https://medium.com/walmartglobaltech/building-a-next-generation-e-commerce-platform-for-10x-growth-b677ea35de89"
+        },
+        {
+          "label": "Walmart’s Element: a machine learning platform like no other",
+          "url": "https://tech.walmart.com/content/walmart-global-tech/en_us/blog/post/walmarts-element-a-machine-learning-platform-like-no-other.html"
+        }
+      ]
+    },
+    {
+      "slug": "the-guardian",
+      "title": "The Guardian",
+      "series": "Company Stacks",
+      "group": "Media",
+      "description": "A representative public snapshot of The Guardian’s technology stack: Scala and the Play framework as the de facto whitelisted backend pairing, JavaScript frontends, PostgreSQL and Elasticsearch data stores, native Swift and Java apps, all on AWS — with a deliberate team-autonomy philosophy where the whitelist guides rather than mandates. Evidence is partly dated but unusually candid. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["scala", "postgresql", "elasticsearch", "aws", "swift", "java"],
+      "sources": [
+        {
+          "label": "What is the Guardian’s tech stack? (Guardian Engineering)",
+          "url": "https://theguardian.engineering/blog/technology-developer-blog-2014-dec-29-what-is-the-guardians-tech-stack.html"
+        },
+        {
+          "label": "How the Guardian built a scalable foundation for digital-first journalism",
+          "url": "https://theguardian.engineering/blog/info-developer-blog-2013-apr-26-how-the-guardian-built-scalable-foundation"
+        }
+      ]
+    },
+    {
+      "slug": "new-york-times",
+      "title": "The New York Times",
+      "series": "Company Stacks",
+      "group": "Media",
+      "description": "A representative public snapshot of The New York Times’ technology stack: evidenced through the Games platform migration — a LAMP-style architecture on AWS hitting scaling limits, rebuilt onto Google App Engine to serve hundreds of thousands of crossword subscribers with synced game state. Public evidence concentrates on individual product platforms rather than the whole estate. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["java", "aws", "google-cloud"],
+      "sources": [
+        {
+          "label": "Moving the New York Times Games platform to Google App Engine (Open at NYT)",
+          "url": "https://open.nytimes.com/moving-the-new-york-times-games-platform-to-google-app-engine-e9337f2c9444"
         }
       ]
     },
@@ -1000,6 +1610,186 @@
         {
           "label": "Notion — speeding up the browser with WASM SQLite",
           "url": "https://www.notion.com/blog/how-we-sped-up-notion-in-the-browser-with-wasm-sqlite"
+        }
+      ]
+    },
+    {
+      "slug": "zoom",
+      "title": "Zoom",
+      "series": "Company Stacks",
+      "group": "Workplace Collaboration",
+      "description": "A representative public snapshot of Zoom’s technology stack: real-time video traffic historically carried on Zoom’s own colocation data centres across Equinix sites worldwide, with pre- and post-meeting workloads on AWS — Aurora, DynamoDB, S3, CloudFront and EC2 — and pandemic-era expansion adding Oracle Cloud Infrastructure and Azure. Public evidence is infrastructure-level; application languages are not documented. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["amazon-aurora", "amazon-dynamodb", "aws"],
+      "sources": [
+        {
+          "label": "Zoom Video Communications SOC 2 Type 2 report — infrastructure and software",
+          "url": "https://explore.zoom.us/media/3-zoom-video-communications-2021-soc-2-type-2-report.pdf"
+        },
+        {
+          "label": "Inside Zoom’s infrastructure: scaling up massively with colo and cloud (Data Center Frontier)",
+          "url": "https://www.datacenterfrontier.com/cloud/article/11428986/inside-zoom8217s-infrastructure-scaling-up-massively-with-colo-and-cloud"
+        }
+      ]
+    },
+    {
+      "slug": "dropbox",
+      "title": "Dropbox",
+      "series": "Company Stacks",
+      "group": "Workplace Collaboration",
+      "description": "A representative public snapshot of Dropbox’s technology stack: Python for business logic, Go for heavy infrastructure services, and Rust where memory control matters — including the OSD disk service of Magic Pocket, their in-house multi-exabyte immutable block storage system that moved user file content off AWS S3 onto Dropbox-owned machines, while metadata stayed in their own data centres throughout. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["python", "go", "rust", "aws"],
+      "sources": [
+        {
+          "label": "Scaling to exabytes and beyond (Dropbox)",
+          "url": "https://dropbox.tech/infrastructure/magic-pocket-infrastructure"
+        },
+        {
+          "label": "Inside the Magic Pocket (Dropbox)",
+          "url": "https://dropbox.tech/infrastructure/inside-the-magic-pocket"
+        },
+        {
+          "label": "Preslav Le on how Dropbox moved off AWS (InfoQ podcast)",
+          "url": "https://www.infoq.com/podcasts/preslav-le-dropbox/"
+        }
+      ]
+    },
+    {
+      "slug": "linear",
+      "title": "Linear",
+      "series": "Company Stacks",
+      "group": "Workplace Collaboration",
+      "description": "A representative public snapshot of Linear’s technology stack: a deliberately “very normal” TypeScript-everywhere stack — React frontend, Node.js backend, GraphQL API — behind a proprietary real-time sync engine handling offline mode and client replication, on Cloud SQL for PostgreSQL and Memorystore Redis as Kubernetes workloads on Google Cloud. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "typescript",
+        "nodejs",
+        "react",
+        "graphql",
+        "postgresql",
+        "redis",
+        "kubernetes",
+        "google-cloud"
+      ],
+      "sources": [
+        {
+          "label": "Scaling the Linear sync engine (Linear)",
+          "url": "https://linear.app/now/scaling-the-linear-sync-engine"
+        },
+        {
+          "label": "Product workflow tool Linear uses Google Cloud databases (Google Cloud)",
+          "url": "https://cloud.google.com/blog/products/databases/product-workflow-tool-linear-uses-google-cloud-databases"
+        },
+        {
+          "label": "The story of Linear as told by its CTO (Pragmatic Engineer)",
+          "url": "https://newsletter.pragmaticengineer.com/p/linear"
+        }
+      ]
+    },
+    {
+      "slug": "37signals",
+      "title": "37signals",
+      "series": "Company Stacks",
+      "group": "Workplace Collaboration",
+      "description": "A representative public snapshot of 37signals’ technology stack: the home of Ruby on Rails running its own creation as vanilla Rails “majestic monoliths” — Basecamp and HEY — with Hotwire/Turbo frontends, famously repatriated from AWS cloud rentals onto owned Dell hardware in their own data centre racks, deployed with their open-source Kamal Docker tooling. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["ruby", "rails"],
+      "sources": [
+        {
+          "label": "We have left the cloud (DHH)",
+          "url": "https://world.hey.com/dhh/we-have-left-the-cloud-251760fb"
+        },
+        {
+          "label": "Bringing our apps back home (37signals Dev)",
+          "url": "https://dev.37signals.com/bringing-our-apps-back-home/"
+        },
+        {
+          "label": "A vanilla Rails stack is plenty (37signals Dev)",
+          "url": "https://dev.37signals.com/a-vanilla-rails-stack-is-plenty/"
+        }
+      ]
+    },
+    {
+      "slug": "duolingo",
+      "title": "Duolingo",
+      "series": "Company Stacks",
+      "group": "Education",
+      "description": "A representative public snapshot of Duolingo’s technology stack: hundreds of microservices evolved from a Python 2 monolith into Python 3 with async migrations plus JVM services increasingly written in Kotlin — also the language of their fully-migrated Android app — with MySQL/Postgres on RDS, heavy DynamoDB usage, Terraform automation, and a migration of 500+ services from ECS to EKS. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "python",
+        "kotlin",
+        "scala",
+        "amazon-dynamodb",
+        "kubernetes",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Migrating Duolingo’s Android app to 100% Kotlin",
+          "url": "https://blog.duolingo.com/migrating-duolingos-android-app-to-100-kotlin/"
+        },
+        {
+          "label": "How we created a high-scale notification system at Duolingo (InfoQ talk)",
+          "url": "https://www.infoq.com/presentations/duolingo-high-scale-notification/"
+        },
+        {
+          "label": "Duolingo’s Kubernetes leap — ECS to EKS (InfoQ talk)",
+          "url": "https://www.infoq.com/presentations/duolingo-eks-kubernetes/"
+        }
+      ]
+    },
+    {
+      "slug": "coinbase",
+      "title": "Coinbase",
+      "series": "Company Stacks",
+      "group": "Cryptocurrency",
+      "description": "A representative public snapshot of Coinbase’s technology stack: Ruby and Go services ingesting billions of daily events through Kafka on AWS MSK — after a public reversal that embraced managed Kubernetes for a security-sensitive multi-tenant platform — feeding Snowflake analytics and sub-10-millisecond latency applications like Prime Brokerage. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["ruby", "go", "apache-kafka", "snowflake", "kubernetes", "aws"],
+      "sources": [
+        {
+          "label": "Scaling container technologies at Coinbase with Kubernetes",
+          "url": "https://www.coinbase.com/blog/scaling-container-technologies-at-coinbase-with-kubernetes"
+        },
+        {
+          "label": "How we scaled data streaming at Coinbase using AWS MSK",
+          "url": "https://www.coinbase.com/blog/how-we-scaled-data-streaming-at-coinbase-using-aws-msk"
+        }
+      ]
+    },
+    {
+      "slug": "figma",
+      "title": "Figma",
+      "series": "Company Stacks",
+      "group": "Design Tools",
+      "description": "A representative public snapshot of Figma’s technology stack: a design tool built more like a game engine than a web app — the canvas renderer written in C++ and compiled to WebAssembly for the browser and to native code for server-side rendering, multiplayer syncing rewritten from TypeScript to Rust for predictable latency, and a React and TypeScript UI layer on top. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["cpp", "rust", "typescript", "react"],
+      "sources": [
+        {
+          "label": "Rust in production at Figma",
+          "url": "https://www.figma.com/blog/rust-in-production-at-figma/"
+        },
+        {
+          "label": "How Figma draws inspiration from the gaming world",
+          "url": "https://www.figma.com/blog/how-figma-draws-inspiration-from-the-gaming-world/"
+        },
+        {
+          "label": "Figma rendering: powered by WebGPU",
+          "url": "https://www.figma.com/blog/figma-rendering-powered-by-webgpu/"
+        }
+      ]
+    },
+    {
+      "slug": "canva",
+      "title": "Canva",
+      "series": "Company Stacks",
+      "group": "Design Tools",
+      "description": "A representative public snapshot of Canva’s technology stack: JVM backends in Java — with Scala for data science and machine learning — frontends migrated from vanilla JavaScript to TypeScript and React, Kotlin and Swift mobile apps, and real-time collaboration built on the RSocket protocol over reactive streams, load-balanced across AWS application load balancers. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["java", "scala", "typescript", "react", "kotlin", "swift", "aws"],
+      "sources": [
+        {
+          "label": "Why we’ll always be exploring new programming languages at Canva",
+          "url": "https://www.canva.dev/blog/engineering/why-well-always-be-exploring-new-programming-languages-at-canva/"
+        },
+        {
+          "label": "Enabling real-time collaboration with RSocket (Canva Engineering)",
+          "url": "https://www.canva.dev/blog/engineering/enabling-real-time-collaboration-with-rsocket/"
         }
       ]
     },
@@ -2261,6 +3051,36 @@
       ]
     },
     {
+      "slug": "chessable",
+      "title": "Chessable",
+      "series": "Company Stacks",
+      "group": "Chess Platforms",
+      "description": "A representative public snapshot of Chessable’s technology stack: the chess learning platform within Chess.com running its own PHP backend on Slim and Symfony frameworks with TypeScript frontends in React and Vue, MySQL storage with Elasticsearch and Redis, Kafka cross-service messaging alongside RabbitMQ internal queues, and Docker on Kubernetes deployed through ArgoCD. Evidence comes principally from Chessable job postings. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "php",
+        "typescript",
+        "react",
+        "vue",
+        "mysql",
+        "elasticsearch",
+        "redis",
+        "apache-kafka",
+        "rabbitmq",
+        "docker",
+        "kubernetes"
+      ],
+      "sources": [
+        {
+          "label": "Fullstack Developer, Chessable and Courses (job post)",
+          "url": "https://wantapply.com/fullstack-developer-chessable-courses-at-chess-com"
+        },
+        {
+          "label": "Engineering Manager, Chessable (job post)",
+          "url": "https://ats.rippling.com/chess/jobs/aa799f70-a5db-4b8d-9de8-97ae7705a638"
+        }
+      ]
+    },
+    {
       "slug": "supabase",
       "title": "Supabase",
       "series": "Company Stacks",
@@ -2362,6 +3182,102 @@
         {
           "label": "How we found 7 TiB of memory just sitting around (Render Blog)",
           "url": "https://render.com/blog/how-we-found-7-tib-of-memory-just-sitting-around"
+        }
+      ]
+    },
+    {
+      "slug": "datadog",
+      "title": "Datadog",
+      "series": "Company Stacks",
+      "group": "Developer Platforms",
+      "description": "A representative public snapshot of Datadog’s technology stack: observability infrastructure ingesting hundreds of trillions of events daily through hundreds of Kafka clusters — abstracted behind their internal Streaming Platform with a custom Kafka client — running stateless and stateful services including Cassandra and Kafka itself on Kubernetes across multiple cloud providers. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["apache-kafka", "apache-cassandra", "kubernetes"],
+      "sources": [
+        {
+          "label": "Achieving relentless Kafka reliability at scale with the Streaming Platform",
+          "url": "https://www.datadoghq.com/blog/engineering/streaming-platform-kafka-custom-abstractions/"
+        },
+        {
+          "label": "Containerization at scale — Datadog’s Kubernetes migration (Increment)",
+          "url": "https://increment.com/containers/containerization-at-scale/"
+        }
+      ]
+    },
+    {
+      "slug": "zapier",
+      "title": "Zapier",
+      "series": "Company Stacks",
+      "group": "Developer Platforms",
+      "description": "A representative public snapshot of Zapier’s technology stack: a Python/Django core powering workflow automation over 8,000 apps — Celery workers scaled by RabbitMQ queue depth through KEDA on Kubernetes, MySQL with Redis/Memcached caching, Elasticsearch and Kafka behind the Zap History platform, React/Next.js frontends, and over a hundred thousand isolated AWS Lambda functions executing customer Zaps. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "python",
+        "django",
+        "nextjs",
+        "postgresql",
+        "mysql",
+        "elasticsearch",
+        "rabbitmq",
+        "apache-kafka",
+        "aws-lambda",
+        "kubernetes",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "The architecture behind Zapier’s Zap History pages",
+          "url": "https://zapier.com/blog/the-architecture-behind-zap-history-pages/"
+        },
+        {
+          "label": "How Zapier uses KEDA to scale its backend workers",
+          "url": "https://zapier.com/blog/keda-at-zapier/"
+        },
+        {
+          "label": "How Zapier runs isolated tasks on AWS Lambda (AWS Architecture Blog)",
+          "url": "https://aws.amazon.com/blogs/architecture/how-zapier-runs-isolated-tasks-on-aws-lambda-and-upgrades-functions-at-scale/"
+        }
+      ]
+    },
+    {
+      "slug": "cloudflare",
+      "title": "Cloudflare",
+      "series": "Company Stacks",
+      "group": "Infrastructure Providers",
+      "description": "A representative public snapshot of Cloudflare’s technology stack: a global proxy chain originally built on NGINX and Lua being systematically replaced by Rust services — Pingora, the open-sourced proxy framework connecting Cloudflare to the Internet, and the Oxy framework rebuilding the front-line request processing — with many products built on Cloudflare’s own Workers platform and multi-tenant bare-metal Kubernetes clusters powering the control plane. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["rust", "lua", "nginx", "kubernetes"],
+      "sources": [
+        {
+          "label": "How we built Pingora, the proxy that connects Cloudflare to the Internet",
+          "url": "https://blog.cloudflare.com/how-we-built-pingora-the-proxy-that-connects-cloudflare-to-the-internet/"
+        },
+        {
+          "label": "Building Cloudflare on Cloudflare",
+          "url": "https://blog.cloudflare.com/building-cloudflare-on-cloudflare/"
+        },
+        {
+          "label": "Leveraging Kubernetes virtual machines at Cloudflare with KubeVirt",
+          "url": "https://blog.cloudflare.com/leveraging-kubernetes-virtual-machines-with-kubevirt/"
+        }
+      ]
+    },
+    {
+      "slug": "fastly",
+      "title": "Fastly",
+      "series": "Company Stacks",
+      "group": "Infrastructure Providers",
+      "description": "A representative public snapshot of Fastly’s technology stack: an edge cloud built around a Varnish-descended caching core and the Compute platform running customer WebAssembly with microsecond cold starts — originally through Lucet, Fastly’s own open-source WebAssembly compiler written in Rust, before the team shifted focus to the Bytecode Alliance’s Wasmtime — with Rust as the first supported guest language. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["rust"],
+      "sources": [
+        {
+          "label": "Evaluating new languages for Compute (Fastly)",
+          "url": "https://www.fastly.com/blog/evaluating-new-languages-for-edge-compute"
+        },
+        {
+          "label": "State at the edge (Fastly)",
+          "url": "https://www.fastly.com/blog/state-at-the-edge"
+        },
+        {
+          "label": "fastly/lucet — end-of-life notice and Wasmtime transition (GitHub)",
+          "url": "https://github.com/fastly/Lucet"
         }
       ]
     },
@@ -2492,6 +3408,38 @@
         {
           "label": "Mooncake paper (arXiv)",
           "url": "https://arxiv.org/abs/2407.00079"
+        }
+      ]
+    },
+    {
+      "slug": "huggingface",
+      "title": "Hugging Face",
+      "series": "Company Stacks",
+      "group": "AI Companies",
+      "description": "A representative public snapshot of Hugging Face’s technology stack: the model hub’s storage layer rebuilt as Xet — an open-source Rust core (xet-core) backing the hf-xet Python client and deduplicating over 200 PB of model and dataset assets — with Python, TypeScript, Go and C++ used across the wider platform. Public evidence concentrates on the storage layer through hiring material. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["rust", "python", "typescript", "go", "cpp"],
+      "sources": [
+        {
+          "label": "Low-level Senior Software Engineer, Xet Storage (job post)",
+          "url": "https://builtin.com/job/low-level-senior-software-engineer-xet-storage-emea-remote/10457437"
+        }
+      ]
+    },
+    {
+      "slug": "mistral-ai",
+      "title": "Mistral AI",
+      "series": "Company Stacks",
+      "group": "AI Companies",
+      "description": "A representative public snapshot of Mistral AI’s technology stack: backend systems in Python, Go, TypeScript, Rust and Java, infrastructure automation through Kubernetes, ArgoCD and Terraform, and an untrusted-code sandboxing platform written in Rust and Python on Firecracker microVMs spanning bare-metal data centres and hyperscalers. Evidence comes from first-party hiring posts rather than engineering writing. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["python", "rust", "kubernetes", "terraform", "prometheus"],
+      "sources": [
+        {
+          "label": "Site Reliability Engineer (job post)",
+          "url": "https://jobs.ashbyhq.com/mistral.ai/a9ce2f99-cd6d-4982-a68a-c7dc615a5e6c"
+        },
+        {
+          "label": "Research Engineer, Sandboxes — Firecracker sandboxing platform (job post)",
+          "url": "https://jobs.ashbyhq.com/mistral.ai/736b11b6-a4f3-4ea8-b126-4d8e14fc0220"
         }
       ]
     },
