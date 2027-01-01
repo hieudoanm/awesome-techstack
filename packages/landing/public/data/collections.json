@@ -2200,7 +2200,7 @@
       "slug": "chess-com",
       "title": "Chess.com",
       "series": "Company Stacks",
-      "group": "Game Companies",
+      "group": "Chess Platforms",
       "description": "A representative public snapshot of Chess.com’s technology stack: a platform evolved beyond its PHP and MySQL monolith into Java and TypeScript services with Kafka messaging, Elasticsearch and Redis, operating MySQL, ScyllaDB and Elasticsearch data stores on Google Cloud — including Cloud SQL for MySQL — with Kubernetes-orchestrated, globally distributed low-latency gameplay nodes and cloud-spilling Stockfish analysis across thousands of cores. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "php",
@@ -2233,7 +2233,7 @@
       "slug": "lichess",
       "title": "lichess.org",
       "series": "Company Stacks",
-      "group": "Game Companies",
+      "group": "Chess Platforms",
       "description": "A representative public snapshot of lichess.org’s technology stack: the free, open-source chess server written in Scala 3 on a fork of the Play framework with asynchronous Pekko streams, storing more than twelve billion games in MongoDB indexed by Elasticsearch, a TypeScript and snabbdom frontend, Redis-linked WebSocket servers, a growing constellation of Rust satellite services, and distributed Stockfish analysis across a donated fishnet cluster — all proxied by nginx. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
       "ids": [
         "scala",
@@ -2287,6 +2287,81 @@
         {
           "label": "Auth architecture (Supabase Docs)",
           "url": "https://supabase.com/docs/guides/auth/architecture"
+        }
+      ]
+    },
+    {
+      "slug": "vercel",
+      "title": "Vercel",
+      "series": "Company Stacks",
+      "group": "Developer Platforms",
+      "description": "A representative public snapshot of Vercel’s technology stack: a serverless platform built on AWS Lambda fronted by a custom Rust transport core that tunnels streaming HTTP responses back to Vercel’s routers, Kubernetes-clustered ingress, the Hive bare-metal build platform running multi-tenant customer builds inside fast-starting VMs with Docker image caching, Node.js and Python function runtimes, and build tooling like Turborepo migrated from Go to Rust. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": [
+        "rust",
+        "go",
+        "nodejs",
+        "python",
+        "docker",
+        "kubernetes",
+        "aws-lambda",
+        "aws"
+      ],
+      "sources": [
+        {
+          "label": "Fluid compute: how we built serverless servers (Vercel)",
+          "url": "https://vercel.com/blog/fluid-how-we-built-serverless-servers"
+        },
+        {
+          "label": "Behind the scenes of Vercel’s infrastructure",
+          "url": "https://vercel.com/blog/behind-the-scenes-of-vercels-infrastructure"
+        },
+        {
+          "label": "A deep dive into Hive, Vercel’s builds infrastructure",
+          "url": "https://vercel.com/blog/a-deep-dive-into-hive-vercels-builds-infrastructure"
+        }
+      ]
+    },
+    {
+      "slug": "netlify",
+      "title": "Netlify",
+      "series": "Company Stacks",
+      "group": "Developer Platforms",
+      "description": "A representative public snapshot of Netlify’s technology stack: core platform services written in Go — including the upload front-end and a Git storage service speaking Smart HTTP for millions of project repositories — a CDN spanning six cloud providers with origins able to fail over between Google Cloud, AWS and Rackspace, and a build fleet rebuilt from Kubernetes onto Firecracker microVMs pulling work from Redis. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["go", "redis", "aws", "google-cloud"],
+      "sources": [
+        {
+          "label": "How Netlify migrated to a fully multi-cloud infrastructure",
+          "url": "https://www.netlify.com/blog/2018/05/14/how-netlify-migrated-to-a-fully-multi-cloud-infrastructure/"
+        },
+        {
+          "label": "How we built Git storage for millions of Netlify projects",
+          "url": "https://www.netlify.com/blog/how-we-built-git-storage-for-millions/"
+        },
+        {
+          "label": "Your builds just got faster. Here’s how. (Netlify)",
+          "url": "https://www.netlify.com/blog/your-builds-just-got-faster/"
+        }
+      ]
+    },
+    {
+      "slug": "render",
+      "title": "Render",
+      "series": "Company Stacks",
+      "group": "Developer Platforms",
+      "description": "A representative public snapshot of Render’s technology stack: Go platform services routing more than a billion daily requests for over a million hosted services across five regions, with request routers kept up to date through PostgreSQL LISTEN/NOTIFY push subscriptions, and some of the most densely multi-tenant Kubernetes clusters in production — hundreds of thousands of namespaces driving upstream scaling work in Calico and the apiserver. It is not exhaustive and may combine practices from different periods as large production stacks evolve.",
+      "ids": ["go", "postgresql", "kubernetes"],
+      "sources": [
+        {
+          "label": "Distributing global state to serve over 1 billion daily requests (Render Blog)",
+          "url": "https://render.com/blog/distributing-global-state-to-serve-over-1-billion-daily-requests"
+        },
+        {
+          "label": "How Render enforces access controls with Go generics (Render Blog)",
+          "url": "https://render.com/blog/how-render-enforces-access-controls-with-go-generics"
+        },
+        {
+          "label": "How we found 7 TiB of memory just sitting around (Render Blog)",
+          "url": "https://render.com/blog/how-we-found-7-tib-of-memory-just-sitting-around"
         }
       ]
     },
