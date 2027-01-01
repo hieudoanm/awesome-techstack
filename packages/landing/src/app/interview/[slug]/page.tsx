@@ -23,10 +23,18 @@ export async function generateMetadata({
   const { slug } = await params;
   const guide = getInterviewGuide(slug);
   if (!guide) return {};
+  const path = `/interview/${guide.slug}`;
   return {
     title: `${guide.title} — deep dive`,
     description: guide.summary,
-    alternates: { canonical: `/interview/${guide.slug}` },
+    alternates: { canonical: path },
+    openGraph: {
+      type: 'article',
+      url: path,
+      title: `${guide.title} interview deep dive`,
+      description: guide.summary,
+    },
+    twitter: { card: 'summary_large_image' },
   };
 }
 
@@ -37,6 +45,19 @@ const DeepDivePage: FC<{ params: Promise<{ slug: string }> }> = async ({
   const guide = getInterviewGuide(slug);
   if (!guide) notFound();
   const html = getDeepDiveHtml(slug);
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'TechArticle',
+    headline: `${guide.title} deep dive — interview preparation`,
+    description: guide.summary,
+    url: `https://hieudoanm.github.io/awesome-techstack/interview/${guide.slug}`,
+    about: guide.stack.map((name) => ({ '@type': 'Thing', name })),
+    isPartOf: {
+      '@type': 'WebSite',
+      name: 'Awesome Techstack',
+      url: 'https://hieudoanm.github.io/awesome-techstack',
+    },
+  };
 
   return (
     <main className="mx-auto w-full max-w-3xl px-5 py-12">
@@ -59,6 +80,10 @@ const DeepDivePage: FC<{ params: Promise<{ slug: string }> }> = async ({
       <article
         className="markdown"
         dangerouslySetInnerHTML={{ __html: html }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
     </main>
   );

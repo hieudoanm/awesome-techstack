@@ -23,10 +23,19 @@ export async function generateMetadata({
   const { slug } = await params;
   const guide = getInterviewGuide(slug);
   if (!guide) return {};
+  const path = `/interview/${guide.slug}/why`;
+  const description = `Why teams choose the ${guide.title} stack — pros, cons and comparisons with alternatives.`;
   return {
     title: `Why ${guide.title}? — decision analysis`,
-    description: `Why teams choose the ${guide.title} stack — pros, cons and comparisons with alternatives.`,
-    alternates: { canonical: `/interview/${guide.slug}/why` },
+    description,
+    alternates: { canonical: path },
+    openGraph: {
+      type: 'article',
+      url: path,
+      title: `Why ${guide.title}? — decision analysis`,
+      description,
+    },
+    twitter: { card: 'summary_large_image' },
   };
 }
 
@@ -37,6 +46,19 @@ const WhyPage: FC<{ params: Promise<{ slug: string }> }> = async ({
   const guide = getInterviewGuide(slug);
   if (!guide) notFound();
   const html = getWhyHtml(slug);
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'TechArticle',
+    headline: `Why ${guide.title}? — decision analysis`,
+    description: `Why teams choose the ${guide.title} stack — pros, cons and comparisons with alternatives.`,
+    url: `https://hieudoanm.github.io/awesome-techstack/interview/${guide.slug}/why`,
+    about: guide.stack.map((name) => ({ '@type': 'Thing', name })),
+    isPartOf: {
+      '@type': 'WebSite',
+      name: 'Awesome Techstack',
+      url: 'https://hieudoanm.github.io/awesome-techstack',
+    },
+  };
 
   return (
     <main className="mx-auto w-full max-w-3xl px-5 py-12">
@@ -59,6 +81,10 @@ const WhyPage: FC<{ params: Promise<{ slug: string }> }> = async ({
       <article
         className="markdown"
         dangerouslySetInnerHTML={{ __html: html }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
     </main>
   );

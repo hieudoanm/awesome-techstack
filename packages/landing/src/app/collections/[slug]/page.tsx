@@ -22,10 +22,18 @@ export async function generateMetadata({
   const { slug } = await params;
   const collection = getCollectionBySlug(slug);
   if (!collection) return {};
+  const path = `/collections/${collection.slug}`;
   return {
     title: collection.title,
     description: collection.description,
-    alternates: { canonical: `/collections/${collection.slug}` },
+    alternates: { canonical: path },
+    openGraph: {
+      type: 'article',
+      url: path,
+      title: collection.title,
+      description: collection.description,
+    },
+    twitter: { card: 'summary_large_image' },
   };
 }
 
@@ -37,6 +45,20 @@ const CollectionPage: FC<{ params: Promise<{ slug: string }> }> = async ({
   if (!collection) notFound();
 
   const others = getCollections().filter((c) => c.slug !== collection.slug);
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: collection.title,
+    description: collection.description,
+    url: `https://hieudoanm.github.io/awesome-techstack/collections/${collection.slug}`,
+    numberOfItems: collection.resources.length,
+    itemListElement: collection.resources.map((resource, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: resource.name,
+      url: `https://hieudoanm.github.io/awesome-techstack/resources/${resource.slug}`,
+    })),
+  };
 
   return (
     <main className="mx-auto w-full max-w-5xl px-5 py-12">
@@ -63,6 +85,10 @@ const CollectionPage: FC<{ params: Promise<{ slug: string }> }> = async ({
             collections.json
           </code>
         </p>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         {collection.sources.length > 0 && (
           <div className="mt-5">
             <h2 className="text-base-content/70 text-sm font-semibold">

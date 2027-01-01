@@ -12,6 +12,8 @@ import {
   PiYoutubeLogo,
 } from 'react-icons/pi';
 import ResourceCard from '@/components/ResourceCard';
+import ResourceInterview from '@/components/ResourceInterview';
+import { getResourceContent } from '@/lib/resourceContent';
 import {
   getRelatedResources,
   getResourceBySlug,
@@ -32,12 +34,18 @@ export async function generateMetadata({
   const { slug } = await params;
   const resource = getResourceBySlug(slug);
   if (!resource) return {};
+  const path = `/resources/${resource.slug}`;
   return {
     title: resource.name,
     description: resource.description,
-    alternates: {
-      canonical: `/resources/${resource.slug}`,
+    alternates: { canonical: path },
+    openGraph: {
+      type: 'article',
+      url: path,
+      title: resource.name,
+      description: resource.description,
     },
+    twitter: { card: 'summary_large_image' },
   };
 }
 
@@ -71,6 +79,7 @@ const ResourcePage: FC<{ params: Promise<{ slug: string }> }> = async ({
   if (!resource) notFound();
 
   const related = getRelatedResources(resource);
+  const content = getResourceContent(resource.id);
   const socials = SOCIAL_LABELS.filter(([key]) => resource[key] !== '');
   const location = [resource.city, resource.country].filter(Boolean).join(', ');
 
@@ -160,6 +169,15 @@ const ResourcePage: FC<{ params: Promise<{ slug: string }> }> = async ({
           </DetailRow>
         )}
       </dl>
+
+      {content && (
+        <ResourceInterview
+          resourceName={resource.name}
+          slug={resource.slug}
+          description={resource.description}
+          content={content}
+        />
+      )}
 
       {related.length > 0 && (
         <section className="mt-12" aria-labelledby="related-heading">
