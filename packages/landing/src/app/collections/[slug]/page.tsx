@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import type { FC } from 'react';
 import { PiArrowLeft, PiArrowSquareOut } from 'react-icons/pi';
 import ResourceCard from '@/components/ResourceCard';
+import { breadcrumbJsonLd } from '@/lib/breadcrumbs';
 import { getCollectionBySlug, getCollections } from '@/lib/resources';
 
 export const dynamicParams = false;
@@ -60,8 +61,17 @@ const CollectionPage: FC<{ params: Promise<{ slug: string }> }> = async ({
     })),
   };
 
+  const breadcrumbs = breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Collections', path: '/collections' },
+    { name: collection.title, path: `/collections/${collection.slug}` },
+  ]);
   return (
     <main className="mx-auto w-full max-w-5xl px-5 py-12">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: breadcrumbs }}
+      />
       <nav aria-label="Breadcrumb" className="mb-6">
         <Link
           href="/collections"

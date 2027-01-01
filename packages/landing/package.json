@@ -20,7 +20,7 @@
     "pretypecheck": "pnpm --filter @awesome-techstack/data export:json",
     "predev": "kill-port 3000",
     "dev": "next dev",
-    "prebuild": "rimraf .next out",
+    "prebuild": "rimraf .next out && node scripts/generate-llms-full.ts && node scripts/generate-og-images.ts",
     "build": "next build",
     "start": "next start",
     "e2e:screenshots": "node e2e/screenshots.mjs",
@@ -52,6 +52,7 @@
     "prettier": "3.10.3",
     "prettier-plugin-tailwindcss": "0.8.1",
     "rimraf": "6.1.7",
+    "sharp": "^0.35.6",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
     "vitest": "5.1.2"

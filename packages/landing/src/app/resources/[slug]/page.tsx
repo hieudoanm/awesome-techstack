@@ -13,7 +13,8 @@ import {
 } from 'react-icons/pi';
 import ResourceCard from '@/components/ResourceCard';
 import ResourceInterview from '@/components/ResourceInterview';
-import { getResourceContent } from '@/lib/resourceContent';
+import { breadcrumbJsonLd } from '@/lib/breadcrumbs';
+import { getResourceContent, hasResourceContent } from '@/lib/resourceContent';
 import {
   getRelatedResources,
   getResourceBySlug,
@@ -26,6 +27,8 @@ export function generateStaticParams() {
   return getResources().map((resource) => ({ slug: resource.slug }));
 }
 
+const OG_BASE =
+  process.env.NODE_ENV === 'production' ? '/awesome-techstack' : '';
 export async function generateMetadata({
   params,
 }: {
@@ -44,6 +47,9 @@ export async function generateMetadata({
       url: path,
       title: resource.name,
       description: resource.description,
+      images: hasResourceContent(resource.id)
+        ? [`${OG_BASE}/og/resource-${resource.id}.png`]
+        : undefined,
     },
     twitter: { card: 'summary_large_image' },
   };
@@ -83,8 +89,17 @@ const ResourcePage: FC<{ params: Promise<{ slug: string }> }> = async ({
   const socials = SOCIAL_LABELS.filter(([key]) => resource[key] !== '');
   const location = [resource.city, resource.country].filter(Boolean).join(', ');
 
+  const breadcrumbs = breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: resource.category, path: '/' },
+    { name: resource.name, path: `/resources/${resource.slug}` },
+  ]);
   return (
     <main className="mx-auto w-full max-w-3xl px-5 py-10">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: breadcrumbs }}
+      />
       <nav aria-label="Breadcrumb" className="mb-6">
         <Link
           href={`/?category=${encodeURIComponent(resource.category)}`}

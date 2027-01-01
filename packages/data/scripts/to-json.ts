@@ -58,6 +58,10 @@ Resources include stable IDs, category/subcategory taxonomy, status and verifica
 ## Interview preparation
 
 The site publishes interview-preparation content in two forms. Canonical stack guides at ${SITE}/interview/<stack> cover architecture deep dives, and ${SITE}/interview/<stack>/why covers adoption rationale, pros and cons, and comparisons with alternative stacks. Individual resource pages at ${SITE}/resources/<slug> embed per-technology deep dives, decision analyses and common interview questions with worked answers for major technologies (e.g. apache-kafka, kubernetes, postgresql, react, aws). These pages carry FAQPage and TechArticle structured data.
+
+## Full content
+
+- [Complete interview-preparation content in one file](${SITE}/llms-full.txt) — all stack guides and per-technology content inlined for single-shot ingestion.
 `;
 
 writeFileSync(LLMS_PATH, llms);

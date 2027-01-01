@@ -8,6 +8,7 @@ import {
   getWhyHtml,
   listInterviewGuides,
 } from '@/lib/interview';
+import { breadcrumbJsonLd } from '@/lib/breadcrumbs';
 
 export const dynamicParams = false;
 
@@ -15,6 +16,8 @@ export function generateStaticParams() {
   return listInterviewGuides().map((guide) => ({ slug: guide.slug }));
 }
 
+const OG_BASE =
+  process.env.NODE_ENV === 'production' ? '/awesome-techstack' : '';
 export async function generateMetadata({
   params,
 }: {
@@ -34,6 +37,7 @@ export async function generateMetadata({
       url: path,
       title: `Why ${guide.title}? — decision analysis`,
       description,
+      images: [`${OG_BASE}/og/interview-${guide.slug}.png`],
     },
     twitter: { card: 'summary_large_image' },
   };
@@ -60,8 +64,18 @@ const WhyPage: FC<{ params: Promise<{ slug: string }> }> = async ({
     },
   };
 
+  const breadcrumbs = breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Interview prep', path: '/interview' },
+    { name: guide.title, path: `/interview/${guide.slug}` },
+    { name: 'Why', path: `/interview/${guide.slug}/why` },
+  ]);
   return (
     <main className="mx-auto w-full max-w-3xl px-5 py-12">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: breadcrumbs }}
+      />
       <nav
         aria-label="Breadcrumb"
         className="mb-6 flex flex-wrap items-center gap-4">
