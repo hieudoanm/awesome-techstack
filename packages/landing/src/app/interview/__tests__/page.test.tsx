@@ -1,15 +1,11 @@
+import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import type { ReactElement } from 'react';
 import { describe, expect, it } from 'vitest';
 
 describe('interview index page', () => {
   it('renders guide cards', async () => {
     const mod = await import('../page');
-    const html = renderToStaticMarkup(
-      (await (mod.default as (p?: unknown) => unknown)(
-        {}
-      )) as Promise<never> as ReactElement
-    );
+    const html = renderToStaticMarkup(createElement(mod.default as never));
     expect(html).toContain('Interview');
     expect(html).toContain('interview/mern');
   });
